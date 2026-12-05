@@ -23,7 +23,7 @@
   値は、品詞なら記号、指摘なら採った修正案 (削除は「（削除）」、却下・保留は空)。
   Claude はモデルの答えから選ぶだけで、値を書かない (人・規則の値は人が決めた方針による)
 
-区分の分け方、src/ の読み込み、LLM の呼び出しは check.py と共通。
+区分の分け方、src/ の読み込み、プロンプトの読み込みは common.py にある (check.py と共通)。
 LLM のプロンプトは PROMPT.md の、サブコマンドと同じ名前の節。
 
 tag の記録は 1 行 1 見出し:
@@ -49,7 +49,7 @@ import os
 import sys
 import time
 
-from check import (DEFAULT_NAMES, KINDS, WORK, CallError, load_prompt, parse_letters,
+from common import (DEFAULT_NAMES, KINDS, WORK, CallError, load_prompt, parse_letters,
                    read_src, read_words, split_senses)
 from llm import PROVIDERS, chat, content_of
 

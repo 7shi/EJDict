@@ -7,8 +7,10 @@
 | `fixes.txt` | 修正の記録 (修正前と修正後の行、必要なものには理由) |
 | `scripts/apply.py` | `fixes.txt` を `src/` に適用する (ほかのファイルに依存しない) |
 | `scripts/check.py` | `fixes.txt` を作る。誤りの検出 (機械的な検査と LLM)、LLM の修正案、2 つのモデルの突き合わせ、採否の記録 |
+| `scripts/pos.py` | 訳語の区分ごとに品詞を付ける (作業中)。品詞と同時に区分の誤りと修正案を LLM に出させ、2 つのモデルを突き合わせ、採否を記録する |
+| `scripts/common.py` | `check.py` と `pos.py` に共通の定義 (`src/` の読み込み、区分への分割、誤りの種類など) |
 | `scripts/llm.py` | ローカル LLM を呼び出すモジュール |
-| `PROMPT.md` | `check.py` が LLM に送るプロンプト (サブコマンドごとの節) |
+| `PROMPT.md` | `check.py`・`pos.py` が LLM に送るプロンプト (サブコマンドごとの節) |
 
 スクリプトはすべて Python の標準ライブラリだけで動く。作業中のデータ (誤りの一覧 `issues.tsv`、採否の記録 `decisions.tsv`、モデルの出力 `work/`) はリポジトリには含めない。
 
