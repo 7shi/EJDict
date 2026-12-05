@@ -13,15 +13,25 @@
        src/ の今の訳語と両方の記録の訳語が同じ行だけを対象にする。
        採否の記録のある区分は除く
   decide  採否を work/pos-decisions.tsv に記録する。1 行 1 件で、標準入力 (または --file) から
-       「見出し語<TAB>区分番号<TAB>対象<TAB>採用<TAB>理由」を読む。
-       対象は 品詞 か 指摘。採用はモデルの名前 (その答えを採る)、却下 (指摘を採らない)、
-       保留 (決めずに残す)、人:値 (人が決めた値)、規則:値 (方針を規則として当てた値)
+       「見出し語<TAB>区分番号<TAB>対象<TAB>採用<TAB>理由[<TAB>説明]」を読む。
+       対象は 品詞 か 指摘。採用は次のどれか:
+         モデルの名前  その答えを採る
+         却下          指摘を採らない (指摘が誤り)
+         再試行        指摘は採るが修正案が悪い。理由を添えて、次の tag でその見出しを出させ直す
+         保留          決めずに残す
+         人:値         人が決めた値
+         規則:値       方針を規則として当てた値
+       説明は fixes-pos.txt の理由の行になる (修正前後の行と種類だけでは意図が分からないものに書く)
+  export  すべての指摘の採否が決まった見出しのうち、採用した修正のあるものを fixes-pos.txt に書き出す
+       (形式は fixes.txt と同じ。apply.py --fixes で src/ に当てる)
 
 採否の記録 (work/pos-decisions.tsv) は 1 行 1 件:
-  見出し語, 区分の訳語, 対象, 採用, 値, 理由
+  見出し語, 区分の訳語, 対象, 種類, 採用, 値, 理由, 説明, 時刻
   区分は訳語で照合するので、src/ の訳語が変わった区分には当たらない。同じ組は後の行が優先。
-  値は、品詞なら記号、指摘なら採った修正案 (削除は「（削除）」、却下・保留は空)。
+  種類は指摘の種類 (採ったモデルの指摘、または指摘したモデルのもの)。品詞は空。
+  値は、品詞なら記号、指摘なら採った修正案 (削除は「（削除）」、却下・再試行・保留は空)。
   Claude はモデルの答えから選ぶだけで、値を書かない (人・規則の値は人が決めた方針による)
+  再試行は、それより後の tag の記録がある区分では効かない (改めて compare に出る)
 
 区分の分け方、src/ の読み込み、プロンプトの読み込みは common.py にある (check.py と共通)。
 LLM のプロンプトは PROMPT.md の、サブコマンドと同じ名前の節。
@@ -34,16 +44,22 @@ tag の記録は 1 行 1 見出し:
   修正案を書けなかった指摘 (「（保留）」) は [区分, 種類] の 2 要素。
   修正案が検査に通らないまま送り直しの回数を使い切った指摘は (保留) にし、
   理由を "rejected": [[区分, 理由], ...] に残す (品詞は捨てない)。
-  失敗した見出しは {"word", "meaning", "error"}。
+  失敗した見出しは {"word", "meaning", "error"}。どの記録にも書いた時刻 "at" が付く。
+  出させ直した記録は同じファイルに積み、最新のものを使う (前の記録は消さない)。
 見出し語と訳語の組で照合し、記録のある見出しは飛ばす。途中で止めても続きから再開でき、
-src/ の訳語が変わった行だけが改めて対象になる。
+src/ の訳語が変わった行と、記録より後に再試行の採否が付いた見出しだけが改めて対象になる。
 
 使い方:
   STRATA_HOST=host python3 tools/text-fixes/scripts/pos.py tag --provider strata --words 語.txt
   OLLAMA_HOST=host python3 tools/text-fixes/scripts/pos.py tag --provider ollama --letters a-c
+  python3 tools/text-fixes/scripts/pos.py compare
+  python3 tools/text-fixes/scripts/pos.py decide --file 判定.tsv
+  python3 tools/text-fixes/scripts/pos.py export
+  python3 tools/text-fixes/scripts/apply.py --fixes tools/text-fixes/fixes-pos.txt --write
 """
 
 import argparse
+import datetime
 import json
 import os
 import sys
@@ -51,6 +67,7 @@ import time
 
 from common import (DEFAULT_NAMES, KINDS, WORK, CallError, load_prompt, parse_letters,
                    read_src, read_words, split_senses)
+from apply import FIXES_HEADER, head, src_order
 from llm import PROVIDERS, chat, content_of
 
 POS = "名代形副他自前接間冠助縮略"
@@ -139,12 +156,19 @@ def check_deletions(senses, issues):
     return errors
 
 
-def make_body(batch):
+def make_body(batch, retries=None):
+    """retries は {見出し語: [(区分, 前回の指摘の種類, 前回の修正案, 理由), ...]}。"""
     lines = ["誤りの種類:"]
     lines += [f"- {kind}: {desc}" for kind, desc in TAG_KINDS.items()]
     lines += ["", "以下が入力です。"]
     for word, senses in batch:
         lines += ["", f"## {word}"] + [f"{i}. {s}" for i, s in enumerate(senses, 1)]
+        notes = (retries or {}).get(word)
+        if notes:
+            lines.append("前回の修正案 (採用されなかった):")
+            for i, kind, fix, reason in notes:
+                prev = f"{kind}: {fix}" if kind else "指摘なし"
+                lines.append(f"- 区分 {i}: {prev} (採用されなかった理由: {reason})")
     return "\n".join(lines) + "\n"
 
 
@@ -214,14 +238,14 @@ def better(a, b):
     return b if len(b[2]) < len(a[2]) else a
 
 
-def tag_batch(batch, prompt, args):
-    """batch を送り、{見出し語: (pos, issues) またはエラー文字列} を返す。通信の失敗は CallError。"""
+def tag_batch(batch, prompt, args, retries=None):
+    """batch を送り、{見出し語: (pos, issues, rejected) またはエラー文字列} を返す。通信の失敗は CallError。"""
     n_senses = sum(len(s) for _, s in batch)
     n_chars = sum(len(x) for _, s in batch for x in s)
     max_tokens = MAX_TOKENS_BASE + MAX_TOKENS_PER_SENSE * n_senses + MAX_TOKENS_PER_CHAR * n_chars
     try:
         # temperature は指定しない (サーバーの既定値)。0 にすると繰り返しに入りやすい
-        res = chat([{"role": "user", "content": prompt + make_body(batch)}],
+        res = chat([{"role": "user", "content": prompt + make_body(batch, retries)}],
                    provider=args.provider, model=args.model, host=args.host,
                    timeout=args.timeout, max_tokens=max_tokens)
     except Exception as e:
@@ -251,25 +275,47 @@ def make_batches(items, max_senses, max_lines):
         yield batch
 
 
+def now():
+    return datetime.datetime.now().isoformat(timespec="microseconds")
+
+
+def read_jsonl(path):
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        return [json.loads(line) for line in f]
+
+
 def load_tagged(path):
-    """記録を {(見出し語, 訳語): 記録} で返す。同じ組は後の記録が優先。"""
-    done = {}
-    if os.path.exists(path):
-        with open(path, encoding="utf-8") as f:
-            for line in f:
-                rec = json.loads(line)
-                done[(rec["word"], rec["meaning"])] = rec
-    return done
+    """記録を {(見出し語, 訳語): 最新の記録} で返す。"""
+    return {(rec["word"], rec["meaning"]): rec for rec in read_jsonl(path)}
 
 
-def compact(path, letter, done):
-    """src/ の今の行に対応する記録だけを src/ の順に書き直す。"""
-    recs = [done[k] for _, w, m in read_src(letter) if (k := (w, m)) in done]
+def compact(path, letter):
+    """記録を src/ の順に並べ直す。同じ行の記録は書いた順のまま、前の記録も残す。
+    src/ の今の行に当たらない記録 (訳語が変わった行など) はファイルの末尾に残す。"""
+    recs = read_jsonl(path)
+    order = {(w, m): n for n, (_, w, m) in enumerate(read_src(letter))}
+    recs.sort(key=lambda r: order.get((r["word"], r["meaning"]), len(order)))
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         for rec in recs:
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
     os.replace(tmp, path)
+
+
+def retry_notes(word, meaning, rec, decisions):
+    """記録より後に再試行の採否が付いた区分の [(区分, 前回の種類, 前回の修正案, 理由)] を返す。"""
+    notes = []
+    at = rec.get("at", "") if rec else ""
+    prev = {it[0]: it for it in rec.get("issues", [])} if rec else {}
+    for i, sense in enumerate(split_senses(meaning), 1):
+        d = decisions.get((word, sense, "指摘"))
+        if d and d["採用"] == RETRY and d["時刻"] > at:
+            it = prev.get(i)
+            kind, fix = (issue_cols(it)[:2] if it else ("", ""))
+            notes.append((i, kind, fix, d["理由"]))
+    return notes
 
 
 def tag_main(args):
@@ -278,27 +324,37 @@ def tag_main(args):
     outdir = os.path.join(WORK, args.name or DEFAULT_NAMES[args.provider], "tag")
     os.makedirs(outdir, exist_ok=True)
     remaining = args.limit
+    decisions = load_decisions()
     n_err = 0
     try:
         for letter in parse_letters(args.letters):
             path = os.path.join(outdir, f"{letter}.jsonl")
             done = load_tagged(path)
-            todo = [(w, m) for _, w, m in read_src(letter)
-                    if (words is None or w in words) and "error" in done.get((w, m), {"error": ""})]
+            todo, retries = [], {}
+            for _, w, m in read_src(letter):
+                if words is not None and w not in words:
+                    continue
+                rec = done.get((w, m))
+                notes = retry_notes(w, m, rec, decisions) if rec and "pos" in rec else []
+                if rec is None or "error" in rec or notes:
+                    todo.append((w, m))
+                    if notes:
+                        retries[w] = notes
             if remaining is not None:
                 todo = todo[:remaining]
                 remaining -= len(todo)
             if not todo:
                 continue
             if args.dry_run:
-                print(f"{letter}: 対象 {len(todo)} 語", file=sys.stderr)
+                print(f"{letter}: 対象 {len(todo)} 語 (うち再試行 {len(retries)})", file=sys.stderr)
                 items = [(w, split_senses(m)) for w, m in todo]
-                print(prompt + make_body(next(make_batches(items, args.batch_senses, args.batch_lines))))
+                batch = next(make_batches(items, args.batch_senses, args.batch_lines))
+                print(prompt + make_body(batch, retries))
                 return
             try:
-                n_err += tag_letter(args, prompt, path, letter, done, todo)
+                n_err += tag_letter(args, prompt, path, letter, todo, retries)
             finally:
-                compact(path, letter, done)
+                compact(path, letter)
             if remaining == 0:
                 break
     except CallError as e:
@@ -307,7 +363,7 @@ def tag_main(args):
     sys.exit(1 if n_err else 0)
 
 
-def tag_letter(args, prompt, path, letter, done, todo):
+def tag_letter(args, prompt, path, letter, todo, retries):
     """1 文字分を処理し、失敗した見出しの数を返す。"""
     meanings = dict(todo)
     items = [(w, split_senses(m)) for w, m in todo]
@@ -315,14 +371,14 @@ def tag_letter(args, prompt, path, letter, done, todo):
     t0 = time.time()
     with open(path, "a", encoding="utf-8") as out:
         for batch in make_batches(items, args.batch_senses, args.batch_lines):
-            results = tag_batch(batch, prompt, args)
+            results = tag_batch(batch, prompt, args, retries)
             for word, senses in batch:
                 result = results[word]
                 for _ in range(args.retries):
                     if not isinstance(result, str) and not result[2]:
                         break
-                    result = better(result, tag_batch([(word, senses)], prompt, args)[word])
-                rec = {"word": word, "meaning": meanings[word]}
+                    result = better(result, tag_batch([(word, senses)], prompt, args, retries)[word])
+                rec = {"word": word, "meaning": meanings[word], "at": now()}
                 if isinstance(result, str):
                     rec["error"] = result
                     n_err += 1
@@ -337,7 +393,6 @@ def tag_letter(args, prompt, path, letter, done, todo):
                         print(f"  修正案を保留: {word}: {rejected[0][2]}", file=sys.stderr)
                     n_ok += 1
                     n_found += bool(rec["issues"])
-                done[(word, rec["meaning"])] = rec
                 out.write(json.dumps(rec, ensure_ascii=False) + "\n")
                 out.flush()
             print(f"{letter}: {n_ok + n_err}/{len(items)} (指摘あり {n_found}, 保留 {n_rej}, 失敗 {n_err}) "
@@ -346,18 +401,32 @@ def tag_letter(args, prompt, path, letter, done, todo):
 
 
 DECISIONS = os.path.join(WORK, "pos-decisions.tsv")
+DECISION_COLUMNS = ("見出し語", "区分の訳語", "対象", "種類", "採用", "値", "理由", "説明", "時刻")
 TARGETS = ("品詞", "指摘")
+RETRY = "再試行"
+PENDING = (RETRY, "保留")
 
 
 def load_decisions():
-    """{(見出し語, 区分の訳語, 対象): [採用, 値, 理由]} を返す。"""
+    """{(見出し語, 区分の訳語, 対象): {列: 値}} を返す。同じ組は後の行が優先。"""
     result = {}
     if os.path.exists(DECISIONS):
         with open(DECISIONS, encoding="utf-8") as f:
             for line in f:
-                cols = line.rstrip("\n").split("\t")
-                result[tuple(cols[:3])] = cols[3:]
+                row = dict(zip(DECISION_COLUMNS, line.rstrip("\n").split("\t")))
+                result[(row["見出し語"], row["区分の訳語"], row["対象"])] = row
     return result
+
+
+def is_decided(decisions, word, sense, target, rec_a, rec_b):
+    """採否が決まっていて compare に出さなくてよければ True。
+    再試行は、どちらかのモデルにそれより後の記録があれば決まっていない扱い (改めて判定する)。"""
+    d = decisions.get((word, sense, target))
+    if d is None:
+        return False
+    if d["採用"] == RETRY:
+        return not any(r and r.get("at", "") > d["時刻"] for r in (rec_a, rec_b))
+    return True
 
 
 def load_records(name, letters, words):
@@ -410,14 +479,14 @@ def compare_main(args):
             n_senses += 1
             if sa == sb:
                 n_agree += 1
-            elif (word, senses[i - 1], "品詞") in decided:
+            elif is_decided(decided, word, senses[i - 1], "品詞", ra, rb):
                 n_decided += 1
             else:
                 pos_rows.append([word, str(i), sa, sb, senses[i - 1]])
         ia = {it[0]: it for it in ra["issues"]}
         ib = {it[0]: it for it in rb["issues"]}
         for i in sorted(ia.keys() | ib.keys()):
-            if (word, senses[i - 1], "指摘") in decided:
+            if is_decided(decided, word, senses[i - 1], "指摘", ra, rb):
                 n_decided += 1
                 continue
             m = issue_match(ia.get(i), ib.get(i))
@@ -439,12 +508,21 @@ def compare_main(args):
     print(f"出力: {outdir}", file=sys.stderr)
 
 
+def issue_of(rec, i):
+    return next((it for it in rec["issues"] if it[0] == i), None) if rec else None
+
+
 def decide_value(target, choice, ra, rb, args, i):
-    """採用から値を求める。不正なら ValueError。"""
-    if choice in ("却下", "保留"):
-        if choice == "却下" and target == "品詞":
-            raise ValueError("品詞に却下は使えない")
-        return ""
+    """採用から (種類, 値) を求める。不正なら ValueError。"""
+    # 種類は、採ったモデルの指摘、なければどちらかのモデルの指摘のもの
+    flagged = [it for it in (issue_of(ra, i), issue_of(rb, i)) if it]
+    kind = flagged[0][1] if target == "指摘" and flagged else ""
+    if choice in ("却下", RETRY, "保留"):
+        if choice != "保留" and target == "品詞":
+            raise ValueError(f"品詞に{choice}は使えない")
+        if choice != "保留" and not flagged:
+            raise ValueError("どちらのモデルもこの区分を指摘していない")
+        return kind, ""
     for prefix in ("人:", "規則:"):
         if choice.startswith(prefix):
             value = choice[len(prefix):]
@@ -452,7 +530,9 @@ def decide_value(target, choice, ra, rb, args, i):
                 raise ValueError(f"記号が不正: {value}")
             if not value:
                 raise ValueError("値がない")
-            return value
+            if target == "指摘" and not kind:
+                raise ValueError("どちらのモデルもこの区分を指摘していない")
+            return kind, value
     recs = {args.a: ra, args.b: rb}
     if choice not in recs:
         raise ValueError(f"採用が不正: {choice}")
@@ -460,13 +540,13 @@ def decide_value(target, choice, ra, rb, args, i):
     if rec is None:
         raise ValueError(f"{choice} の記録がない")
     if target == "品詞":
-        return rec["pos"][i - 1]
-    issue = next((it for it in rec["issues"] if it[0] == i), None)
+        return "", rec["pos"][i - 1]
+    issue = issue_of(rec, i)
     if issue is None:
         raise ValueError(f"{choice} はこの区分を指摘していない")
     if len(issue) < 3:
         raise ValueError(f"{choice} の指摘には修正案がない")
-    return DELETE if issue[2] is None else issue[2]
+    return issue[1], DELETE if issue[2] is None else issue[2]
 
 
 def decide_main(args):
@@ -477,9 +557,12 @@ def decide_main(args):
     for line in lines:
         cols = line.split("\t")
         try:
-            if len(cols) != 5:
-                raise ValueError("列の数が 5 でない")
-            word, num, target, choice, reason = cols
+            if len(cols) not in (5, 6):
+                raise ValueError("列の数が 5 でも 6 でもない")
+            word, num, target, choice, reason = cols[:5]
+            note = cols[5] if len(cols) == 6 else ""
+            if choice in (RETRY, "却下") and not reason:
+                raise ValueError(f"{choice}には理由が要る")
             if target not in TARGETS:
                 raise ValueError(f"対象が不正: {target}")
             if word not in src:
@@ -491,8 +574,8 @@ def decide_main(args):
                 raise ValueError(f"区分番号が範囲外 (1〜{len(senses)})")
             ra = load_tagged(os.path.join(WORK, args.a, "tag", f"{letter}.jsonl")).get((word, meaning))
             rb = load_tagged(os.path.join(WORK, args.b, "tag", f"{letter}.jsonl")).get((word, meaning))
-            value = decide_value(target, choice, ra, rb, args, i)
-            out.append([word, senses[i - 1], target, choice, value, reason])
+            kind, value = decide_value(target, choice, ra, rb, args, i)
+            out.append([word, senses[i - 1], target, kind, choice, value, reason, note, now()])
         except ValueError as e:
             n_err += 1
             print(f"エラー: {e}: {line}", file=sys.stderr)
@@ -503,6 +586,65 @@ def decide_main(args):
         for row in out:
             f.write("\t".join(row) + "\n")
     print(f"{len(out)} 件を記録した: {DECISIONS}", file=sys.stderr)
+
+
+def export_main(args):
+    decisions = load_decisions()
+    entries, n_pending, pending_words = [], 0, []
+    for letter in parse_letters(None):
+        da = load_tagged(os.path.join(WORK, args.a, "tag", f"{letter}.jsonl"))
+        db = load_tagged(os.path.join(WORK, args.b, "tag", f"{letter}.jsonl"))
+        for _, word, meaning in read_src(letter):
+            ra, rb = da.get((word, meaning)), db.get((word, meaning))
+            ra = ra if ra and "pos" in ra else None
+            rb = rb if rb and "pos" in rb else None
+            senses = split_senses(meaning)
+            flagged = {it[0] for r in (ra, rb) if r for it in r["issues"]}
+            rows = {i: decisions.get((word, senses[i - 1], "指摘")) for i in flagged}
+            # 指摘の採否がすべて決まっていない見出しは書き出さない
+            if any(d is None or d["採用"] in PENDING
+                   or not is_decided(decisions, word, senses[i - 1], "指摘", ra, rb)
+                   for i, d in rows.items()):
+                n_pending += 1
+                pending_words.append(word)
+                continue
+            adopted = {i: d for i, d in rows.items() if d["採用"] != "却下"}
+            if not adopted:
+                continue
+            new = []
+            for i, sense in enumerate(senses, 1):
+                if i in adopted:
+                    if adopted[i]["値"] != DELETE:
+                        new.append(adopted[i]["値"])
+                else:
+                    new.append(sense)
+            kinds = [adopted[i]["種類"] for i in sorted(adopted)]
+            kind = min(kinds, key=lambda k: list(TAG_KINDS).index(k) if k in TAG_KINDS else len(TAG_KINDS))
+            notes = [adopted[i]["説明"] for i in sorted(adopted) if adopted[i]["説明"]]
+            entries.append({"kind": kind, "reason": "。".join(n.rstrip("。") for n in notes),
+                            "before": f"{word}\t{meaning}", "after": f"{word}\t{' / '.join(new)}"})
+    write_pos_fixes(entries, args.output)
+    print(f"{len(entries)} 語を書き出した: {args.output}", file=sys.stderr)
+    if n_pending:
+        print(f"採否の決まっていない指摘のある見出し: {n_pending} 語 ({', '.join(pending_words[:10])}"
+              f"{' ...' if n_pending > 10 else ''})", file=sys.stderr)
+
+
+def write_pos_fixes(entries, path):
+    """fixes.txt と同じ形式で書く。節は TAG_KINDS の順、節の中は理由のある修正を先に src/ の順。"""
+    order = src_order()
+    kinds = list(TAG_KINDS)
+    entries = sorted(entries, key=lambda e: (kinds.index(e["kind"]) if e["kind"] in kinds else len(kinds),
+                                             not e["reason"], order.get(head(e["before"]), len(order))))
+    out = [FIXES_HEADER.replace("check.py decide", "pos.py export").replace("本文の誤り", "区分の誤り")]
+    kind = None
+    for e in entries:
+        if e["kind"] != kind:
+            kind = e["kind"]
+            out += ["", f"## {kind}"]
+        out += [""] + ([e["reason"]] if e["reason"] else []) + ["- " + e["before"], "+ " + e["after"]]
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(out) + "\n")
 
 
 def main():
@@ -536,6 +678,13 @@ def main():
     p.add_argument("--b", default="gemma", help="2 つ目の結果のディレクトリ名 (既定: gemma)")
     p.add_argument("--file", help="採否を書いたファイル (省略時は標準入力)")
     p.set_defaults(func=decide_main)
+
+    p = sub.add_parser("export", help="採用した修正を fixes-pos.txt に書き出す")
+    p.add_argument("--a", default="qwen", help="1 つ目の結果のディレクトリ名 (既定: qwen)")
+    p.add_argument("--b", default="gemma", help="2 つ目の結果のディレクトリ名 (既定: gemma)")
+    p.add_argument("-o", "--output", default=os.path.join(os.path.dirname(WORK), "fixes-pos.txt"),
+                   help="書き出すファイル (既定: tools/text-fixes/fixes-pos.txt)")
+    p.set_defaults(func=export_main)
 
     args = ap.parse_args()
     args.func(args)
