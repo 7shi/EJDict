@@ -12,7 +12,10 @@ tag の記録は 1 行 1 見出し:
   {"word": 見出し語, "meaning": 訳語, "pos": [記号...], "issues": [[区分, 種類, 修正案], ...]}
   記号は品詞の記号 1 つ、「,」で繋いだ 2 つ、- (品詞を付けない)、? (決められない) のどれか。
   修正案は区分を直した後の文 (「 / 」で分けたものを含む)。区分の削除は null。
+  区分を分けた指摘 (SPLIT_KINDS) は 4 要素目に分けた後の記号のリストを持つ。
   修正案を書けなかった指摘 (「（保留）」) は [区分, 種類] の 2 要素。
+  修正案が検査に通らないまま送り直しの回数を使い切った指摘は (保留) にし、
+  理由を "rejected": [[区分, 理由], ...] に残す (品詞は捨てない)。
   失敗した見出しは {"word", "meaning", "error"}。
 見出し語と訳語の組で照合し、記録のある見出しは飛ばす。途中で止めても続きから再開でき、
 src/ の訳語が変わった行だけが改めて対象になる。
@@ -71,15 +74,51 @@ def strip_split(text):
     return "".join(c for c in text if c not in SPLIT_CHARS)
 
 
-def check_fix(sense, kind, fix):
-    """修正案の問題を文字列で返す (問題がなければ None)。"""
+def normalize(text):
+    return "".join(c for c in text if c not in "『』 \u3000")
+
+
+def check_fix(sense, kind, fix, split_pos=None):
+    """修正案の問題を文字列で返す (問題がなければ None)。split_pos は分けた後の記号の列。"""
     if any(m in fix for m in NOTE_MARKS):
         return "修正案に説明が入っている"
-    if kind in SPLIT_KINDS and strip_split(fix) != strip_split(sense):
-        return "区切り直しの修正案で訳語が変わっている"
     if fix == sense:
         return "修正案が元の区分と同じ"
+    if kind not in SPLIT_KINDS:
+        return None
+    if strip_split(fix) != strip_split(sense):
+        return "区切り直しの修正案で訳語が変わっている"
+    parts = fix.split(" / ")
+    if split_pos is None:
+        return "分けた後の記号がない"
+    if len(split_pos) != len(parts):
+        return f"分けた後の記号の数が違う ({len(split_pos)}/{len(parts)})"
+    if not all(valid_symbol(x) for x in split_pos):
+        return "分けた後の記号が不正"
+    syms = [set(x.split(",")) for x in split_pos]
+    if kind == "品詞の混在" and len({frozenset(x) for x in syms}) < 2:
+        return "分けた後の品詞が同じ"
+    if kind == "他自の混在" and not (any("他" in x for x in syms) and any("自" in x for x in syms)):
+        return "分けた後に他と自の両方がない"
     return None
+
+
+def check_deletions(senses, issues):
+    """削除の指摘を検査し、{区分: 理由} を返す。"""
+    errors = {}
+    fixes = {it[0]: it[2] for it in issues if len(it) > 2 and it[2]}
+    for it in issues:
+        if len(it) < 3 or it[2] is not None:
+            continue
+        i, kind = it[0], it[1]
+        sense = senses[i - 1]
+        if kind == "重複":
+            if not any(normalize(s) == normalize(sense) for j, s in enumerate(senses, 1) if j < i):
+                errors[i] = "重複の削除だが、同じ訳語の区分が前にない"
+        elif kind == "区切りの過剰":
+            if not any(normalize(sense) in normalize(fixes.get(j, "")) for j in (i - 1, i + 1)):
+                errors[i] = "区切りの過剰の削除だが、隣の区分の修正案につないでいない"
+    return errors
 
 
 def make_body(batch):
@@ -107,36 +146,54 @@ def parse_response(text):
 
 
 def validate(senses, rows):
-    """1 見出し分の行を検査し、(pos, issues) か、エラー文字列を返す。"""
+    """1 見出し分の行を検査する。
+
+    品詞の行の形が崩れていればエラー文字列を返す。そうでなければ (pos, issues, rejected) を返す。
+    rejected は検査に通らなかった指摘で、[区分, 種類, 理由] のリスト (issues には入れない)。
+    """
     if len(rows) != len(senses):
         return f"区分の数が違う ({len(rows)}/{len(senses)})"
-    pos, issues = [], []
+    pos, issues, rejected = [], [], []
     for i, (sense, cols) in enumerate(zip(senses, rows), 1):
         while len(cols) > 2 and not cols[-1]:  # 末尾の空の列
             cols = cols[:-1]
-        if len(cols) not in (2, 4):
-            return f"列の数が 2 でも 4 でもない: {cols}"
+        if len(cols) not in (2, 4, 5):
+            return f"列の数が 2, 4, 5 のどれでもない: {cols}"
         if cols[0].rstrip(".") != str(i):
             return f"番号が違う: {cols}"
         if not valid_symbol(cols[1]):
             return f"記号が不正: {cols}"
         pos.append(cols[1])
-        if len(cols) == 4:
-            kind, fix = cols[2], cols[3]
-            if kind not in TAG_KINDS:
-                return f"種類が不正: {cols}"
-            if not fix:
-                return f"修正案がない: {cols}"
-            if fix == HOLD:
-                issues.append([i, kind])
-                continue
-            if fix == DELETE:
-                issues.append([i, kind, None])
-                continue
-            if err := check_fix(sense, kind, fix):
-                return f"{err}: {cols}"
-            issues.append([i, kind, fix])
-    return pos, issues
+        if len(cols) == 2:
+            continue
+        kind, fix = cols[2], cols[3]
+        split_pos = [x.strip() for x in cols[4].split("/")] if len(cols) == 5 else None
+        if kind not in TAG_KINDS:
+            rejected.append([i, kind, f"種類が不正: {cols}"])
+        elif not fix:
+            rejected.append([i, kind, f"修正案がない: {cols}"])
+        elif fix == HOLD:
+            issues.append([i, kind])
+        elif fix == DELETE:
+            issues.append([i, kind, None])
+        elif err := check_fix(sense, kind, fix, split_pos):
+            rejected.append([i, kind, f"{err}: {cols}"])
+        else:
+            issues.append([i, kind, fix, split_pos] if kind in SPLIT_KINDS else [i, kind, fix])
+    errors = check_deletions(senses, issues)
+    if errors:
+        rejected += [[it[0], it[1], errors[it[0]]] for it in issues if it[0] in errors]
+        issues = [it for it in issues if it[0] not in errors]
+    return pos, issues, rejected
+
+
+def better(a, b):
+    """2 つの結果のうち良い方 (失敗より成功、検査に通らない指摘の少ない方)。"""
+    if isinstance(a, str):
+        return b
+    if isinstance(b, str):
+        return a
+    return b if len(b[2]) < len(a[2]) else a
 
 
 def tag_batch(batch, prompt, args):
@@ -236,30 +293,36 @@ def tag_letter(args, prompt, path, letter, done, todo):
     """1 文字分を処理し、失敗した見出しの数を返す。"""
     meanings = dict(todo)
     items = [(w, split_senses(m)) for w, m in todo]
-    n_ok = n_err = n_found = 0
+    n_ok = n_err = n_found = n_rej = 0
     t0 = time.time()
     with open(path, "a", encoding="utf-8") as out:
         for batch in make_batches(items, args.batch_senses, args.batch_lines):
             results = tag_batch(batch, prompt, args)
             for word, senses in batch:
                 result = results[word]
-                for _ in range(args.retries if isinstance(result, str) else 0):
-                    result = tag_batch([(word, senses)], prompt, args)[word]
-                    if not isinstance(result, str):
+                for _ in range(args.retries):
+                    if not isinstance(result, str) and not result[2]:
                         break
+                    result = better(result, tag_batch([(word, senses)], prompt, args)[word])
                 rec = {"word": word, "meaning": meanings[word]}
                 if isinstance(result, str):
                     rec["error"] = result
                     n_err += 1
                     print(f"  失敗: {word}: {result}", file=sys.stderr)
                 else:
-                    rec["pos"], rec["issues"] = result
+                    rec["pos"], issues, rejected = result
+                    # 検査に通らなかった指摘は、修正案を捨てて (保留) にする
+                    rec["issues"] = sorted(issues + [[i, kind] for i, kind, _ in rejected], key=lambda x: x[0])
+                    if rejected:
+                        rec["rejected"] = [[i, reason] for i, _, reason in rejected]
+                        n_rej += 1
+                        print(f"  修正案を保留: {word}: {rejected[0][2]}", file=sys.stderr)
                     n_ok += 1
                     n_found += bool(rec["issues"])
                 done[(word, rec["meaning"])] = rec
                 out.write(json.dumps(rec, ensure_ascii=False) + "\n")
                 out.flush()
-            print(f"{letter}: {n_ok + n_err}/{len(items)} (指摘あり {n_found}, 失敗 {n_err}) "
+            print(f"{letter}: {n_ok + n_err}/{len(items)} (指摘あり {n_found}, 保留 {n_rej}, 失敗 {n_err}) "
                   f"{time.time() - t0:.0f}s", file=sys.stderr, flush=True)
     return n_err
 
