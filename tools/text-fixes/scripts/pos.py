@@ -4,6 +4,13 @@
   tag  ローカル LLM に区分ごとの品詞を付けさせ、work/<モデル>/tag/<文字>.jsonl に保存する。
        訳語を区分ごとの番号付きの箇条書きにして送る。誤りのある区分には、誤りの種類と修正案も
        その場で書かせる (なぜ直すのかが分かる状態で案を出させるため)
+  compare  2 つのモデルの tag の記録を突き合わせ、work/compare/<A>-<B>/ に書き出す
+       pos.tsv     品詞の食い違った区分 (見出し語, 区分, A の記号, B の記号, 区分の訳語)
+       issues.tsv  どちらかが指摘した区分 (見出し語, 区分, 一致, 区分の訳語,
+                   A の種類, A の修正案, A の分けた後の記号, B の同じ 3 列)
+       一致は 同 (種類と修正案が同じ)、案違 (種類は同じで修正案が違う)、種違 (種類が違う)、
+       A のみ、B のみ。修正案は削除が「（削除）」、修正案のないものが「（保留）」
+       src/ の今の訳語と両方の記録の訳語が同じ行だけを対象にする
 
 区分の分け方、src/ の読み込み、LLM の呼び出しは check.py と共通。
 LLM のプロンプトは PROMPT.md の、サブコマンドと同じ名前の節。
@@ -327,6 +334,77 @@ def tag_letter(args, prompt, path, letter, done, todo):
     return n_err
 
 
+def load_records(name, letters, words):
+    """{(文字, 見出し語): 記録} を src/ の順に返す (src/ の今の訳語と同じ記録だけ)。"""
+    result = {}
+    for letter in letters:
+        done = load_tagged(os.path.join(WORK, name, "tag", f"{letter}.jsonl"))
+        for _, w, m in read_src(letter):
+            if (words is None or w in words) and (rec := done.get((w, m))) and "pos" in rec:
+                result[(letter, w)] = rec
+    return result
+
+
+def issue_cols(issue):
+    """指摘を [種類, 修正案, 分けた後の記号] の 3 列にする。指摘がなければ空の 3 列。"""
+    if issue is None:
+        return ["", "", ""]
+    fix = HOLD if len(issue) < 3 else DELETE if issue[2] is None else issue[2]
+    split = " / ".join(issue[3]) if len(issue) > 3 else ""
+    return [issue[1], fix, split]
+
+
+def issue_match(a, b):
+    if a is None or b is None:
+        return "A のみ" if b is None else "B のみ"
+    if a[1] != b[1]:
+        return "種違"
+    return "同" if issue_cols(a) == issue_cols(b) else "案違"
+
+
+def compare_main(args):
+    letters = parse_letters(args.letters)
+    words = read_words(args.words)
+    a = load_records(args.a, letters, words)
+    b = load_records(args.b, letters, words)
+    outdir = os.path.join(WORK, "compare", f"{args.a}-{args.b}")
+    os.makedirs(outdir, exist_ok=True)
+    n_heads = n_senses = n_agree = 0
+    pos_rows, issue_rows = [], []
+    matches = {}
+    for key, ra in a.items():
+        if (rb := b.get(key)) is None:
+            continue
+        word = key[1]
+        senses = split_senses(ra["meaning"])
+        n_heads += 1
+        for i, (sa, sb) in enumerate(zip(ra["pos"], rb["pos"]), 1):
+            n_senses += 1
+            if sa == sb:
+                n_agree += 1
+            else:
+                pos_rows.append([word, str(i), sa, sb, senses[i - 1]])
+        ia = {it[0]: it for it in ra["issues"]}
+        ib = {it[0]: it for it in rb["issues"]}
+        for i in sorted(ia.keys() | ib.keys()):
+            m = issue_match(ia.get(i), ib.get(i))
+            matches[m] = matches.get(m, 0) + 1
+            issue_rows.append([word, str(i), m, senses[i - 1]]
+                              + issue_cols(ia.get(i)) + issue_cols(ib.get(i)))
+    for fname, rows in (("pos.tsv", pos_rows), ("issues.tsv", issue_rows)):
+        with open(os.path.join(outdir, fname), "w", encoding="utf-8") as f:
+            for row in rows:
+                f.write("\t".join(row) + "\n")
+    print(f"見出し {n_heads} (A のみ {len(a.keys() - b.keys())}, B のみ {len(b.keys() - a.keys())})",
+          file=sys.stderr)
+    if n_senses:
+        print(f"品詞: {n_senses} 区分中 {n_agree} 一致 ({100 * n_agree / n_senses:.1f}%)、"
+              f"{len(pos_rows)} 食い違い", file=sys.stderr)
+    print("指摘: " + ", ".join(f"{k} {v}" for k, v in matches.items()) if matches else "指摘: なし",
+          file=sys.stderr)
+    print(f"出力: {outdir}", file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="command", required=True)
@@ -345,6 +423,13 @@ def main():
     p.add_argument("--batch-senses", type=int, default=40, help="1 回に送る区分数の目安")
     p.add_argument("--batch-lines", type=int, default=20, help="1 回に送る見出しの上限")
     p.set_defaults(func=tag_main)
+
+    p = sub.add_parser("compare", help="2 つのモデルの tag の記録を突き合わせる")
+    p.add_argument("--a", default="qwen", help="1 つ目の結果のディレクトリ名 (既定: qwen)")
+    p.add_argument("--b", default="gemma", help="2 つ目の結果のディレクトリ名 (既定: gemma)")
+    p.add_argument("--words", help="対象の見出し語を 1 行 1 語で書いたファイル")
+    p.add_argument("--letters", help="対象の文字 (例: a-c,x)。省略時は a〜z")
+    p.set_defaults(func=compare_main)
 
     args = ap.parse_args()
     args.func(args)
