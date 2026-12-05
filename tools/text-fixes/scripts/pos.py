@@ -10,7 +10,18 @@
                    A の種類, A の修正案, A の分けた後の記号, B の同じ 3 列)
        一致は 同 (種類と修正案が同じ)、案違 (種類は同じで修正案が違う)、種違 (種類が違う)、
        A のみ、B のみ。修正案は削除が「（削除）」、修正案のないものが「（保留）」
-       src/ の今の訳語と両方の記録の訳語が同じ行だけを対象にする
+       src/ の今の訳語と両方の記録の訳語が同じ行だけを対象にする。
+       採否の記録のある区分は除く
+  decide  採否を work/pos-decisions.tsv に記録する。1 行 1 件で、標準入力 (または --file) から
+       「見出し語<TAB>区分番号<TAB>対象<TAB>採用<TAB>理由」を読む。
+       対象は 品詞 か 指摘。採用はモデルの名前 (その答えを採る)、却下 (指摘を採らない)、
+       保留 (決めずに残す)、人:値 (人が決めた値)、規則:値 (方針を規則として当てた値)
+
+採否の記録 (work/pos-decisions.tsv) は 1 行 1 件:
+  見出し語, 区分の訳語, 対象, 採用, 値, 理由
+  区分は訳語で照合するので、src/ の訳語が変わった区分には当たらない。同じ組は後の行が優先。
+  値は、品詞なら記号、指摘なら採った修正案 (削除は「（削除）」、却下・保留は空)。
+  Claude はモデルの答えから選ぶだけで、値を書かない (人・規則の値は人が決めた方針による)
 
 区分の分け方、src/ の読み込み、LLM の呼び出しは check.py と共通。
 LLM のプロンプトは PROMPT.md の、サブコマンドと同じ名前の節。
@@ -334,6 +345,21 @@ def tag_letter(args, prompt, path, letter, done, todo):
     return n_err
 
 
+DECISIONS = os.path.join(WORK, "pos-decisions.tsv")
+TARGETS = ("品詞", "指摘")
+
+
+def load_decisions():
+    """{(見出し語, 区分の訳語, 対象): [採用, 値, 理由]} を返す。"""
+    result = {}
+    if os.path.exists(DECISIONS):
+        with open(DECISIONS, encoding="utf-8") as f:
+            for line in f:
+                cols = line.rstrip("\n").split("\t")
+                result[tuple(cols[:3])] = cols[3:]
+    return result
+
+
 def load_records(name, letters, words):
     """{(文字, 見出し語): 記録} を src/ の順に返す (src/ の今の訳語と同じ記録だけ)。"""
     result = {}
@@ -372,6 +398,8 @@ def compare_main(args):
     n_heads = n_senses = n_agree = 0
     pos_rows, issue_rows = [], []
     matches = {}
+    decided = load_decisions()
+    n_decided = 0
     for key, ra in a.items():
         if (rb := b.get(key)) is None:
             continue
@@ -382,11 +410,16 @@ def compare_main(args):
             n_senses += 1
             if sa == sb:
                 n_agree += 1
+            elif (word, senses[i - 1], "品詞") in decided:
+                n_decided += 1
             else:
                 pos_rows.append([word, str(i), sa, sb, senses[i - 1]])
         ia = {it[0]: it for it in ra["issues"]}
         ib = {it[0]: it for it in rb["issues"]}
         for i in sorted(ia.keys() | ib.keys()):
+            if (word, senses[i - 1], "指摘") in decided:
+                n_decided += 1
+                continue
             m = issue_match(ia.get(i), ib.get(i))
             matches[m] = matches.get(m, 0) + 1
             issue_rows.append([word, str(i), m, senses[i - 1]]
@@ -402,7 +435,74 @@ def compare_main(args):
               f"{len(pos_rows)} 食い違い", file=sys.stderr)
     print("指摘: " + ", ".join(f"{k} {v}" for k, v in matches.items()) if matches else "指摘: なし",
           file=sys.stderr)
+    print(f"採否の記録で除いたもの: {n_decided}", file=sys.stderr)
     print(f"出力: {outdir}", file=sys.stderr)
+
+
+def decide_value(target, choice, ra, rb, args, i):
+    """採用から値を求める。不正なら ValueError。"""
+    if choice in ("却下", "保留"):
+        if choice == "却下" and target == "品詞":
+            raise ValueError("品詞に却下は使えない")
+        return ""
+    for prefix in ("人:", "規則:"):
+        if choice.startswith(prefix):
+            value = choice[len(prefix):]
+            if target == "品詞" and not valid_symbol(value):
+                raise ValueError(f"記号が不正: {value}")
+            if not value:
+                raise ValueError("値がない")
+            return value
+    recs = {args.a: ra, args.b: rb}
+    if choice not in recs:
+        raise ValueError(f"採用が不正: {choice}")
+    rec = recs[choice]
+    if rec is None:
+        raise ValueError(f"{choice} の記録がない")
+    if target == "品詞":
+        return rec["pos"][i - 1]
+    issue = next((it for it in rec["issues"] if it[0] == i), None)
+    if issue is None:
+        raise ValueError(f"{choice} はこの区分を指摘していない")
+    if len(issue) < 3:
+        raise ValueError(f"{choice} の指摘には修正案がない")
+    return DELETE if issue[2] is None else issue[2]
+
+
+def decide_main(args):
+    f = open(args.file, encoding="utf-8") if args.file else sys.stdin
+    lines = [line.rstrip("\n") for line in f if line.strip()]
+    src = {w: (letter, m) for letter in parse_letters(None) for _, w, m in read_src(letter)}
+    out, n_err = [], 0
+    for line in lines:
+        cols = line.split("\t")
+        try:
+            if len(cols) != 5:
+                raise ValueError("列の数が 5 でない")
+            word, num, target, choice, reason = cols
+            if target not in TARGETS:
+                raise ValueError(f"対象が不正: {target}")
+            if word not in src:
+                raise ValueError("見出し語が src/ にない")
+            letter, meaning = src[word]
+            senses = split_senses(meaning)
+            i = int(num)
+            if not 1 <= i <= len(senses):
+                raise ValueError(f"区分番号が範囲外 (1〜{len(senses)})")
+            ra = load_tagged(os.path.join(WORK, args.a, "tag", f"{letter}.jsonl")).get((word, meaning))
+            rb = load_tagged(os.path.join(WORK, args.b, "tag", f"{letter}.jsonl")).get((word, meaning))
+            value = decide_value(target, choice, ra, rb, args, i)
+            out.append([word, senses[i - 1], target, choice, value, reason])
+        except ValueError as e:
+            n_err += 1
+            print(f"エラー: {e}: {line}", file=sys.stderr)
+    if n_err:
+        print(f"{n_err} 件のエラーがあるので、記録しない", file=sys.stderr)
+        sys.exit(1)
+    with open(DECISIONS, "a", encoding="utf-8") as f:
+        for row in out:
+            f.write("\t".join(row) + "\n")
+    print(f"{len(out)} 件を記録した: {DECISIONS}", file=sys.stderr)
 
 
 def main():
@@ -430,6 +530,12 @@ def main():
     p.add_argument("--words", help="対象の見出し語を 1 行 1 語で書いたファイル")
     p.add_argument("--letters", help="対象の文字 (例: a-c,x)。省略時は a〜z")
     p.set_defaults(func=compare_main)
+
+    p = sub.add_parser("decide", help="採否を記録する")
+    p.add_argument("--a", default="qwen", help="1 つ目の結果のディレクトリ名 (既定: qwen)")
+    p.add_argument("--b", default="gemma", help="2 つ目の結果のディレクトリ名 (既定: gemma)")
+    p.add_argument("--file", help="採否を書いたファイル (省略時は標準入力)")
+    p.set_defaults(func=decide_main)
 
     args = ap.parse_args()
     args.func(args)
