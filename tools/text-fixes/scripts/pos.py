@@ -1,0 +1,262 @@
+"""ejdict-hand の訳語の意味区分ごとに品詞を付ける (標準ライブラリのみ)。
+
+サブコマンド (リポジトリの最上位で python3 tools/text-fixes/scripts/pos.py <サブコマンド> ...):
+  tag  ローカル LLM に区分ごとの品詞を付けさせ、work/<モデル>/tag/<文字>.jsonl に保存する。
+       訳語を区分ごとの番号付きの箇条書きにして送る。誤りのある区分には、誤りの種類と修正案も
+       その場で書かせる (なぜ直すのかが分かる状態で案を出させるため)
+
+区分の分け方、src/ の読み込み、LLM の呼び出しは check.py と共通。
+LLM のプロンプトは PROMPT.md の、サブコマンドと同じ名前の節。
+
+tag の記録は 1 行 1 見出し:
+  {"word": 見出し語, "meaning": 訳語, "pos": [記号...], "issues": [[区分, 種類, 修正案], ...]}
+  記号は品詞の記号 1 つ、「,」で繋いだ 2 つ、- (品詞を付けない)、? (決められない) のどれか。
+  修正案は区分を直した後の文 (「 / 」で分けたものを含む)。区分の削除は null。
+  失敗した見出しは {"word", "meaning", "error"}。
+見出し語と訳語の組で照合し、記録のある見出しは飛ばす。途中で止めても続きから再開でき、
+src/ の訳語が変わった行だけが改めて対象になる。
+
+使い方:
+  STRATA_HOST=host python3 tools/text-fixes/scripts/pos.py tag --provider strata --words 語.txt
+  OLLAMA_HOST=host python3 tools/text-fixes/scripts/pos.py tag --provider ollama --letters a-c
+"""
+
+import argparse
+import json
+import os
+import sys
+import time
+
+from check import (DEFAULT_NAMES, KINDS, WORK, CallError, load_prompt, parse_letters,
+                   read_src, read_words, split_senses)
+from llm import PROVIDERS, chat, content_of
+
+POS = "名代形副他自前接間冠助縮略"
+NO_POS = "-"
+UNDECIDED = "?"
+DELETE = "（削除）"
+
+# tag で報告させる誤りの種類。品詞の区切りに関わるものを先に置く。
+# 括弧の対応は check.py で機械的に検出でき、見出し語の綴りは区分の誤りではないので除く
+TAG_KINDS = {
+    "品詞の混在": "1 つの区分に品詞の違う訳語が並んでいる",
+    "他自の混在": "1 つの区分に他動詞の訳語と自動詞の訳語が並んでいる",
+    "参照の誤り": "「=X」の参照先が見出し語自身か、存在しない語",
+    **{k: v for k, v in KINDS.items() if k not in ("括弧", "括弧の巻き込み", "見出し語の綴りの誤り")},
+}
+
+# 出力の上限 (トークン)。繰り返しに入って止まらなくなるのを打ち切る。
+# 区分の行は 5 トークン前後。修正案は元の区分と同じくらいの長さなので、訳語の文字数の 2 倍を足す
+MAX_TOKENS_BASE = 300
+MAX_TOKENS_PER_SENSE = 20
+MAX_TOKENS_PER_CHAR = 2
+
+
+def valid_symbol(sym):
+    if sym in (NO_POS, UNDECIDED):
+        return True
+    parts = sym.split(",")
+    return len(parts) <= 2 and len(set(parts)) == len(parts) and all(p in POS for p in parts)
+
+
+def make_body(batch):
+    lines = ["誤りの種類:"]
+    lines += [f"- {kind}: {desc}" for kind, desc in TAG_KINDS.items()]
+    lines += ["", "以下が入力です。"]
+    for word, senses in batch:
+        lines += ["", f"## {word}"] + [f"{i}. {s}" for i, s in enumerate(senses, 1)]
+    return "\n".join(lines) + "\n"
+
+
+def parse_response(text):
+    """返答を {見出し語: [[列...], ...]} にする (同じ見出し語は最初のもの)。"""
+    result, current = {}, None
+    for line in text.splitlines():
+        line = line.rstrip("\r")
+        if line.startswith("```"):
+            continue
+        if line.startswith("## "):
+            word = line[3:].strip()
+            current = None if word in result else result.setdefault(word, [])
+        elif line.strip() and current is not None:
+            current.append([c.strip() for c in line.split("\t")])
+    return result
+
+
+def validate(senses, rows):
+    """1 見出し分の行を検査し、(pos, issues) か、エラー文字列を返す。"""
+    if len(rows) != len(senses):
+        return f"区分の数が違う ({len(rows)}/{len(senses)})"
+    pos, issues = [], []
+    for i, (sense, cols) in enumerate(zip(senses, rows), 1):
+        while len(cols) > 2 and not cols[-1]:  # 末尾の空の列
+            cols = cols[:-1]
+        if len(cols) not in (2, 4):
+            return f"列の数が 2 でも 4 でもない: {cols}"
+        if cols[0].rstrip(".") != str(i):
+            return f"番号が違う: {cols}"
+        if not valid_symbol(cols[1]):
+            return f"記号が不正: {cols}"
+        pos.append(cols[1])
+        if len(cols) == 4:
+            kind, fix = cols[2], cols[3]
+            if kind not in TAG_KINDS:
+                return f"種類が不正: {cols}"
+            if not fix:
+                return f"修正案がない: {cols}"
+            if fix == sense:
+                return f"修正案が元の区分と同じ: {cols}"
+            issues.append([i, kind, None if fix == DELETE else fix])
+    return pos, issues
+
+
+def tag_batch(batch, prompt, args):
+    """batch を送り、{見出し語: (pos, issues) またはエラー文字列} を返す。通信の失敗は CallError。"""
+    n_senses = sum(len(s) for _, s in batch)
+    n_chars = sum(len(x) for _, s in batch for x in s)
+    max_tokens = MAX_TOKENS_BASE + MAX_TOKENS_PER_SENSE * n_senses + MAX_TOKENS_PER_CHAR * n_chars
+    try:
+        # temperature は指定しない (サーバーの既定値)。0 にすると繰り返しに入りやすい
+        res = chat([{"role": "user", "content": prompt + make_body(batch)}],
+                   provider=args.provider, model=args.model, host=args.host,
+                   timeout=args.timeout, max_tokens=max_tokens)
+    except Exception as e:
+        # 通信の失敗はデータの問題ではないので記録せずに止める (再実行で続きから)
+        raise CallError(e) from e
+    if res["choices"][0].get("finish_reason") == "length":
+        # 打ち切られた組は全体を失敗にする (1 見出しずつ送り直される)
+        return {word: f"出力が上限 ({max_tokens}) で打ち切られた" for word, _ in batch}
+    parsed = parse_response(content_of(res))
+    result = {}
+    for word, senses in batch:
+        rows = parsed.get(word)
+        result[word] = "返答に見出しがない" if rows is None else validate(senses, rows)
+    return result
+
+
+def make_batches(items, max_senses, max_lines):
+    batch, n = [], 0
+    for item in items:
+        k = len(item[1])
+        if batch and (n + k > max_senses or len(batch) >= max_lines):
+            yield batch
+            batch, n = [], 0
+        batch.append(item)
+        n += k
+    if batch:
+        yield batch
+
+
+def load_tagged(path):
+    """記録を {(見出し語, 訳語): 記録} で返す。同じ組は後の記録が優先。"""
+    done = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for line in f:
+                rec = json.loads(line)
+                done[(rec["word"], rec["meaning"])] = rec
+    return done
+
+
+def compact(path, letter, done):
+    """src/ の今の行に対応する記録だけを src/ の順に書き直す。"""
+    recs = [done[k] for _, w, m in read_src(letter) if (k := (w, m)) in done]
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        for rec in recs:
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    os.replace(tmp, path)
+
+
+def tag_main(args):
+    prompt = load_prompt("tag")
+    words = read_words(args.words)
+    outdir = os.path.join(WORK, args.name or DEFAULT_NAMES[args.provider], "tag")
+    os.makedirs(outdir, exist_ok=True)
+    remaining = args.limit
+    n_err = 0
+    try:
+        for letter in parse_letters(args.letters):
+            path = os.path.join(outdir, f"{letter}.jsonl")
+            done = load_tagged(path)
+            todo = [(w, m) for _, w, m in read_src(letter)
+                    if (words is None or w in words) and "error" in done.get((w, m), {"error": ""})]
+            if remaining is not None:
+                todo = todo[:remaining]
+                remaining -= len(todo)
+            if not todo:
+                continue
+            if args.dry_run:
+                print(f"{letter}: 対象 {len(todo)} 語", file=sys.stderr)
+                items = [(w, split_senses(m)) for w, m in todo]
+                print(prompt + make_body(next(make_batches(items, args.batch_senses, args.batch_lines))))
+                return
+            try:
+                n_err += tag_letter(args, prompt, path, letter, done, todo)
+            finally:
+                compact(path, letter, done)
+            if remaining == 0:
+                break
+    except CallError as e:
+        print(f"呼び出しの失敗で中断: {e.__cause__}", file=sys.stderr)
+        sys.exit(2)
+    sys.exit(1 if n_err else 0)
+
+
+def tag_letter(args, prompt, path, letter, done, todo):
+    """1 文字分を処理し、失敗した見出しの数を返す。"""
+    meanings = dict(todo)
+    items = [(w, split_senses(m)) for w, m in todo]
+    n_ok = n_err = n_found = 0
+    t0 = time.time()
+    with open(path, "a", encoding="utf-8") as out:
+        for batch in make_batches(items, args.batch_senses, args.batch_lines):
+            results = tag_batch(batch, prompt, args)
+            for word, senses in batch:
+                result = results[word]
+                for _ in range(args.retries if isinstance(result, str) else 0):
+                    result = tag_batch([(word, senses)], prompt, args)[word]
+                    if not isinstance(result, str):
+                        break
+                rec = {"word": word, "meaning": meanings[word]}
+                if isinstance(result, str):
+                    rec["error"] = result
+                    n_err += 1
+                    print(f"  失敗: {word}: {result}", file=sys.stderr)
+                else:
+                    rec["pos"], rec["issues"] = result
+                    n_ok += 1
+                    n_found += bool(rec["issues"])
+                done[(word, rec["meaning"])] = rec
+                out.write(json.dumps(rec, ensure_ascii=False) + "\n")
+                out.flush()
+            print(f"{letter}: {n_ok + n_err}/{len(items)} (指摘あり {n_found}, 失敗 {n_err}) "
+                  f"{time.time() - t0:.0f}s", file=sys.stderr, flush=True)
+    return n_err
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    sub = ap.add_subparsers(dest="command", required=True)
+
+    p = sub.add_parser("tag", help="ローカル LLM に区分ごとの品詞を付けさせる")
+    p.add_argument("--provider", choices=PROVIDERS, default="strata")
+    p.add_argument("--model", help="モデル名 (省略時は provider ごとの既定)")
+    p.add_argument("--host", help="[http://]host[:port] (STRATA_HOST / OLLAMA_HOST より優先)")
+    p.add_argument("--timeout", type=float, default=600)
+    p.add_argument("--name", help="結果のディレクトリ名 (既定: strata→qwen, ollama→gemma)")
+    p.add_argument("--retries", type=int, default=2, help="失敗した見出しを単独で送り直す回数")
+    p.add_argument("--limit", type=int, help="処理する見出しの上限")
+    p.add_argument("--dry-run", action="store_true", help="対象の数と最初のリクエストを表示して終了")
+    p.add_argument("--words", help="対象の見出し語を 1 行 1 語で書いたファイル")
+    p.add_argument("--letters", help="対象の文字 (例: a-c,x)。省略時は a〜z")
+    p.add_argument("--batch-senses", type=int, default=40, help="1 回に送る区分数の目安")
+    p.add_argument("--batch-lines", type=int, default=20, help="1 回に送る見出しの上限")
+    p.set_defaults(func=tag_main)
+
+    args = ap.parse_args()
+    args.func(args)
+
+
+if __name__ == "__main__":
+    main()

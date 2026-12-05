@@ -338,10 +338,12 @@ def scan_main(args):
 
 def load_prompt(name):
     """PROMPT.md の「## <name>」の節の文を返す。"""
-    sections, current = {}, None
+    sections, current, fenced = {}, None, False
     with open(PROMPTS, encoding="utf-8") as f:
         for line in f:
-            if line.startswith("## "):
+            if line.startswith("```"):
+                fenced = not fenced
+            if line.startswith("## ") and not fenced:
                 current = line[3:].strip()
                 sections[current] = []
             elif current is not None:
