@@ -12,6 +12,7 @@ tag の記録は 1 行 1 見出し:
   {"word": 見出し語, "meaning": 訳語, "pos": [記号...], "issues": [[区分, 種類, 修正案], ...]}
   記号は品詞の記号 1 つ、「,」で繋いだ 2 つ、- (品詞を付けない)、? (決められない) のどれか。
   修正案は区分を直した後の文 (「 / 」で分けたものを含む)。区分の削除は null。
+  修正案を書けなかった指摘 (「（保留）」) は [区分, 種類] の 2 要素。
   失敗した見出しは {"word", "meaning", "error"}。
 見出し語と訳語の組で照合し、記録のある見出しは飛ばす。途中で止めても続きから再開でき、
 src/ の訳語が変わった行だけが改めて対象になる。
@@ -35,6 +36,13 @@ POS = "名代形副他自前接間冠助縮略"
 NO_POS = "-"
 UNDECIDED = "?"
 DELETE = "（削除）"
+HOLD = "（保留）"
+
+# 区切り直すだけの種類。修正案は、区切りの記号と空白を除けば元の区分と同じ文字の並びになる
+SPLIT_KINDS = ("品詞の混在", "他自の混在", "区切りの不足")
+SPLIT_CHARS = set(" \u3000/,;・、，；")
+# 修正案に書かせない説明の印
+NOTE_MARKS = ("※", "注:", "注：")
 
 # tag で報告させる誤りの種類。品詞の区切りに関わるものを先に置く。
 # 括弧の対応は check.py で機械的に検出でき、見出し語の綴りは区分の誤りではないので除く
@@ -57,6 +65,21 @@ def valid_symbol(sym):
         return True
     parts = sym.split(",")
     return len(parts) <= 2 and len(set(parts)) == len(parts) and all(p in POS for p in parts)
+
+
+def strip_split(text):
+    return "".join(c for c in text if c not in SPLIT_CHARS)
+
+
+def check_fix(sense, kind, fix):
+    """修正案の問題を文字列で返す (問題がなければ None)。"""
+    if any(m in fix for m in NOTE_MARKS):
+        return "修正案に説明が入っている"
+    if kind in SPLIT_KINDS and strip_split(fix) != strip_split(sense):
+        return "区切り直しの修正案で訳語が変わっている"
+    if fix == sense:
+        return "修正案が元の区分と同じ"
+    return None
 
 
 def make_body(batch):
@@ -104,9 +127,15 @@ def validate(senses, rows):
                 return f"種類が不正: {cols}"
             if not fix:
                 return f"修正案がない: {cols}"
-            if fix == sense:
-                return f"修正案が元の区分と同じ: {cols}"
-            issues.append([i, kind, None if fix == DELETE else fix])
+            if fix == HOLD:
+                issues.append([i, kind])
+                continue
+            if fix == DELETE:
+                issues.append([i, kind, None])
+                continue
+            if err := check_fix(sense, kind, fix):
+                return f"{err}: {cols}"
+            issues.append([i, kind, fix])
     return pos, issues
 
 
