@@ -558,7 +558,7 @@ def compare_main(args):
 
 
 def issue_of(rec, i):
-    return next((it for it in rec["issues"] if it[0] == i), None) if rec else None
+    return next((it for it in rec.get("issues", []) if it[0] == i), None) if rec else None
 
 
 def decide_value(target, choice, ra, rb, args, i):
