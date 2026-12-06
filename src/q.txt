@@ -104,7 +104,7 @@ quasi	「(実質的には違うが)見たところでは」「いくぶんか;�
 quasi-stellar object	準星 = qso = quasar 恒星状天体
 quatrain	(詩を構成する)四行連[句];四行詩
 quatrefoil	(特に紋章で)四つ葉
-quaver	(声が)震える / 震わす; 震え声で歌う[言う] (out, forth); (楽器で)震音を出す / 震え声; 震音; 〔英〕八分音符
+quaver	(声が)震える / 震わす / 震え声で歌う[言う] (out, forth); (楽器で)震音を出す / 震え声; 震音; 〔英〕八分音符
 quavery	震える,震え声の
 quay	はとば,埠頭(ふとう)
 quean	売春婦,あばずれ
