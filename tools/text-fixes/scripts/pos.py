@@ -22,6 +22,16 @@
          人:値         人が決めた値
          規則:値       方針を規則として当てた値
        説明は fixes-pos.txt の理由の行になる (修正前後の行と種類だけでは意図が分からないものに書く)
+  rules  feat/part-of-speech で人が決めた方針 (PLAN.md 1.5) を規則として当て、採用「規則:値」で
+       work/pos-decisions.tsv に記録する (--write のとき。省略時は当てる区分を表示するだけ)。
+         語源    語源の説明だけの区分 → -
+         参照    「=X」だけの区分 → - (n't の短縮形と、どちらかのモデルが 縮 とした区分は除く)
+         英語    訳語が英語だけの区分 → - (除くものは参照と同じ)
+         not     n't の短縮形の「… not の短縮形」 → 助
+         変化形  「Xの過去形」などの区分 → 元の語 X の、その変化を持つ品詞 (他・自・助、形・副、名) の
+                 最初の区分の品詞。その区分より前に決まっていない区分があれば当てない
+       語源・参照・英語は両モデルで決まった区分にも当て、not・変化形は食い違った区分だけに当てる。
+       採否の記録のある区分には当てない
   export  すべての指摘の採否が決まった見出しのうち、採用した修正のあるものを fixes-pos.txt に書き出す
        (形式は fixes.txt と同じ。apply.py --fixes で src/ に当てる)
 
@@ -53,6 +63,7 @@ src/ の訳語が変わった行と、記録より後に再試行の採否が付
   STRATA_HOST=host python3 tools/text-fixes/scripts/pos.py tag --provider strata --words 語.txt
   OLLAMA_HOST=host python3 tools/text-fixes/scripts/pos.py tag --provider ollama --letters a-c
   python3 tools/text-fixes/scripts/pos.py compare
+  python3 tools/text-fixes/scripts/pos.py rules --write
   python3 tools/text-fixes/scripts/pos.py decide --file 判定.tsv
   python3 tools/text-fixes/scripts/pos.py export
   python3 tools/text-fixes/scripts/apply.py --fixes tools/text-fixes/fixes-pos.txt --write
@@ -62,6 +73,7 @@ import argparse
 import datetime
 import json
 import os
+import re
 import sys
 import time
 
@@ -647,6 +659,120 @@ def write_pos_fixes(entries, path):
         f.write("\n".join(out) + "\n")
 
 
+# rules: feat/part-of-speech で人が決めた方針 (PLAN.md 1.5) のうち、機械的に当てられるもの
+LABELS = re.compile(r"^(?:\s*(?:《[^》]*》|〔[^〕]*〕|〈[CU]〉|\([^)]*\)))*\s*")
+CJK = re.compile(r"[　-鿿＀-￯]")
+REFERENCE = re.compile(r"=\s*([^=;:(（《]+?)\s*(\d+)?")
+ETYMOLOGY = re.compile(r"(に由来|が語源。?)$")
+NOT = re.compile(r"\bnot\s*の短縮形$")
+INFLECTION = re.compile(r"^(.+?)\s*の\s*([過去現在分詞一二三人称単数複数直説法比較級最上形・、,()（）\s]+)$")
+INFLECTION_KINDS = [(re.compile(r"過去|分詞|人称|現在形"), ("他", "自", "助"), "変化形 (動詞)"),
+                    (re.compile(r"比較級|最上級"), ("形", "副"), "変化形 (比較)"),
+                    (re.compile(r"複数"), ("名",), "変化形 (複数)")]
+RULE_ETYMOLOGY = "方針 (人): 語源の説明だけの区分は品詞を付けない"
+RULE_REFERENCE = "方針 (人): 「=X」だけの区分は品詞を付けない (参照先で分かる)"
+RULE_ENGLISH = "方針 (人): 訳語が英語だけの区分 (略語の展開など) は品詞を付けない (英語の語で分かる)"
+RULE_NOT = "方針 (PLAN 1.5): be 動詞・助動詞と not の短縮形は 助"
+
+
+def rule_any(word, sense, pair):
+    """両モデルで決まった区分にも当てる規則 (語源・参照・英語)。(記号, 理由) または None。
+    n't の短縮形と、どちらかのモデルが 縮 とした区分は、参照・英語の規則から除く
+    (縮 かどうかは人が決める。'twas =it was は 縮)。"""
+    s = LABELS.sub("", sense).strip()
+    if ETYMOLOGY.search(s) and not re.search(r"[,;・]", s):  # 訳語の後に語源を添えたもの (honcho 1) は除く
+        return NO_POS, RULE_ETYMOLOGY
+    if word.endswith("n't") or "縮" in pair:
+        return None
+    t = re.sub(r"\s*\{[^}]*\}\s*(\d*)", r" \1", s).replace("『", "").replace("』", "").strip()
+    m = REFERENCE.fullmatch(t)
+    if m and not CJK.search(m.group(1)):
+        return NO_POS, RULE_REFERENCE
+    if s and not s.startswith("=") and re.search(r"[A-Za-z]", s) and not CJK.search(s):
+        return NO_POS, RULE_ENGLISH
+    return None
+
+
+def first_pos(pos, allowed):
+    """品詞列のうち allowed に入る最初の区分の (品詞, 区分番号)。その区分より前に、
+    決まっていない区分 (?・-・2 つの記号で allowed に掛かるもの) があれば (None, 番号)。"""
+    for j, p in enumerate(pos, 1):
+        parts = p.split(",")
+        if p in (UNDECIDED, NO_POS) or (len(parts) > 1 and set(parts) & set(allowed)):
+            return None, j
+        if p in allowed:
+            return p, j
+    return None, None
+
+
+def rule_undecided(word, sense, effective, spell):
+    """両モデルで決まらなかった区分に当てる規則 (not の短縮形・変化形)。(記号, 理由) または None。"""
+    s = LABELS.sub("", sense).strip()
+    if word.endswith("n't") and NOT.search(s):
+        return "助", RULE_NOT
+    m = INFLECTION.match(s)
+    if not m or s.startswith("="):
+        return None
+    name = m.group(1).strip()
+    base = spell.get(name) or next((spell[n.strip()] for n in name.split(",") if n.strip() in spell), None)
+    if not base or base == word or base not in effective:
+        return None
+    for pattern, allowed, label in INFLECTION_KINDS:
+        if pattern.search(m.group(2)):
+            p, j = first_pos(effective[base], allowed)
+            return (p, f"方針 (PLAN 1.5): {label}は元の語の最初の該当区分 ({base} {j})") if p else None
+    return None
+
+
+def rules_main(args):
+    decided = load_decisions()
+    a = load_records(args.a, parse_letters(None), None)
+    b = load_records(args.b, parse_letters(None), None)
+    # 区分ごとの決まった品詞 (採否の記録、なければ両モデルの一致、どちらもなければ ?)
+    effective, spell = {}, {}
+    for key, ra in a.items():
+        if (rb := b.get(key)) is None:
+            continue
+        word = key[1]
+        senses = split_senses(ra["meaning"])
+        pos = []
+        for i, (pa, pb) in enumerate(zip(ra["pos"], rb["pos"]), 1):
+            d = decided.get((word, senses[i - 1], "品詞"))
+            pos.append(d["値"] if d and d["値"] else pa if pa == pb else UNDECIDED)
+        effective[word] = pos
+        for name in word.split(","):
+            spell.setdefault(name.strip(), word)
+    out = []
+    for key, ra in a.items():
+        if (rb := b.get(key)) is None:
+            continue
+        word = key[1]
+        senses = split_senses(ra["meaning"])
+        for i, (pa, pb) in enumerate(zip(ra["pos"], rb["pos"]), 1):
+            sense = senses[i - 1]
+            if (word, sense, "品詞") in decided:
+                continue
+            got = rule_any(word, sense, (pa, pb))
+            if not got and pa != pb:
+                got = rule_undecided(word, sense, effective, spell)
+            if not got or (pa == pb == got[0]):
+                continue
+            out.append([word, sense, "品詞", "", "規則:" + got[0], got[0], got[1], "", now()])
+            print(f"{word}\t{i}\t{pa}\t{pb}\t{got[0]}\t{got[1]}\t{sense}")
+    summary = {}
+    for row in out:
+        label = re.sub(r" \([^()]* \d+\)$", "", row[6])
+        summary[label] = summary.get(label, 0) + 1
+    for label, n in sorted(summary.items(), key=lambda x: -x[1]):
+        print(f"{n}\t{label}", file=sys.stderr)
+    print(f"{len(out)} 区分", file=sys.stderr)
+    if args.write and out:
+        with open(DECISIONS, "a", encoding="utf-8") as f:
+            for row in out:
+                f.write("\t".join(row) + "\n")
+        print(f"記録した: {DECISIONS}", file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="command", required=True)
@@ -678,6 +804,12 @@ def main():
     p.add_argument("--b", default="gemma", help="2 つ目の結果のディレクトリ名 (既定: gemma)")
     p.add_argument("--file", help="採否を書いたファイル (省略時は標準入力)")
     p.set_defaults(func=decide_main)
+
+    p = sub.add_parser("rules", help="人が決めた方針を規則として当てる")
+    p.add_argument("--a", default="qwen", help="1 つ目の結果のディレクトリ名 (既定: qwen)")
+    p.add_argument("--b", default="gemma", help="2 つ目の結果のディレクトリ名 (既定: gemma)")
+    p.add_argument("--write", action="store_true", help="採否の記録に書く (省略時は表示だけ)")
+    p.set_defaults(func=rules_main)
 
     p = sub.add_parser("export", help="採用した修正を fixes-pos.txt に書き出す")
     p.add_argument("--a", default="qwen", help="1 つ目の結果のディレクトリ名 (既定: qwen)")
