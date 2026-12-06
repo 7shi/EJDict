@@ -16,7 +16,8 @@
        「見出し語<TAB>区分番号<TAB>対象<TAB>採用<TAB>理由[<TAB>説明]」を読む。
        対象は 品詞 か 指摘。採用は次のどれか:
          モデルの名前  その答えを採る
-         却下          指摘を採らない (指摘が誤り)
+         却下          指摘を採らない (指摘が誤り)。品詞では、どちらの記号も合わない (値は ?)。
+                       品詞の却下は再試行と同じく、次の tag でその見出しを出させ直す (部分的なやり直し)
          再試行        指摘は採るが修正案が悪い。理由を添えて、次の tag でその見出しを出させ直す
          保留          決めずに残す
          人:値         人が決めた値
@@ -41,7 +42,7 @@
   種類は指摘の種類 (採ったモデルの指摘、または指摘したモデルのもの)。品詞は空。
   値は、品詞なら記号、指摘なら採った修正案 (削除は「（削除）」、却下・再試行・保留は空)。
   Claude はモデルの答えから選ぶだけで、値を書かない (人・規則の値は人が決めた方針による)
-  再試行は、それより後の tag の記録がある区分では効かない (改めて compare に出る)
+  再試行と品詞の却下は、それより後の tag の記録がある区分では効かない (改めて compare に出る)
 
 区分の分け方、src/ の読み込み、プロンプトの読み込みは common.py にある (check.py と共通)。
 LLM のプロンプトは PROMPT.md の、サブコマンドと同じ名前の節。
@@ -59,7 +60,8 @@ tag の記録は 1 行 1 見出し:
   失敗した見出しは {"word", "meaning", "error"}。どの記録にも書いた時刻 "at" が付く。
   出させ直した記録は同じファイルに積み、最新のものを使う (前の記録は消さない)。
 見出し語と訳語の組で照合し、記録のある見出しは飛ばす。途中で止めても続きから再開でき、
-src/ の訳語が変わった行と、記録より後に再試行の採否が付いた見出しだけが改めて対象になる。
+src/ の訳語が変わった行と、記録より後に再試行 (品詞では却下) の採否が付いた見出しだけが
+改めて対象になる。
 
 使い方:
   STRATA_HOST=host python3 tools/text-fixes/scripts/pos.py tag --provider strata --words 語.txt
@@ -177,10 +179,16 @@ def make_body(batch, retries=None):
     lines += ["", "以下が入力です。"]
     for word, senses in batch:
         lines += ["", f"## {word}"] + [f"{i}. {s}" for i, s in enumerate(senses, 1)]
-        notes = (retries or {}).get(word)
-        if notes:
+        notes = (retries or {}).get(word) or []
+        pos_notes = [n for n in notes if n[1] == "品詞"]
+        fix_notes = [n for n in notes if n[1] != "品詞"]
+        if pos_notes:
+            lines.append("前回の品詞 (採用されなかった):")
+            for i, _, symbol, reason in pos_notes:
+                lines.append(f"- 区分 {i}: {symbol} (採用されなかった理由: {reason})")
+        if fix_notes:
             lines.append("前回の修正案 (採用されなかった):")
-            for i, kind, fix, reason in notes:
+            for i, kind, fix, reason in fix_notes:
                 prev = f"{kind}: {fix}" if kind else "指摘なし"
                 lines.append(f"- 区分 {i}: {prev} (採用されなかった理由: {reason})")
     return "\n".join(lines) + "\n"
@@ -332,14 +340,23 @@ def compact(path, letter):
     os.replace(tmp, path)
 
 
+def is_redo(d):
+    """出させ直す採否 (指摘の再試行、品詞の却下) なら True。"""
+    return d["採用"] == RETRY or (d["対象"] == "品詞" and d["採用"] == REJECT)
+
+
 def retry_notes(word, meaning, rec, decisions):
-    """記録より後に再試行の採否が付いた区分の [(区分, 前回の種類, 前回の修正案, 理由)] を返す。"""
+    """記録より後に出させ直す採否が付いた区分の [(区分, 前回の種類, 前回の答え, 理由)] を返す。
+    品詞の却下は、種類を「品詞」、前回の答えをそのモデルの記号にする。"""
     notes = []
     at = rec.get("at", "") if rec else ""
     prev = {it[0]: it for it in rec.get("issues", [])} if rec else {}
     for i, sense in enumerate(split_senses(meaning), 1):
+        d = decisions.get((word, sense, "品詞"))
+        if d and is_redo(d) and d["時刻"] > at:
+            notes.append((i, "品詞", rec["pos"][i - 1] if rec else "", d["理由"]))
         d = decisions.get((word, sense, "指摘"))
-        if d and d["採用"] == RETRY and d["時刻"] > at:
+        if d and is_redo(d) and d["時刻"] > at:
             it = prev.get(i)
             kind, fix = (issue_cols(it)[:2] if it else ("", ""))
             notes.append((i, kind, fix, d["理由"]))
@@ -434,6 +451,7 @@ DECISIONS = os.path.join(WORK, "pos-decisions.tsv")
 DECISION_COLUMNS = ("見出し語", "区分の訳語", "対象", "種類", "採用", "値", "理由", "説明", "時刻")
 TARGETS = ("品詞", "指摘")
 RETRY = "再試行"
+REJECT = "却下"
 PENDING = (RETRY, "保留")
 
 
@@ -450,11 +468,12 @@ def load_decisions():
 
 def is_decided(decisions, word, sense, target, rec_a, rec_b):
     """採否が決まっていて compare に出さなくてよければ True。
-    再試行は、どちらかのモデルにそれより後の記録があれば決まっていない扱い (改めて判定する)。"""
+    再試行と品詞の却下は、どちらかのモデルにそれより後の記録があれば決まっていない扱い
+    (改めて判定する)。"""
     d = decisions.get((word, sense, target))
     if d is None:
         return False
-    if d["採用"] == RETRY:
+    if is_redo(d):
         return not any(r and r.get("at", "") > d["時刻"] for r in (rec_a, rec_b))
     return True
 
@@ -547,9 +566,11 @@ def decide_value(target, choice, ra, rb, args, i):
     # 種類は、採ったモデルの指摘、なければどちらかのモデルの指摘のもの
     flagged = [it for it in (issue_of(ra, i), issue_of(rb, i)) if it]
     kind = flagged[0][1] if target == "指摘" and flagged else ""
-    if choice in ("却下", RETRY, "保留"):
-        if choice != "保留" and target == "品詞":
-            raise ValueError(f"品詞に{choice}は使えない")
+    if choice == REJECT and target == "品詞":
+        return "", UNDECIDED
+    if choice in (REJECT, RETRY, "保留"):
+        if choice == RETRY and target == "品詞":
+            raise ValueError(f"品詞に{choice}は使えない (却下を使う)")
         if choice != "保留" and not flagged:
             raise ValueError("どちらのモデルもこの区分を指摘していない")
         return kind, ""
