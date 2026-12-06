@@ -24,7 +24,7 @@
                        (指摘では、出させ直しで指摘が消えた区分にも、前の採否の記録があれば書ける)
          規則:値       方針を規則として当てた値
        説明は fixes-pos.txt の理由の行になる (修正前後の行と種類だけでは意図が分からないものに書く)
-  rules  feat/part-of-speech で人が決めた方針 (PLAN.md 1.5) を規則として当て、採用「規則:値」で
+  rules  前の作業で人が決めた方針 (PLAN.md 1.5) を規則として当て、採用「規則:値」で
        work/pos-decisions.tsv に記録する (--write のとき。省略時は当てる区分を表示するだけ)。
          語源    語源の説明だけの区分 → -
          参照    「=X」だけの区分 → - (n't の短縮形と、どちらかのモデルが 縮 とした区分は除く)
@@ -732,7 +732,7 @@ def write_pos_fixes(entries, path):
         f.write("\n".join(out) + "\n")
 
 
-# rules: feat/part-of-speech で人が決めた方針 (PLAN.md 1.5) のうち、機械的に当てられるもの
+# rules: 前の作業で人が決めた方針 (PLAN.md 1.5) のうち、機械的に当てられるもの
 LABELS = re.compile(r"^(?:\s*(?:《[^》]*》|〔[^〕]*〕|〈[CU]〉|\([^)]*\)))*\s*")
 CJK = re.compile(r"[　-鿿＀-￯]")
 REFERENCE = re.compile(r"=\s*([^=;:(（《]+?)\s*(\d+)?")
