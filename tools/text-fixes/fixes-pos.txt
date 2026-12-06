@@ -1,24 +1,19 @@
 # 区分の誤り。pos.py export が書き出し、人が確認して直す。形式は README.md を参照
 
-# ---- 誤記の修正 (訳語の文字・記号・空白を直すもの。区切りの修正を含む行もここに置く) ----
+# ---- 誤記の修正 (訳語の文字・記号・空白を直すもの。種類は fixes.txt と同じ。区切りの修正を含む行もここに置く) ----
 
-## 品詞の混在
+## 取り違え
+
+「嗜虐(しぎゃく)性」は sadistic の訳語で、masochistic は「被虐(ひぎゃく)性」
+- masochistic	嗜虐(しぎゃく)性の,被虐性変態性欲の
++ masochistic	被虐(ひぎゃく)性の,被虐性変態性欲の
+
+## 区切りの不足
 
 - scathe	〔古〕 害(する) / …を傷つける
 + scathe	〔古〕 害 / 〔古〕 …を害する / …を傷つける
 
-- scorbutic	壊血病,壊血病にかかった
-+ scorbutic	壊血病の,壊血病にかかった
-
-## 参照の誤り
-
-見出し語自身を指す「=X」の区分を削除した (参照の誤り)
-- consigner,consignor	=consignor / (荷物の)送り主,荷主;(委託販売の)委託者
-+ consigner,consignor	(荷物の)送り主,荷主;(委託販売の)委託者
-
-見出し語自身を指す「=X」の区分を削除した (参照の誤り)
-- sepulcher,sepulchre	墓地,墓 / =sepulcher
-+ sepulcher,sepulchre	墓地,墓
+## 重複
 
 - anaemia,anemia	=anemia / 貧血,貧血症
 + anaemia,anemia	貧血,貧血症
@@ -50,9 +45,6 @@
 - caroler,caroller	祝歌を歌う人 / =caroler
 + caroler,caroller	祝歌を歌う人
 
-- clue	(問題・なぞなどを解く)『手がかり』,(研究などの)『糸口』,端緒;(話などの)筋道《+『to』+『名』》 / =ciew1 / =clew3 / 《『clue in』(『up』)+『名,clue』+『名』+『in』(『up』)》(…について)…に手掛かり(情報)を与える《+『about』(『on』)+『名』》
-+ clue	(問題・なぞなどを解く)『手がかり』,(研究などの)『糸口』,端緒;(話などの)筋道《+『to』+『名』》 / =clew1 / =clew3 / 《『clue in』(『up』)+『名,clue』+『名』+『in』(『up』)》(…について)…に手掛かり(情報)を与える《+『about』(『on』)+『名』》
-
 - color,colour	〈C〉〈U〉『色』,色彩,色調 / 《複数形で》『絵の具』(paint) / 〈U〉《しばしばa ~》『顔色』;顔の赤み / 〈U〉(有色人種,特に黒人の)皮膚の色 / 〈C〉〈U〉外見,見せかけ;〈U〉もっともらしさ,粉飾 / 〈U〉特色,特性,持ち味 / 《複数形で》軍旗;(特定団体の)記章の色,クラブ色,(学校の標識となる)校色 / …を『彩る』,彩色する / 〈話など〉を色づけする,潤色(じゅんしょく)する / 色づく / 顔を赤らめる《+『up』》 / =color
 + color,colour	〈C〉〈U〉『色』,色彩,色調 / 《複数形で》『絵の具』(paint) / 〈U〉《しばしばa ~》『顔色』;顔の赤み / 〈U〉(有色人種,特に黒人の)皮膚の色 / 〈C〉〈U〉外見,見せかけ;〈U〉もっともらしさ,粉飾 / 〈U〉特色,特性,持ち味 / 《複数形で》軍旗;(特定団体の)記章の色,クラブ色,(学校の標識となる)校色 / …を『彩る』,彩色する / 〈話など〉を色づけする,潤色(じゅんしょく)する / 色づく / 顔を赤らめる《+『up』》
 
@@ -61,6 +53,9 @@
 
 - connection,connexion	〈C〉〈U〉(…と…との)『関係』,つながり《+『of』+『名』+『with』+『名』》,(…間の)関係《+『between』+『名』》 / 〈C〉〈U〉(…間の)(電車など交通機関の)『連絡』;(電話などの)接続《+『between』+『名』》 / 〈C〉連絡列車(船,飛行機,バス) / 〈C〉《複数形で》関係先,(商売の)得意先,顧客 / 〈U〉親類関係;〈C〉親類,縁者;《複数形で》有名な知人,ひき / =connection
 + connection,connexion	〈C〉〈U〉(…と…との)『関係』,つながり《+『of』+『名』+『with』+『名』》,(…間の)関係《+『between』+『名』》 / 〈C〉〈U〉(…間の)(電車など交通機関の)『連絡』;(電話などの)接続《+『between』+『名』》 / 〈C〉連絡列車(船,飛行機,バス) / 〈C〉《複数形で》関係先,(商売の)得意先,顧客 / 〈U〉親類関係;〈C〉親類,縁者;《複数形で》有名な知人,ひき
+
+- consigner,consignor	=consignor / (荷物の)送り主,荷主;(委託販売の)委託者
++ consigner,consignor	(荷物の)送り主,荷主;(委託販売の)委託者
 
 - councillor,councilor	=councilor / (市・町・村議会,参議院などの)『議員』,(各種の評議会,協議会の)評議員,委員
 + councillor,councilor	(市・町・村議会,参議院などの)『議員』,(各種の評議会,協議会の)評議員,委員
@@ -118,6 +113,9 @@
 
 - icon,ikon	像,肖像;(ギリシア教会の)聖画像 / =icon
 + icon,ikon	像,肖像;(ギリシア教会の)聖画像
+
+- Jehovah's Witnesses	エホバの証人(19世紀後半に米国で創立されたキリスト教の分派;ものみの塔(Watch Tower)ともいう),エホバの証人
++ Jehovah's Witnesses	エホバの証人(19世紀後半に米国で創立されたキリスト教の分派;ものみの塔(Watch Tower)ともいう)
 
 - labor,labour	〈U〉(肉体的・精神的な)『労働』;苦労 / 〈C〉(個々の骨の折れる)『仕事』 / 〈U〉《集合的に》『労働者』[『階級』] / 〈U〉《Labor》(英国の)労働党 / 〈U〉生みの苦しみ,陣痛 / 『労働する』;(仕事などに)精を出す《+『at』(『on』,『over』)+『名』》 / (…を得ようと)努力する《+『for』+『名』》 / 〈人・乗り物などが〉(…を)苦労して進む《+『through』(『over, up』)+『名』》 / …に時間をかけ過ぎる,をあまりに詳しく論ずる / =labor
 + labor,labour	〈U〉(肉体的・精神的な)『労働』;苦労 / 〈C〉(個々の骨の折れる)『仕事』 / 〈U〉《集合的に》『労働者』[『階級』] / 〈U〉《Labor》(英国の)労働党 / 〈U〉生みの苦しみ,陣痛 / 『労働する』;(仕事などに)精を出す《+『at』(『on』,『over』)+『名』》 / (…を得ようと)努力する《+『for』+『名』》 / 〈人・乗り物などが〉(…を)苦労して進む《+『through』(『over, up』)+『名』》 / …に時間をかけ過ぎる,をあまりに詳しく論ずる
@@ -188,9 +186,6 @@
 - pretence,pretense	=pretense / 〈U〉《a~》『見せかけ』,ふり,まね / 〈U〉気取り,てらい,自称
 + pretence,pretense	〈U〉《a~》『見せかけ』,ふり,まね / 〈U〉気取り,てらい,自称
 
-- printed papers	=print matter
-+ printed papers	=printed matter
-
 - rigor,rigour	(規則などの)厳格さ(strictness) / 《しばしば複数形で》(事態・気候などの)厳しさ,過酷さ / (論理・定義などの)厳密,厳正 / =rigor
 + rigor,rigour	(規則などの)厳格さ(strictness) / 《しばしば複数形で》(事態・気候などの)厳しさ,過酷さ / (論理・定義などの)厳密,厳正
 
@@ -209,8 +204,8 @@
 - savory,savoury	セイバリー(シソ科の植物で料理に用いる) / 味のよい,おいしい;かおりのよい / 《英》(料理などが)塩味の,ピリッとした / 《話》(道徳的に)好ましい / 食後(食前)に出る辛口の料理 / =savory
 + savory,savoury	セイバリー(シソ科の植物で料理に用いる) / 味のよい,おいしい;かおりのよい / 《英》(料理などが)塩味の,ピリッとした / 《話》(道徳的に)好ましい / 食後(食前)に出る辛口の料理
 
-- sun visor	=サンバイザー,遮光板,日よけ,日よけ板
-+ sun visor	サンバイザー,遮光板,日よけ,日よけ板
+- sepulcher,sepulchre	墓地,墓 / =sepulcher
++ sepulcher,sepulchre	墓地,墓
 
 - thane,thegn	(古英史で)軍功により国王から封地を与えられた公民,大豪士(貴族の下の階級) / (スコットランド史で)王の封地を保有した豪族 / (王領)領主 / =thane
 + thane,thegn	(古英史で)軍功により国王から封地を与えられた公民,大豪士(貴族の下の階級) / (スコットランド史で)王の封地を保有した豪族 / (王領)領主
@@ -227,6 +222,9 @@
 - vapor,vapour	〈U〉〈C〉『蒸気』(空気中の水蒸気・湯気・霧・かすみ・煙霧など);気化物,気体 / 〈C〉《今はまれ》(水蒸気のように)はかないもの,とりとめのないもの;気まぐれ,空想 / 《the vapors》《古》気ふさぎ,憂うつ症 / =vapor
 + vapor,vapour	〈U〉〈C〉『蒸気』(空気中の水蒸気・湯気・霧・かすみ・煙霧など);気化物,気体 / 〈C〉《今はまれ》(水蒸気のように)はかないもの,とりとめのないもの;気まぐれ,空想 / 《the vapors》《古》気ふさぎ,憂うつ症
 
+- vulcanization,vulcanisation	ゴムの硬化,硫化,加硫,加硫
++ vulcanization,vulcanisation	ゴムの硬化,硫化,加硫
+
 - waggon,wagon	=wagon / (4輪の)『馬車』 / 《米》(配達用の)小型有蓋(ゆうがい)自動車(van) / おもちゃの四輪荷車(手押し車);うば車 / 《米》(石炭などの鉄道輸送用)無蓋貨車 / 《英》=freight car
 + waggon,wagon	(4輪の)『馬車』 / 《米》(配達用の)小型有蓋(ゆうがい)自動車(van) / おもちゃの四輪荷車(手押し車);うば車 / 《米》(石炭などの鉄道輸送用)無蓋貨車 / 《英》=freight car
 
@@ -241,37 +239,53 @@
 
 ## 訳語と見出し語の不一致
 
+Corporation の訳は「公社」で、「会社」は誤り
+- FDIC	Federal Deposit Insurance Corporation《米》連邦預金保険会社
++ FDIC	Federal Deposit Insurance Corporation《米》連邦預金保険公社
+
 - brush-off	無視する / 冷たい態度を示す
 + brush-off	無視すること / 冷たい態度を示すこと
 
 - FBI	Federal Bureau of Investigation《米》連邦検察局
 + FBI	Federal Bureau of Investigation《米》連邦捜査局
 
-- FDIC	Federal Deposit Insurance Corporation《米》連邦預金保険会社
-+ FDIC	Federal Deposit Insurance Corporation《米》連邦預金保険公社
-
-- petty	『取るに足らない』,重要でない / 『下級の』 / 心の強い,狭量な
-+ petty	『取るに足らない』,重要でない / 『下級の』 / 心の狭い,狭量な
-
 - quizzical	{形}(表情や態度)いぶかしげな / 不思議そうに見る / からかうような / 茶化すような
 + quizzical	{形}(表情や態度)いぶかしげな / 不思議そうな / からかうような / 茶化すような
 
-- recessional	(礼拝式後)司祭と聖歌隊が退場のときに歌う / (礼拝式後の)退出の賛美歌
-+ recessional	(礼拝式後)司祭と聖歌隊が退場のときに歌う賛美歌 / (礼拝式後の)退出の賛美歌
-
-- tremor	(地面などの)震動,揺れ / (恐怖・興奮などによる体・手足の)震う,身震い
-+ tremor	(地面などの)震動,揺れ / (恐怖・興奮などによる体・手足の)震え,身震い
+- scorbutic	壊血病,壊血病にかかった
++ scorbutic	壊血病の,壊血病にかかった
 
 - wielder	武器(道具)として使える物
 + wielder	武器(道具)を操る人
 
-## 重複
+## 欠落
 
-- Jehovah's Witnesses	エホバの証人(19世紀後半に米国で創立されたキリスト教の分派;ものみの塔(Watch Tower)ともいう),エホバの証人
-+ Jehovah's Witnesses	エホバの証人(19世紀後半に米国で創立されたキリスト教の分派;ものみの塔(Watch Tower)ともいう)
+名詞の見出し語の訳語が「…歌う」で切れていたので、「賛美歌」を補った
+- recessional	(礼拝式後)司祭と聖歌隊が退場のときに歌う / (礼拝式後の)退出の賛美歌
++ recessional	(礼拝式後)司祭と聖歌隊が退場のときに歌う賛美歌 / (礼拝式後の)退出の賛美歌
 
-- vulcanization,vulcanisation	ゴムの硬化,硫化,加硫,加硫
-+ vulcanization,vulcanisation	ゴムの硬化,硫化,加硫
+- obscure	『はっきりしない』,分かりにくい / よく知られていない,目につかない / 『薄暗』 / …を隠す,おおう / 〈意味など〉あいまいにする,分かりにくくする
++ obscure	『はっきりしない』,分かりにくい / よく知られていない,目につかない / 『薄暗い』 / …を隠す,おおう / 〈意味など〉あいまいにする,分かりにくくする
+
+## 注釈の混入
+
+- DU shell	劣化ウラン弾:DU shell〔DU=depleted uranium〕:depleted uranium bomb / depleted uranium shells [munitions] / uranium-tipped ammunition :depleted uranium ordnance〔劣化ウランは非常に重く、砲弾に使うと戦車の装甲も打ち抜く。微小放射能を持つので、人体への影響で大問題になっている〕
++ DU shell	劣化ウラン弾:DU shell〔DU=depleted uranium〕:depleted uranium bomb / depleted uranium shells [munitions] / uranium-tipped ammunition :depleted uranium ordnance
+
+- doggy bag	ドギーバッグ、持ち帰り用の袋、レストランで食べきれなかった料理を持ちかえるための袋:最近では「carryout box」(白い発泡スチロールの携帯用容器)を残飯持ち帰りに使うので、「doggy bag」はあまり使わない。
++ doggy bag	ドギーバッグ、持ち帰り用の袋、レストランで食べきれなかった料理を持ちかえるための袋
+
+- everyday	『毎日の』,日々の / (日曜日などに対して)平日の / 日常の,ありふれた・(つづりに注意:一語です・everyとdayが離れずにくっついています)
++ everyday	『毎日の』,日々の / (日曜日などに対して)平日の / 日常の,ありふれた
+
+- Santa Fe	サンタフェ(米国New Mexico州の州都:ニューメキシコ州内では最も物価の高い町です)
++ Santa Fe	サンタフェ(米国New Mexico州の州都)
+
+- St. Petersburg	ペテルスブルグ(レニングラードの旧称;1703‐1914) / セントピーターズバーグ(米国Florida州の避寒地・引退した人達が温暖な気候を求めて移り住むので年寄りの多い町です)
++ St. Petersburg	ペテルスブルグ(レニングラードの旧称;1703‐1914) / セントピーターズバーグ(米国Florida州の避寒地)
+
+- uncleanly	不潔な;汚らわしい(発音に注意:アンクレンリです) / 不潔に;汚らわしく
++ uncleanly	不潔な;汚らわしい / 不潔に;汚らわしく
 
 ## 誤字
 
@@ -284,11 +298,17 @@
 - clime	clmate1,2
 + clime	climate1,2
 
+- clue	(問題・なぞなどを解く)『手がかり』,(研究などの)『糸口』,端緒;(話などの)筋道《+『to』+『名』》 / =ciew1 / =clew3 / 《『clue in』(『up』)+『名,clue』+『名』+『in』(『up』)》(…について)…に手掛かり(情報)を与える《+『about』(『on』)+『名』》
++ clue	(問題・なぞなどを解く)『手がかり』,(研究などの)『糸口』,端緒;(話などの)筋道《+『to』+『名』》 / =clew1 / =clew3 / 《『clue in』(『up』)+『名,clue』+『名』+『in』(『up』)》(…について)…に手掛かり(情報)を与える《+『about』(『on』)+『名』》
+
 - community	〈C〉(文化的・歴史的遺産を共有する)『共同社会』,地域会社・共同体;(共通の特質・利害を持つ人たちによる)社会,…界 / 《the ~》『一般社会』,公衆(the public) / 〈U〉(財産などの)共用,共有(思想・利害などの)共通,一致《+『of』+『名』》 / 〈C〉(植物の)群落,(動物の)群生
 + community	〈C〉(文化的・歴史的遺産を共有する)『共同社会』,地域社会・共同体;(共通の特質・利害を持つ人たちによる)社会,…界 / 《the ~》『一般社会』,公衆(the public) / 〈U〉(財産などの)共用,共有(思想・利害などの)共通,一致《+『of』+『名』》 / 〈C〉(植物の)群落,(動物の)群生
 
 - court card	(カードの)絵礼
 + court card	(カードの)絵札
+
+- Haydn	ハイドン(Franz Joseph ~;1732‐1809;オーストラリアの作曲家)
++ Haydn	ハイドン(Franz Joseph ~;1732‐1809;オーストリアの作曲家)
 
 - luncheon meat	ランチョンミート(すぐ食べられソーセージ・固形肉など)
 + luncheon meat	ランチョンミート(すぐ食べられるソーセージ・固形肉など)
@@ -296,11 +316,20 @@
 - misplay	(スポーツ・ゲームなどで)失策,エラー / …を演技し損なう,を矢策をする
 + misplay	(スポーツ・ゲームなどで)失策,エラー / …を演技し損なう,を失策をする
 
+- petty	『取るに足らない』,重要でない / 『下級の』 / 心の強い,狭量な
++ petty	『取るに足らない』,重要でない / 『下級の』 / 心の狭い,狭量な
+
+- printed papers	=print matter
++ printed papers	=printed matter
+
 - restaurateur	リストラン(料理店)の主人(支配人)
 + restaurateur	レストラン(料理店)の主人(支配人)
 
 - syndrome	(疾患の徴候となる一群の)症徴候,症候群 / (事件・社会的状態などのパターンを示す)徴候形態
 + syndrome	(疾患の徴候となる一群の)症候,症候群 / (事件・社会的状態などのパターンを示す)徴候形態
+
+- tremor	(地面などの)震動,揺れ / (恐怖・興奮などによる体・手足の)震う,身震い
++ tremor	(地面などの)震動,揺れ / (恐怖・興奮などによる体・手足の)震え,身震い
 
 - vending machine	自動販売器
 + vending machine	自動販売機
@@ -312,6 +341,12 @@
 
 - castigate	〈人〉を厳しく罰する,厳しく批評する / …を難色を示す
 + castigate	〈人〉を厳しく罰する,厳しく批評する / …に難色を示す
+
+- dehydrogenate	〈水素化合物の〉の水素を取り去る
++ dehydrogenate	〈水素化合物の〉水素を取り去る
+
+- misguide	〈人〉を誤った方向に導く,を指導を誤る
++ misguide	〈人〉を誤った方向に導く, 〈人〉の指導を誤る
 
 - popularize,popularise	…を大衆向きにする,一般向にする / …を普及させる,広める / …を評判をよくする
 + popularize,popularise	…を大衆向きにする,一般向にする / …を普及させる,広める / …の評判をよくする
@@ -351,17 +386,11 @@
 - crosier,crozier	crosier,crozier・(bishopやabbotの持つ)笏杖(しゃくじょう) / =crosier
 + crosier,crozier	(bishopやabbotの持つ)笏杖(しゃくじょう) / =crosier
 
-- dehydrogenate	〈水素化合物の〉の水素を取り去る
-+ dehydrogenate	〈水素化合物の〉水素を取り去る
-
 - Genl.	General将軍
 + Genl.	General 将軍
 
 - gripe	《話》〈物事が〉〈人〉をいらいらさせる,悩ます / 〈人〉を激しい腹痛で苦しめる。 / 《話》(…について)絶えず不平を言う,ぼやく《+『about』(『at,over』)+『名』(do『ing』)》 / 激しく腹が痛む / 〈C〉《話》(…についての)不平,苦情,ぼやき《+『about』(『at,over』)+『名』》 / 《the gripes》激しい腹痛
 + gripe	《話》〈物事が〉〈人〉をいらいらさせる,悩ます / 〈人〉を激しい腹痛で苦しめる / 《話》(…について)絶えず不平を言う,ぼやく《+『about』(『at,over』)+『名』(do『ing』)》 / 激しく腹が痛む / 〈C〉《話》(…についての)不平,苦情,ぼやき《+『about』(『at,over』)+『名』》 / 《the gripes》激しい腹痛
-
-- misguide	〈人〉を誤った方向に導く,を指導を誤る
-+ misguide	〈人〉を誤った方向に導く, 〈人〉の指導を誤る
 
 - R&D	research and development研究開発
 + R&D	research and development 研究開発
@@ -369,53 +398,23 @@
 - R.B.I.	run[s]batted in(野球の)打点数
 + R.B.I.	run[s] batted in (野球の)打点数
 
-- sporadic	ときどき起こる; / 散在する / (病気が伝染性でなく)散発の,特発性の
-+ sporadic	ときどき起こる / 散在する / (病気が伝染性でなく)散発の,特発性の
-
-- USCG	United States Coast Guard米国沿岸警備隊
-+ USCG	United States Coast Guard 米国沿岸警備隊
-
-- USES	United States Employment Service全米雇用局
-+ USES	United States Employment Service 全米雇用局
-
-## 取り違え
-
-- Haydn	ハイドン(Franz Joseph ~;1732‐1809;オーストラリアの作曲家)
-+ Haydn	ハイドン(Franz Joseph ~;1732‐1809;オーストリアの作曲家)
-
-- masochistic	嗜虐(しぎゃく)性の,被虐性変態性欲の
-+ masochistic	被虐(ひぎゃく)性の,被虐性変態性欲の
-
-## 注釈の混入
-
-- DU shell	劣化ウラン弾:DU shell〔DU=depleted uranium〕:depleted uranium bomb / depleted uranium shells [munitions] / uranium-tipped ammunition :depleted uranium ordnance〔劣化ウランは非常に重く、砲弾に使うと戦車の装甲も打ち抜く。微小放射能を持つので、人体への影響で大問題になっている〕
-+ DU shell	劣化ウラン弾:DU shell〔DU=depleted uranium〕:depleted uranium bomb / depleted uranium shells [munitions] / uranium-tipped ammunition :depleted uranium ordnance
-
-- doggy bag	ドギーバッグ、持ち帰り用の袋、レストランで食べきれなかった料理を持ちかえるための袋:最近では「carryout box」(白い発泡スチロールの携帯用容器)を残飯持ち帰りに使うので、「doggy bag」はあまり使わない。
-+ doggy bag	ドギーバッグ、持ち帰り用の袋、レストランで食べきれなかった料理を持ちかえるための袋
-
-- everyday	『毎日の』,日々の / (日曜日などに対して)平日の / 日常の,ありふれた・(つづりに注意:一語です・everyとdayが離れずにくっついています)
-+ everyday	『毎日の』,日々の / (日曜日などに対して)平日の / 日常の,ありふれた
-
 - rpm	revolutions per minute毎分回転数
 + rpm	revolutions per minute 毎分回転数
 
 - rps	revolutions per second毎秒回転数
 + rps	revolutions per second 毎秒回転数
 
-- Santa Fe	サンタフェ(米国New Mexico州の州都:ニューメキシコ州内では最も物価の高い町です)
-+ Santa Fe	サンタフェ(米国New Mexico州の州都)
+- sporadic	ときどき起こる; / 散在する / (病気が伝染性でなく)散発の,特発性の
++ sporadic	ときどき起こる / 散在する / (病気が伝染性でなく)散発の,特発性の
 
-- St. Petersburg	ペテルスブルグ(レニングラードの旧称;1703‐1914) / セントピーターズバーグ(米国Florida州の避寒地・引退した人達が温暖な気候を求めて移り住むので年寄りの多い町です)
-+ St. Petersburg	ペテルスブルグ(レニングラードの旧称;1703‐1914) / セントピーターズバーグ(米国Florida州の避寒地)
+- sun visor	=サンバイザー,遮光板,日よけ,日よけ板
++ sun visor	サンバイザー,遮光板,日よけ,日よけ板
 
-- uncleanly	不潔な;汚らわしい(発音に注意:アンクレンリです) / 不潔に;汚らわしく
-+ uncleanly	不潔な;汚らわしい / 不潔に;汚らわしく
+- USCG	United States Coast Guard米国沿岸警備隊
++ USCG	United States Coast Guard 米国沿岸警備隊
 
-## 欠落
-
-- obscure	『はっきりしない』,分かりにくい / よく知られていない,目につかない / 『薄暗』 / …を隠す,おおう / 〈意味など〉あいまいにする,分かりにくくする
-+ obscure	『はっきりしない』,分かりにくい / よく知られていない,目につかない / 『薄暗い』 / …を隠す,おおう / 〈意味など〉あいまいにする,分かりにくくする
+- USES	United States Employment Service全米雇用局
++ USES	United States Employment Service 全米雇用局
 
 # ---- 区切りだけの修正 (品詞のための分割・統合。分けるための並べ替えを含む) ----
 
