@@ -21,6 +21,7 @@
          再試行        指摘は採るが修正案が悪い。理由を添えて、次の tag でその見出しを出させ直す
          保留          決めずに残す
          人:値         人が決めた値
+                       (指摘では、出させ直しで指摘が消えた区分にも、前の採否の記録があれば書ける)
          規則:値       方針を規則として当てた値
        説明は fixes-pos.txt の理由の行になる (修正前後の行と種類だけでは意図が分からないものに書く)
   rules  feat/part-of-speech で人が決めた方針 (PLAN.md 1.5) を規則として当て、採用「規則:値」で
@@ -561,8 +562,8 @@ def issue_of(rec, i):
     return next((it for it in rec.get("issues", []) if it[0] == i), None) if rec else None
 
 
-def decide_value(target, choice, ra, rb, args, i):
-    """採用から (種類, 値) を求める。不正なら ValueError。"""
+def decide_value(target, choice, ra, rb, args, i, prev=None):
+    """採用から (種類, 値) を求める。不正なら ValueError。prev はその区分の前の採否の記録。"""
     # 種類は、採ったモデルの指摘、なければどちらかのモデルの指摘のもの
     flagged = [it for it in (issue_of(ra, i), issue_of(rb, i)) if it]
     kind = flagged[0][1] if target == "指摘" and flagged else ""
@@ -582,6 +583,10 @@ def decide_value(target, choice, ra, rb, args, i):
             if not value:
                 raise ValueError("値がない")
             if target == "指摘" and not kind:
+                # 人の値は、今の記録で指摘されていなくても、前に指摘されて採否を記録した区分なら受け付ける
+                # (出させ直しで指摘が消えた区分。種類は前の記録のもの)
+                if prefix == "人:" and prev and prev["種類"]:
+                    return prev["種類"], value
                 raise ValueError("どちらのモデルもこの区分を指摘していない")
             return kind, value
     recs = {args.a: ra, args.b: rb}
@@ -604,6 +609,7 @@ def decide_main(args):
     f = open(args.file, encoding="utf-8") if args.file else sys.stdin
     lines = [line.rstrip("\n") for line in f if line.strip()]
     src = {w: (letter, m) for letter in parse_letters(None) for _, w, m in read_src(letter)}
+    decisions = load_decisions()
     out, n_err = [], 0
     for line in lines:
         cols = line.split("\t")
@@ -625,7 +631,8 @@ def decide_main(args):
                 raise ValueError(f"区分番号が範囲外 (1〜{len(senses)})")
             ra = load_tagged(os.path.join(WORK, args.a, "tag", f"{letter}.jsonl")).get((word, meaning))
             rb = load_tagged(os.path.join(WORK, args.b, "tag", f"{letter}.jsonl")).get((word, meaning))
-            kind, value = decide_value(target, choice, ra, rb, args, i)
+            prev = decisions.get((word, senses[i - 1], target))
+            kind, value = decide_value(target, choice, ra, rb, args, i, prev)
             out.append([word, senses[i - 1], target, kind, choice, value, reason, note, now()])
         except ValueError as e:
             n_err += 1
@@ -651,6 +658,9 @@ def export_main(args):
             rb = rb if rb and "pos" in rb else None
             senses = split_senses(meaning)
             flagged = {it[0] for r in (ra, rb) if r for it in r["issues"]}
+            # 指摘されていなくても、人の値を記録した区分は書き出す
+            flagged |= {i for i, s in enumerate(senses, 1)
+                        if (d := decisions.get((word, s, "指摘"))) and d["採用"].startswith("人:")}
             rows = {i: decisions.get((word, senses[i - 1], "指摘")) for i in flagged}
             # 指摘の採否がすべて決まっていない見出しは書き出さない
             if any(d is None or d["採用"] in PENDING
