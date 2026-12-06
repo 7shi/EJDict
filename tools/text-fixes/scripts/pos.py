@@ -691,15 +691,34 @@ def export_main(args):
               f"{' ...' if n_pending > 10 else ''})", file=sys.stderr)
 
 
+SEPARATORS = re.compile(r"\s*/\s*|[,;・、，；\s]")
+
+
+def is_separation(e):
+    """区分の区切りだけを変えた修正 (品詞のための分割・統合、分けるための並べ替え) なら True。
+    区分の数が変わり、区切りの記号と空白を除いた文字が (順を問わず) 前後で同じもの。
+    区分の数が同じまま記号や空白だけを直したもの (「,」の補い、「;」の削除など) は誤記の修正とする。"""
+    b, a = e["before"], e["after"]
+    return (b.count(" / ") != a.count(" / ")
+            and sorted(SEPARATORS.sub("", b)) == sorted(SEPARATORS.sub("", a)))
+
+
 def write_pos_fixes(entries, path):
-    """fixes.txt と同じ形式で書く。節は TAG_KINDS の順、節の中は理由のある修正を先に src/ の順。"""
+    """fixes.txt と同じ形式で書く。誤記の修正を先に、区切りだけの修正 (is_separation) を後に置く。
+    それぞれの中で節は TAG_KINDS の順、節の中は理由のある修正を先に src/ の順。
+    1 行に両方を含むものは誤記の修正に入れる。2 つの部の見出しは注記の行 (「# 」) で、apply.py は読み飛ばす。"""
     order = src_order()
     kinds = list(TAG_KINDS)
-    entries = sorted(entries, key=lambda e: (kinds.index(e["kind"]) if e["kind"] in kinds else len(kinds),
+    entries = sorted(entries, key=lambda e: (is_separation(e),
+                                             kinds.index(e["kind"]) if e["kind"] in kinds else len(kinds),
                                              not e["reason"], order.get(head(e["before"]), len(order))))
     out = [FIXES_HEADER.replace("check.py decide", "pos.py export").replace("本文の誤り", "区分の誤り")]
-    kind = None
+    part = kind = None
     for e in entries:
+        if is_separation(e) != part:
+            part, kind = is_separation(e), None
+            out += ["", "# ---- 区切りだけの修正 (品詞のための分割・統合。分けるための並べ替えを含む) ----" if part
+                    else "# ---- 誤記の修正 (訳語の文字・記号・空白を直すもの。区切りの修正を含む行もここに置く) ----"]
         if e["kind"] != kind:
             kind = e["kind"]
             out += ["", f"## {kind}"]
