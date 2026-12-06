@@ -36,6 +36,11 @@
        採否の記録のある区分には当てない
   export  すべての指摘の採否が決まった見出しのうち、採用した修正のあるものを fixes-pos.txt に書き出す
        (形式は fixes.txt と同じ。apply.py --fixes で src/ に当てる)
+       上書きするので、既存の fixes-pos.txt があるときは -o で別のファイルに書き出して足す
+  data  区分ごとの品詞を pos.tsv に書き出す。1 行 1 見出しで、src/ と同じ順に
+       「見出し語<TAB>区分 1 の記号<TAB>区分 2 の記号...」(区分の数だけ列が続く)。
+       記号は採否の記録、なければ両モデルの一致、片方の記録しかなければその値。決まらなければ ?。
+       兼ねる記号は 1.2 の表の順 (名,形・形,副・他,自) に並べる
 
 採否の記録 (work/pos-decisions.tsv) は 1 行 1 件:
   見出し語, 区分の訳語, 対象, 種類, 採用, 値, 理由, 説明, 時刻
@@ -841,6 +846,47 @@ def rules_main(args):
         print(f"記録した: {DECISIONS}", file=sys.stderr)
 
 
+def final_symbol(decisions, word, sense, i, ra, rb):
+    """区分の品詞を決める。採否の記録 (出させ直しのものは後の記録がなければ)、
+    なければ両モデルの一致、片方の記録しかなければその値。決まらなければ ?。"""
+    d = decisions.get((word, sense, "品詞"))
+    if d and d["値"] and is_decided(decisions, word, sense, "品詞", ra, rb):
+        return d["値"]
+    va = ra["pos"][i - 1] if ra else None
+    vb = rb["pos"][i - 1] if rb else None
+    if ra and rb:
+        return va if va == vb else UNDECIDED
+    return va or vb or UNDECIDED
+
+
+def sort_symbol(sym):
+    """兼ねる記号を 1.2 の表の順 (POS の並び) にする。"""
+    if "," not in sym:
+        return sym
+    return ",".join(sorted(sym.split(","), key=POS.index))
+
+
+def data_main(args):
+    decisions = load_decisions()
+    n_lines = n_senses = n_undecided = 0
+    with open(args.output, "w", encoding="utf-8") as f:
+        for letter in parse_letters(None):
+            da = load_tagged(os.path.join(WORK, args.a, "tag", f"{letter}.jsonl"))
+            db = load_tagged(os.path.join(WORK, args.b, "tag", f"{letter}.jsonl"))
+            for _, word, meaning in read_src(letter):
+                ra, rb = da.get((word, meaning)), db.get((word, meaning))
+                ra = ra if ra and "pos" in ra else None
+                rb = rb if rb and "pos" in rb else None
+                senses = split_senses(meaning)
+                syms = [sort_symbol(final_symbol(decisions, word, s, i, ra, rb))
+                        for i, s in enumerate(senses, 1)]
+                f.write("\t".join([word] + syms) + "\n")
+                n_lines += 1
+                n_senses += len(syms)
+                n_undecided += syms.count(UNDECIDED)
+    print(f"{n_lines} 行 {n_senses} 区分 (? {n_undecided}) を書き出した: {args.output}", file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="command", required=True)
@@ -885,6 +931,13 @@ def main():
     p.add_argument("-o", "--output", default=os.path.join(os.path.dirname(WORK), "fixes-pos.txt"),
                    help="書き出すファイル (既定: tools/text-fixes/fixes-pos.txt)")
     p.set_defaults(func=export_main)
+
+    p = sub.add_parser("data", help="区分ごとの品詞を pos.tsv に書き出す")
+    p.add_argument("--a", default="qwen", help="1 つ目の結果のディレクトリ名 (既定: qwen)")
+    p.add_argument("--b", default="gemma", help="2 つ目の結果のディレクトリ名 (既定: gemma)")
+    p.add_argument("-o", "--output", default=os.path.join(os.path.dirname(WORK), "pos.tsv"),
+                   help="書き出すファイル (既定: tools/text-fixes/pos.tsv)")
+    p.set_defaults(func=data_main)
 
     args = ap.parse_args()
     args.func(args)
