@@ -53,7 +53,9 @@ tag の記録は 1 行 1 見出し:
   区分を分けた指摘 (SPLIT_KINDS) は 4 要素目に分けた後の記号のリストを持つ。
   修正案を書けなかった指摘 (「（保留）」) は [区分, 種類] の 2 要素。
   修正案が検査に通らないまま送り直しの回数を使い切った指摘は (保留) にし、
-  理由を "rejected": [[区分, 理由], ...] に残す (品詞は捨てない)。
+  理由を "rejected": [[区分, 理由], ...] に残す (品詞は捨てない)。種類が不正な指摘は (保留) にせず、
+  rejected にだけ残す。読み込むときにも検査し直し (recheck)、記号が不正な記録は失敗として、
+  種類が不正な指摘は無いものとして扱う (検査を直す前に書いた記録のため)。
   失敗した見出しは {"word", "meaning", "error"}。どの記録にも書いた時刻 "at" が付く。
   出させ直した記録は同じファイルに積み、最新のものを使う (前の記録は消さない)。
 見出し語と訳語の組で照合し、記録のある見出しは飛ばす。途中で止めても続きから再開でき、
@@ -114,7 +116,7 @@ def valid_symbol(sym):
     if sym in (NO_POS, UNDECIDED):
         return True
     parts = sym.split(",")
-    return len(parts) <= 2 and len(set(parts)) == len(parts) and all(p in POS for p in parts)
+    return len(parts) <= 2 and len(set(parts)) == len(parts) and all(len(p) == 1 and p in POS for p in parts)
 
 
 def strip_split(text):
@@ -298,9 +300,23 @@ def read_jsonl(path):
         return [json.loads(line) for line in f]
 
 
+def recheck(rec):
+    """読み込んだ記録を今の検査に合わせる (検査を直す前に書いた記録のため。ファイルは変えない)。
+    記号が不正な記録は失敗として扱い (tag で処理し直す)、種類が不正な指摘は除く。"""
+    if "pos" not in rec:
+        return rec
+    symbols = rec["pos"] + [x for it in rec["issues"] if len(it) > 3 for x in it[3]]
+    if bad := [x for x in symbols if not valid_symbol(x)]:
+        return {"word": rec["word"], "meaning": rec["meaning"], "at": rec.get("at", ""),
+                "error": f"記号が不正 (読み込み時の検査): {bad}"}
+    if any(it[1] not in TAG_KINDS for it in rec["issues"]):
+        rec = dict(rec, issues=[it for it in rec["issues"] if it[1] in TAG_KINDS])
+    return rec
+
+
 def load_tagged(path):
-    """記録を {(見出し語, 訳語): 最新の記録} で返す。"""
-    return {(rec["word"], rec["meaning"]): rec for rec in read_jsonl(path)}
+    """記録を {(見出し語, 訳語): 最新の記録} で返す (recheck を通したもの)。"""
+    return {(rec["word"], rec["meaning"]): recheck(rec) for rec in read_jsonl(path)}
 
 
 def compact(path, letter):
@@ -397,8 +413,10 @@ def tag_letter(args, prompt, path, letter, todo, retries):
                     print(f"  失敗: {word}: {result}", file=sys.stderr)
                 else:
                     rec["pos"], issues, rejected = result
-                    # 検査に通らなかった指摘は、修正案を捨てて (保留) にする
-                    rec["issues"] = sorted(issues + [[i, kind] for i, kind, _ in rejected], key=lambda x: x[0])
+                    # 検査に通らなかった指摘は、修正案を捨てて (保留) にする。種類が不正なものは指摘にしない
+                    # (記号を 2 列書いて列がずれたものなど)
+                    rec["issues"] = sorted(issues + [[i, kind] for i, kind, _ in rejected if kind in TAG_KINDS],
+                                           key=lambda x: x[0])
                     if rejected:
                         rec["rejected"] = [[i, reason] for i, _, reason in rejected]
                         n_rej += 1
