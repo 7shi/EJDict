@@ -13,6 +13,7 @@
 | `scripts/pos_tags.py` | `pos.tsv` を今の `src/` のタグ (`tags.tsv` の記法) に合わせて更新する |
 | `scripts/pos_redo.py` | `pos_tags.py` の規則で決まらない一部の区分 (略語・注記だけの区分など) の品詞を LLM で付け直す |
 | `scripts/tags_survey.py` | `tags.tsv` の品詞以外のタグが `src/` にどう付いているかを数える (調査だけで、値は変えない) |
+| `scripts/tags_fix.py` | `tags.tsv` の品詞以外のタグを、人の決めた規則で `src/` に入れる (《差別表現》など。何度当てても同じ) |
 | `scripts/common.py` | `check.py` と `pos.py` に共通の定義 (`src/` の読み込み、区分への分割、誤りの種類など) |
 | `scripts/llm.py` | ローカル LLM を呼び出すモジュール |
 | `PROMPT.md` | `check.py`・`pos.py`・`pos_redo.py` が LLM に送るプロンプト (サブコマンドごとの節) |
