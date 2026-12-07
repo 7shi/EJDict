@@ -44,7 +44,7 @@ REDO = os.path.join(WORK, "redo")
 DECISIONS = os.path.join(REDO, "decisions.tsv")
 
 # 答えに使える記号 (順は兼ねる記号を並べる順)
-SYMBOLS = ["名", "代", "形", "副", "他", "自", "前", "接", "間", "冠", "助", "縮"]
+SYMBOLS = ["名", "代", "形", "副", "他", "自", "前", "接", "間", "冠", "助", "接尾", "縮"]
 
 NOTE_ONLY = re.compile(r"(\s*《[^《》]*》)+\s*")
 COMPOUND = re.compile(r"複合語|の意(味)?を表す")

@@ -118,12 +118,13 @@ take	他	他	…	自	名	名
 | 副 | 副詞 | 冠 | 冠詞 |
 | 他 | 他動詞 | 助 | 助動詞 |
 | 自 | 自動詞 | 縮 | 短縮形 (品詞の違う 2 語を縮めたもの) |
-| 動 | 動詞 (他・自に分けられないもの) | 略 | 品詞を振り直す途中の区分 (後述) |
+| 動 | 動詞 (他・自に分けられないもの) | 接尾 | 接尾辞 |
 | U | 不可算名詞 | C | 可算名詞 |
 
 - 2 つの品詞を兼ねる訳語 (「半々の(に)」など) は `形,副` のように `,` でつなぐ。順は上の表の順。
 - `-` は品詞を付けない区分 (「=X」だけの参照、訳語が英語だけの区分、成句の訳だけの区分、語源の説明だけの区分など)。
 - `?` は決まらなかった区分。
+- 略は、`pos.py data` が書き出す途中の記号 (品詞を振り直す区分)。`pos_redo.py` を当てた後の `pos.tsv` には残らない (後述)。
 - U・C は名詞を細分したもの (他・自が動詞を細分したものと同じ)。区分の先頭に《U》《C》のあるものだけで、ほかの名詞は名。両方あるものは `src/` の順のまま `U,C`・`C,U` と書く。
 
 作り方は `fixes.txt` と同じく、2 つのローカル LLM に区分ごとの品詞を付けさせ、食い違ったものを Claude Opus 5.5 が判定した。どちらの答えも合わないものは理由を添えて出させ直した。機械的に決められるもの (参照・英語だけの区分・変化形など) と、出させ直しても決まらなかったものは、人が決めた方針と値 (以前の作業の記録を含む) によった。Claude Opus 5.5 は品詞の値を作っていない。
@@ -135,7 +136,7 @@ take	他	他	…	自	名	名
 `pos.py data` が書き出す `pos.tsv` は、統一より前の `src/` (d4b521e に `fixes-pos.txt` を当てたもの) に対する記録である。統一の後の `src/` に `fixes-pos.txt` を当てたものとは、区分の数が necessity (統一で 2 区分が 3 区分になった) を除いて一致する。品詞は、`tags.tsv` の分類に合わせて付け直す。
 
 `pos_tags.py` は、`pos.py data` が書き出した `pos.tsv` を、今の `src/` の区分の先頭にあるタグに合わせて直す。
-- 区分の数: 統一で区分が分かれた necessity は、元の区分の値を写す。
+- 区分の数: 統一で区分が分かれた necessity と、`fixes-pos.txt` で注記だけの区分を前の区分に統合した review は、元の区分の値を写す。
 - 品詞のタグ: 区分の先頭にあるものは、そのまま採る。ただし《動》は、他・自に分けられる区分では他・自のままにし、`src/` に入れるときに《動》を除く。
 - 《U》《C》: 名と `-` の区分を U・C にする。
 - 略: 略語は、意味を示す区分には品詞を付け、元の語を参照させるだけの区分 (英語の展開だけ) には付けない。前の作業で略 (展開が文、または 1 つの品詞に当たらない句) とした区分のうち、元素記号と州名は名にする。残りは品詞を調べ直す。
@@ -155,7 +156,7 @@ python3 tools/text-fixes/scripts/pos_tags.py --write   # pos.tsv を今の src/ 
 - `-` のうち、《複合語を作って》などの語の要素の区分
 - `-` のうち、意味を示している区分
 
-`pos.py` と同じく、Claude Opus 5.5 がモデルの答えから選び、どちらも合わなければ理由を添えて出させ直す。採否の記録は `work/redo/` に置き、リポジトリには含めない。
+`pos.py` と同じく、Claude Opus 5.5 がモデルの答えから選び、どちらも合わなければ理由を添えて出させ直す。出させ直しても合わないものと答えが得られないものは人が決めた ('s の所有格は接尾、不定詞に付く to の独立用法は `-` など)。採否の記録は `work/redo/` に置き、リポジトリには含めない。
 
 ```
 python3 tools/text-fixes/scripts/pos_redo.py list                       # 対象の区分
@@ -163,5 +164,5 @@ python3 tools/text-fixes/scripts/pos_redo.py tag --provider strata
 python3 tools/text-fixes/scripts/pos_redo.py tag --provider ollama
 python3 tools/text-fixes/scripts/pos_redo.py compare                    # work/redo/compare.tsv
 python3 tools/text-fixes/scripts/pos_redo.py decide < 判定.tsv          # 見出し語<TAB>区分番号<TAB>採用<TAB>理由
-python3 tools/text-fixes/scripts/pos_redo.py apply --write              # pos.tsv に当てる
+python3 tools/text-fixes/scripts/pos_redo.py apply --write              # pos.tsv に当てる (pos_tags.py の後)
 ```

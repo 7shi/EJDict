@@ -3,14 +3,14 @@ $	名
 'll	助
 'm	自
 're	自
-'s	-	縮
+'s	接尾	縮
 't	代
 'tis	縮
 'twas	縮
 'tween	-
 'twixt	前
 've	助
-10-4	略
+10-4	間
 @	前	前
 A level	U	C
 A&M	名
@@ -23,7 +23,7 @@ A-line	形
 A-one	形
 A.A.	-	-
 A.B.	-	名
-A.C.,AC,ac,a.c.	略	名	名	名	略
+A.C.,AC,ac,a.c.	名	名	名	名	副
 A.C.L.U.	名
 A.D.	名
 A.E.F.	名
@@ -663,7 +663,7 @@ acrobatics	名	名
 acronym	名
 acrophobia	名
 acropolis	C	名
-across	-	副	副	副	副	副	副	副	名
+across	前	副	副	副	副	副	副	副	名
 across-the-board	形	副
 acrostic	名
 acrylic	-	名
@@ -677,7 +677,7 @@ actinide series	名
 actinium	名
 action	U	C	U,C	U	U	U,C	C	C	U
 action painting	名
-action stations	略
+action stations	間
 actionable	形
 activate	他	他
 activated carbon	名
@@ -966,7 +966,7 @@ afoul	副
 afraid	形	形	形
 afresh	副
 aft	副	形
-after	前	前	前	前	接	-	接	副	形
+after	前	前	前	前	接	前	接	副	形
 after dinner	形
 afterbirth	名
 afterburner	名
@@ -1579,7 +1579,7 @@ anchovy	名
 ancien régime	名
 ancient	形	形	名
 ancillary	形
-and	接	接	接	接	接	接	接	接	接	-	-	-	-	-	-	間	間
+and	接	接	接	接	接	接	接	接	接	接	接	接	接	接	接	間	間
 and/or	接
 andante	形,副	名
 andantino	形,副	名
@@ -2024,7 +2024,7 @@ aptitude	名	名
 aptitude test	名
 aptly	副
 aptness	名	名
-aqua	名	-
+aqua	名	形
 aquacade	名
 aquaculture	名
 aqualung	名
@@ -2186,7 +2186,7 @@ around	前	前	副	前	前	副	副	副	副	副	副	副	副	副	副	副
 arouse	他	他	他
 arpeggio	名
 arquebus	名
-arr.	略	-	-	-
+arr.	他	-	-	-
 arrack	名
 arraign	他	他
 arraignment	名	名
@@ -2357,7 +2357,7 @@ associative	形
 assonance	名
 assonant	形	名
 assort	他
-assorted	形	-
+assorted	形	形
 assortment	U	C
 asst.,Asst.	-
 assuage	他	他
@@ -2741,7 +2741,7 @@ B-girl	名
 B.	-	-	-	-	-	-	-	-	-
 B.A.	名
 B.B.A.	名
-B.C.,BC	略
+B.C.,BC	名
 B.C.G.	名
 B.C.S.	名
 B.D.	名	-	-
@@ -2767,7 +2767,7 @@ BBC	名
 BLT	-
 BM	名
 BMR	名
-BTW	略
+BTW	副
 BW	-
 Ba	名
 Baal	名	C
@@ -2970,7 +2970,7 @@ Byzantine Empire	名
 Byzantium	名
 b and b	-
 b.	-	-	-	-	-	-	-	-
-b.i.d.	略
+b.i.d.	副
 b.o.	-	-
 b.p.	-	-
 b.r.,B.R.	-
@@ -3235,7 +3235,7 @@ banish	他	他
 banishment	名
 banister	名	名
 banjo	名
-bank	名	名	名	名	名	名	他	他	他	他	他	自	自	名	名	名	-	他	自	自	名	名	名	他
+bank	名	名	名	名	名	名	他	他	他	他	他	自	自	名	名	名	名	他	自	自	名	名	名	他
 bank account	名
 bank bill	-
 bank clerk	名
@@ -3503,11 +3503,11 @@ bayonet	名	他
 bayou	名
 bazaar,bazar	名	名	名
 bazooka	名
-bb.	-	略
+bb.	-	名
 bbl	-
 bd.	-	-	-
 bdrm.	-
-be	自	自	自	自	自	-	助	助	助	助	助	助	-	自	助	自	助	助
+be	自	自	自	自	自	助	助	助	助	助	助	助	助	自	助	自	助	助
 be all and end all	名
 beach	名	名	他
 beach ball	名
@@ -4272,7 +4272,7 @@ blender	名	名
 blent	-
 blepharitis	名
 bless	他	他	他	他	間	他
-blessed	形	形	形	-
+blessed	形	形	形	形
 blessing	名	名	名	名
 blest	-
 blew	自
@@ -4344,7 +4344,7 @@ blood type	-
 blood vessel	名
 bloodbath	名
 bloodcurdling	形
-blooded	形	-
+blooded	形	形
 bloodhound	名
 bloodily	副	副
 bloodiness	名	名
@@ -4380,7 +4380,7 @@ blotting paper	名
 blotto	形
 blouse	名	名	名
 blouson	名
-blow	自	他	自	自	自	自	他	他	他	他	他	他	-	名	名	名	名	名
+blow	自	他	自	自	自	自	他	他	他	他	他	他	他,自	名	名	名	名	名
 blow job	名
 blow-by-blow	形
 blower	名	名
@@ -4563,7 +4563,7 @@ bombproof	形
 bombshell	名	名
 bombsight	名
 bombsite	名
-bon appétit	略
+bon appétit	間
 bon mot	名	名
 bon vivant	名
 bon voyage	間	名
@@ -4756,7 +4756,7 @@ bounce	自	自	他	C	U	U
 bouncer	名	名	名
 bouncing	形
 bouncy	形	形
-bound	自	自	名	名	名	名	他	他	自	形	-	他	形	形	形	形	形	-
+bound	自	自	名	名	名	名	他	他	自	形	形	他	形	形	形	形	形	形
 boundary	名	名
 bounden	形
 bounder	名
@@ -5409,7 +5409,7 @@ busy	形	形	形	他
 busy signal	名
 busybody	名
 busywork	名
-but	接	接	-	前	接	接	副	接	接	副	前	代
+but	接	接	接	前	接	接	副	接	接	副	前	代
 butane	名
 butch	形	名	名
 butcher	名	名	名	名	他	他	他
@@ -5530,7 +5530,7 @@ Caesarean section	名
 Caesarism	名
 Cain	名
 Cairo	名
-Cal.	名	略	略	-	名
+Cal.	名	名	名	-	名
 Calais	名
 Calcutta	名
 Calif.	名
@@ -5659,7 +5659,7 @@ Chinook	名
 Chippendale	名	形
 Chopin	名
 Chr.	-	-
-Christ	名	間	-
+Christ	名	間	間
 Christendom	名	名
 Christian	名	名	形	形	形	形
 Christian Era	名
@@ -6306,7 +6306,7 @@ carouse	自	名
 carousel,carrousel	-	名	-
 carp	名	自
 carpal	形
-carpe diem	略
+carpe diem	間
 carpel	名
 carpenter	名
 carpentry	名
@@ -6714,7 +6714,7 @@ cession	名
 cesspit	名	名
 cesspool	-
 cetacean	形
-cf.	略
+cf.	他
 cg.	-
 cgm.	-
 cgs,c.g.s.,CGS	-
@@ -7734,7 +7734,7 @@ coccus	名
 coccyx	名
 cochineal	名
 cochlea	名
-cock	名	名	-	名	名	名	名	間	名	他	他	名	他
+cock	名	名	名	名	名	名	名	間	名	他	他	名	他
 cock and bull story	名
 cock-a-doodle-doo	間
 cock-up	名	名
@@ -7984,7 +7984,7 @@ colorant	名
 coloration,colouration	名
 coloratura	名	C
 colorcast,colourcast	名
-colored,coloured	形	形	形	-	名	名	-
+colored,coloured	形	形	形	形	名	名	-
 colorfast,colourfast	形
 colorful,colourful	形	形
 coloring,colouring	名	名	名	名
@@ -9166,7 +9166,7 @@ couchette	名
 cougar	名
 cough	C	名	自	自	他
 cough drop	名
-could	助	-	助	助	-	-	助	助	助
+could	助	助	助	助	助	助	助	助	助
 couldn't	助
 couldst	助
 coulee	名
@@ -9297,7 +9297,7 @@ cover story	名
 cover-up	名
 coverage	名	名
 coverall	名
-covered	形	形	-
+covered	形	形	形
 covered wagon	名
 covering	U	C
 covering letter	名
@@ -9985,10 +9985,10 @@ czar	名	名
 czardas	名
 czarina	名
 czarist	形	形	名
-D,d	名	名	略	名	名	名
+D,d	名	名	名	名	名	名
 D-day	名	C
-D.	略	略	略
-D.A.	略	略	-
+D.	名	名	名
+D.A.	名	名	-
 D.C.,DC,d.c.,dc	-	名	名
 D.F.C.	名
 D.F.M.	名
@@ -9998,14 +9998,14 @@ D.J.	名	名
 D.L.O.	名
 D.Lit.,D.Litt.	名
 D.M.D.	名
-D.O.A.	略
-D.O.B.,d.o.b.	略
-D.P.,DP	略	名	略
+D.O.A.	形
+D.O.B.,d.o.b.	名
+D.P.,DP	名	名	名
 D.S.	-	-
 D.S.C.	名	名
 D.S.M.	名
 D.S.O.	名
-D.V.	略	名
+D.V.	副	名
 D.V.M.	-
 D/A	-	名
 DABs	名
@@ -10074,7 +10074,7 @@ Democratic Party	名
 Demosthenes	名
 Denmark	名
 Denver	名
-Deo gratias	略
+Deo gratias	間
 Des Moines	名
 Descartes	名
 Detroit	名
@@ -10130,8 +10130,8 @@ Dutchman	名
 Dy	名
 d'you	縮
 d.	自	形	名	名	名	名
-d.s.	略
-d.s.p.	略
+d.s.	副
+d.s.p.	-
 d/s	名	-
 da capo	副
 dab	他	他	自	名	名	名	名
@@ -10153,7 +10153,7 @@ daemonic,demonic	-	形	形
 daffodil	C	U
 daffy	形
 daft	形
-dag.	略
+dag.	名
 dagger	名	名
 dago	名
 daguerreotype	名
@@ -10705,7 +10705,7 @@ demagnetize,demagnetise	他
 demagogic	形
 demagogue,demagog	名
 demagoguery	名
-demand	他	他	C	U	-
+demand	他	他	C	U	名
 demanding	形	形	形
 demarcate	他
 demarcation	名
@@ -11062,7 +11062,7 @@ deviate	自
 deviation	C,U	C
 deviator	名
 device	名	名	名	名
-devil	名	名	名	名	-	副	副	名	他	他
+devil	名	名	名	名	副	副	副	名	他	他
 devil's advocate	名
 devil's food cake	名
 devil-may-care	形
@@ -11644,7 +11644,7 @@ disport	自	C
 disposable	形	形
 disposal	名	名	名
 dispose	他	他	他
-disposed	形	-
+disposed	形	形
 disposition	名	C	U	U	U
 dispossess	他
 dispraise	他
@@ -12512,7 +12512,7 @@ décor,decor	名	名
 déjà vu	名
 démodé	形
 détente,detente	名
-E pluribus unum	略
+E pluribus unum	間
 E,E.,e,e.	-	-	C	U	C	C
 E.C.M.	名
 E.E.	名
@@ -12647,7 +12647,7 @@ Ezra	名	名
 e'en	副
 e'er	副
 e-book,ebook	名
-e.g.	略
+e.g.	副
 e.o.m.	-
 e.q.	-	-	-
 each	形	代	副
@@ -13663,11 +13663,11 @@ estrangement	名
 estrogen	名
 estrous cycle	名
 estuary	名
-et al	略	略
-et seq.	略
+et al	名,代	名
+et seq.	副
 eta	名
-etc.	略
-etcetera	略
+etc.	名
+etcetera	名
 etch	他	自
 etcher	名
 etching	U	C
@@ -13785,7 +13785,7 @@ everybody	代
 everyday	形	形	形
 everyone	代
 everyplace	-
-everything	-	代	名
+everything	代	代	名
 everywhere	副	接
 evg.	-
 evict	他
@@ -13811,7 +13811,7 @@ ewe	名
 ewer	名
 ex	名
 ex cathedra	形	副
-ex libris	略
+ex libris	前
 ex officio	形,副
 ex parte	形	副
 ex post facto	形	副
@@ -14230,8 +14230,8 @@ FRS	名
 FTC	名
 FWD	名
 FY	名
-FYI	略
-FYR	-	略
+FYI	副
+FYR	-	副
 Fabian	形	形
 Fahr.	-
 Fahrenheit	形	名
@@ -14663,7 +14663,7 @@ featureless	形
 feaze	-
 febrifuge	形	名
 febrile	形
-fec.	略
+fec.	他
 fecal	形
 feces	名
 feckless	形
@@ -14888,7 +14888,7 @@ fifty-fifty	形	副
 fig	名	名
 fig leaf	名	名
 fig tree	名
-fig.	略
+fig.	名
 fight	自	他	他	他	他	他	C	C	名	C	C
 fighter	名	名	名
 fighter pilot	名
@@ -15615,7 +15615,7 @@ football pools	名
 footbath	名	名
 footboard	名	名	名
 footbridge	名
-footed	形	-
+footed	形	形
 footer	名
 footfall	名	名
 footfault	名	自
@@ -15903,7 +15903,7 @@ fourth	形	形	U	C	C
 fourth dimension	名
 fourth estate	名
 fourth-class	名	名	形	形
-fowl	C	-	U
+fowl	C	名	U
 fowling piece	名
 fox	C	U	C	他	他	自
 fox terrier	名
@@ -16605,7 +16605,7 @@ gangplow	名
 gangrene	名	他	自
 gangrenous	形
 gangster	名
-gangway	名	名	-	略
+gangway	名	名	-	間
 gannet	名
 gantlet	名
 gantry	名	名	名
@@ -16737,7 +16737,7 @@ gearshift	名
 gearwheel	名
 gecko	名
 gee	間	自	他	間
-gee up	略
+gee up	間
 gee-gee	名
 geese	名
 geezer	名
@@ -17131,7 +17131,7 @@ gnawing	形
 gnocchi	名
 gnome	名
 gnu	名
-go	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	-	自	他	自	-	助	助	助	-	自	自	C	U	C	C
+go	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	自	他	自	助	助	助	助	自	自	自	C	U	C	C
 go-ahead	形	名
 go-as-you-please	形
 go-between	名
@@ -17645,7 +17645,7 @@ grower	C	名
 growing pains	名	名
 growl	自	自	自	他	名	名
 growler	名
-grown	自	形	-
+grown	自	形	形
 grownup	形	形	名
 growth	U	U	U	C	C
 grub	他	自	自	名	U
@@ -17833,7 +17833,7 @@ H.C.	名
 H.E.	名	名
 H.H.	-	-	-
 H.I.	-
-H.J.	略
+H.J.	間
 H.L.	-
 H.M.	-
 H.M.S.	名	名
@@ -18031,7 +18031,7 @@ hackney carriage	名	名
 hackneyed	形
 hacksaw	名
 hackwork	名
-had	他	助	助	助	-	-	助	助
+had	他	助	助	助	助	助	助	助
 haddock	名
 hadji,hajji	-	名
 hadn't	助
@@ -18191,7 +18191,7 @@ handclap	名
 handclasp	名
 handcraft	-	他
 handcuff	名	他
-handed	-	-
+handed	形	形
 handful	名	名	名
 handgun	名
 handhold	名
@@ -18225,7 +18225,7 @@ handwriting	U	C
 handwritten	形
 handy	形	形	形
 handyman	名
-hang	他	他	他	-	他	他	自	自	自	名
+hang	他	他	他	間	他	他	自	自	自	名
 hang gliding	名
 hang-up,hangup	名
 hangar	名
@@ -18376,7 +18376,7 @@ hasp	名	他
 hassle	名	名	自	名	名	自	他
 hassock	名	名
 hast	-
-hasta la vista	略
+hasta la vista	間
 haste	名
 hasten	他	自
 hastily	副
@@ -18472,7 +18472,7 @@ headband	名
 headboard	名
 headcheese	名
 headdress	名
-headed	形	形	-
+headed	形	形	形
 header	名	名	名	名
 headfirst	-
 headgear	名	名
@@ -18537,7 +18537,7 @@ heartbreaker	名
 heartbreaking	形	形
 heartbroken	形
 heartburn	名	名
-hearted	-
+hearted	形
 hearten	他
 heartening	形
 heartfelt	形
@@ -18687,7 +18687,7 @@ hemostat	U	C
 hemp	名	名	名
 hempen	形
 hemstitch	名	他
-hen	C	-
+hen	C	名
 hen party	名
 henbane	C	U
 hence	副	副	副
@@ -18775,7 +18775,7 @@ herpetology	名
 herring	名
 herringbone	名	形
 hers	代	形
-herself	-	代	-	代
+herself	代	代	代	代
 hertz	名
 hesitancy	名
 hesitant	形	形
@@ -18925,7 +18925,7 @@ hilltop	名
 hilly	形	形
 hilt	名
 him	代	代
-himself	-	代	代
+himself	代	代	代
 hincty	形	名
 hind	名	形	名
 hinder	形	他
@@ -18944,7 +18944,7 @@ hip joint	名
 hipbath	名
 hipbone	名
 hipflask	名
-hipped	形	-	形
+hipped	形	形	形
 hippie	名
 hippo	-
 hippodrome	名	名
@@ -19825,7 +19825,7 @@ iconoclast	名	名
 ictus	名
 icy	形	形	形
 id	名
-id est	略
+id est	接
 idea	名	名	名	名
 ideal	名	名	形	形
 idealism	名	名
@@ -19874,7 +19874,7 @@ idolatry	名	名
 idolize,idolise	他	他
 idyll,idyl	名
 idyllic	形	形
-if	接	-	-	-	接	接	接	接	接	接	名
+if	接	接	接	接	接	接	接	接	接	接	名
 iffy	形
 igloo,iglu	名
 igneous	形	形
@@ -20198,7 +20198,7 @@ in situ	副
 in so far as	接
 in total	副	副
 in toto	副	副
-in,in.	-	前	前	前	前	前	前	前	前	-	前	前	前	前	前	前	前	前	副	副	副	副	形	形	-
+in,in.	前	前	前	前	前	前	前	前	前	前	前	前	前	前	前	前	前	前	副	副	副	副	形	形	-
 in-between	形	名
 in-depth	形
 in-flight	形
@@ -21447,7 +21447,7 @@ issuance	名
 issue	U	C	U	C	U	C	自	自	自	他	他	他
 isthmian	形	形
 isthmus	名
-it	代	代	-	-	-	-	-	-	C	U	U
+it	代	代	代	代	代	代	代	代	C	U	U
 it'd	縮
 it'll	縮
 ital.	-	-
@@ -21715,7 +21715,7 @@ jewel	名	名	名	名	他
 jeweler,jeweller	名
 jewelry,jewellery	名
 jewelweed	名
-jg,j.g.	略
+jg,j.g.	名
 jib	名	名	自	自
 jib boom	名
 jibe	-	自	他	自
@@ -22317,7 +22317,7 @@ LL.B.	名
 LL.D.	名
 LM	名
 LNG	名
-LOL	-	名	略
+LOL	-	名	間
 LP	名
 LPG	名
 LSD	名
@@ -22451,7 +22451,7 @@ Lw	名
 Lydia	名
 Lyons	名
 l.	-	-	-	-
-l.c.	略
+l.c.	副
 l.c.d.,L.C.D.	名
 l.c.m.,L.C.M.	名
 l.h.	-	-
@@ -23017,7 +23017,7 @@ lesser	形
 lesson	名	名	名	名	名
 lessor	名
 lest	接	接
-let	他	他	-	他	他	他	名	名
+let	他	他	他	他	他	他	名	名
 let's	縮
 letdown	名	名
 lethal	形
@@ -23462,7 +23462,7 @@ lobotomy	名
 lobster	名
 lobsterpot	名
 lobule	名
-loc.cit.	略
+loc.cit.	副
 local	形	形	形	名	名	名	名	形
 local color,local colour	名
 local option	名
@@ -23607,7 +23607,7 @@ longwinded	形	形
 longwise	-
 loo	名
 loofah	名
-look	自	自	自	自	-	他	他	他	名	名	名	名
+look	自	自	自	自	自	他	他	他	名	名	名	名
 look-alike	名
 look-in	名	名	名
 look-over	名
@@ -23636,7 +23636,7 @@ lop-eared	形
 lope	自	名
 loppings	名
 lopsided	形
-loq.	略
+loq.	自
 loquacious	形
 loquacity	名
 loquat	名
@@ -24176,8 +24176,8 @@ Mountain Standard Time	名
 Mountie,Mounty	名
 Mozambique	名
 Mozart	名
-Mr.,Mr	-	名	名	-	名	-
-Mrs.,Mrs	-	名	-
+Mr.,Mr	-	名	名	名	名	名
+Mrs.,Mrs	-	名	名
 Ms.,Ms	名
 Msgr.	-	-
 Mt.,Mt,mt.	-
@@ -24237,7 +24237,7 @@ madden	他	自
 maddening	形
 madder	C	U	U
 madding	形
-made	他	形	-	自
+made	他	形	形	自
 made-to-measure	-
 made-to-order	形
 made-up	形	形
@@ -24376,7 +24376,7 @@ make love	自
 make-believe	U	C	形
 make-do	-
 make-work	名
-maker	C	-	名
+maker	C	名	名
 makeshift	名	形
 makeup,make-up	U,C	C	C	C	名
 making	U	U	名
@@ -24572,7 +24572,7 @@ manumission	名
 manumit	他
 manure	名	他
 manuscript	C	C
-many	形	形	-	名	名	名
+many	形	形	名	名	名	名
 many-sided	形	形	形
 mao-tai	名
 map	名	他
@@ -24877,7 +24877,7 @@ mean	他	他	他	他	他	他	自	形	形	形	形	形	名	名	名	形	形
 meander	自	自	名
 meandering	形
 meanderings	名
-meaning	名	名	名	形	-
+meaning	名	名	名	形	形
 meaningful	形
 meaningless	形
 meanly	副	副	副
@@ -25320,7 +25320,7 @@ midyear	名	形
 mien	名
 miff	他
 miffed	形
-might	助	-	-	助	助	-	助	助	助	助	助	名	名
+might	助	助	助	助	助	助	助	助	助	助	助	名	名
 might-have-beens	名
 mightily	副	副
 mightiness	名
@@ -25443,7 +25443,7 @@ mind-boggling	形
 mind-expanding	形
 mind-fuck	他
 mind-wandering	名
-minded	形	-	-
+minded	形	形	形
 mindful	形
 mindless	形	形
 mine	代	形	形	名	名	名	名	他	他	他	他	自	自
@@ -25762,7 +25762,7 @@ modulate	他	他	他	自
 modulation	名	名	名
 module	名	名
 modus operandi	名
-modus vivendi	-	名	名
+modus vivendi	名	名	名
 moggy	名
 mogul	名
 mohair	U	U
@@ -25834,7 +25834,7 @@ moneygrubber	名
 moneylender	名
 moneymaker	名	名
 moneymaking	形	名
-monger	名	-
+monger	名	名
 mongoose	名
 mongrel	名	名	形
 monism	名
@@ -25954,7 +25954,7 @@ moratorium	名	名	名
 morbid	形	形
 morbidity	名	名
 mordant	形	名	名
-more	形	形	代	代	副	副	副	-
+more	形	形	代	代	副	副	副	副
 moreover	副
 mores	名
 morganatic	形
@@ -26310,7 +26310,7 @@ mutant	名
 mutate	自	自	自	他
 mutation	名	名
 mute	形	形	形	名	名	他	名
-mutilate	-	他	他
+mutilate	他	他	他
 mutilation	名	名
 mutineer	名
 mutinous	形
@@ -26328,7 +26328,7 @@ muzzle	名	名	名	他	他
 muzzle velocity	名
 muzzleloader	名
 muzzy	形	形
-my	形	-	間
+my	形	形	間
 myasthenia	名
 mycelium	名
 mycology	名
@@ -26387,7 +26387,7 @@ NCO	名
 NEA	名
 NEB	名
 NET	名
-NF,N.F.	略	-
+NF,N.F.	名	-
 NGK.,N.GK.	-
 NHI	名
 NHS	-
@@ -26537,7 +26537,7 @@ Nv.	-
 n.	-	-	-	-	-	-	-
 n.d.	副
 n.e.s.,N.E.S.	副
-n.p.	略	略	略
+n.p.	副	副	形
 n.s.	副
 n.u.	名
 n/a	名
@@ -26813,7 +26813,7 @@ nervousness	名
 nervy	形	形
 ness	名
 nest	名	名	名	名	名	自	他	他	他
-nest ce pas	略
+nest ce pas	間
 nest egg	名	名
 nesting	名
 nestle	自	他	他
@@ -27025,7 +27025,7 @@ nitty-gritty	名
 nitwit	名
 nix	名	間	間	他
 nixie	名
-no	形	形	形	副	間	間	副	副	-	間	名	名
+no	形	形	形	副	間	間	副	副	接	間	名	名
 no ball	名
 no doubt	副
 no load	名
@@ -27225,7 +27225,7 @@ nostrum	名	名
 nosy parker	名
 not	助	副	-	-	副	副	副	代
 not sufficient funds	名
-nota bene	略	略
+nota bene	-	他
 notability	U	C
 notable	形	C
 notably	副	副
@@ -27382,7 +27382,7 @@ nymphomania	U	名
 nymphomaniac	C	名
 O Level	名
 O'	前
-O,o	間	間	-	名	名	-	名	名	名
+O,o	間	間	間	名	名	-	名	名	名
 O.	-	-	-	-	-
 O.D.	名	名
 O.P.	名
@@ -27399,7 +27399,7 @@ OD	自	名
 OE,OE.,O.E.	-
 OECD	名
 OEO	名
-OF	略
+OF	名
 OH	-
 OK,O.K.	名	形	形	形	間	間	間	副	副	他	他
 OM	-
@@ -27474,7 +27474,7 @@ Oxon	形
 Oxonian	名	形
 o'clock	副	副
 o'er	前
-o/s	略
+o/s	形
 oaf	名
 oafish	形
 oak	C	U
@@ -27491,7 +27491,7 @@ oat	C	名
 oatcake	名
 oath	C,U	C
 oatmeal	名	名
-ob.	略
+ob.	自
 obbligato	名	形
 obduracy	名
 obdurate	形	形
@@ -27765,7 +27765,7 @@ okapi	名
 okay	-
 okeydoke,okeydokey	-
 okra	名	名
-old	形	形	形	形	形	形	形	形	形	-	形	名
+old	形	形	形	形	形	形	形	形	形	間	形	名
 old age	名
 old boy	名	代	名
 old country	名
@@ -27834,7 +27834,7 @@ onanism	名	名	名	-
 once	副	副	副	名	接
 once-over	名
 oncoming	形	名
-one	形	形	形	形	形	形	U,C	C	名	U	代	-	-	代	代	名	名	代
+one	形	形	形	形	形	形	U,C	C	名	U	代	代	代	代	代	名	名	代
 one-armed	形
 one-armed bandit	名
 one-eyed	形
@@ -28500,7 +28500,7 @@ P.Q.	名
 P.R.	名	-	-
 P.S.	-	-
 P.T.	名
-P.T.O.,p.t.o.	略
+P.T.O.,p.t.o.	自
 P/N,p.n.	名
 PA,Pa.	名	-	-
 PBX	名
@@ -28727,7 +28727,7 @@ Pythagoras	名
 Pythagorean theorem	名
 p.	名	-	-	-	-	-	-	-	-	-	-	-	-
 p.a.	-
-p.c.	-	-	略
+p.c.	-	-	副
 p.d.	-	-
 p.j.s	-
 p.p.	-	-	-
@@ -29220,7 +29220,7 @@ pasty	形	形	名
 pasty-faced	形
 pat	他	他	名	名	名	形	副	-	-
 pat-ball	名
-pat.pend.	略
+pat.pend.	形
 patch	名	名	名	名	他	他
 patch pocket	名
 patchwork	U,C	U
@@ -30027,7 +30027,7 @@ picayune	形	形
 piccalilli	名
 piccaninny,pickaninny	名
 piccolo	名
-pick	他	他	他	他	他	他	他	他	他	自	自	U	C	-	-
+pick	他	他	他	他	他	他	他	他	他	自	自	U	C	名	-
 pick-me-up	名
 pickaback	-
 pickax,pickaxe	名
@@ -30200,7 +30200,7 @@ pintsize,pintsized	形	形
 pinup	名
 pinwheel	名	名
 pinworm	名
-pinx.	略
+pinx.	他
 pioneer	名	名	名	名	他	他	自	自
 pious	形	形	形
 pip	名	名	名	名	名	名	他	他,自	他
@@ -31021,7 +31021,7 @@ pox	名	名
 pp.	-	-
 ppd.	-	-
 ppm	-
-ppr.	略
+ppr.	名
 pptn.	-
 pr.	-	-	-	-
 practicability	名
@@ -31852,7 +31852,7 @@ prowess	名	名
 prowl	自	他	名
 prowl car	-
 prowler	名
-prox.	略
+prox.	形
 proximal	形
 proximate	形
 proximity	名
@@ -31881,9 +31881,9 @@ pseudo	形
 pseudonym	名
 pseudonymous	形	形
 pseudopod	名
-psf,p.s.f.	略
+psf,p.s.f.	名
 pshaw	間
-psi,p.s.i.	名	略
+psi,p.s.i.	名	名
 psittacosis	名
 psoriasis	名
 psst,pssst	間
@@ -32206,7 +32206,7 @@ pâté de foie gras	名
 Q,q	-	名	名
 Q.	-	-	-	-
 Q.C.	-
-Q.E.D.	略
+Q.E.D.	間
 QM	名
 QMC	名
 QMG	名
@@ -32223,9 +32223,9 @@ Quinquagesima	名
 Quito	名
 Quonset hut	名	名
 q.	-
-q.i.d.	略
+q.i.d.	副
 q.t.	名
-q.v.	略
+q.v.	他
 qq	-
 qr.	-	-
 qt.	名	-
@@ -32305,7 +32305,7 @@ quartz crystal	名
 quartzite	名
 quasar	名
 quash	他	他
-quasi	-	形
+quasi	形,副	形
 quasi-stellar object	名
 quatrain	名
 quatrefoil	名
@@ -32337,11 +32337,11 @@ questioning	形
 questionnaire	名
 quetzal	名
 queue	名	名	自
-qui vive	名	-
+qui vive	名	間
 quibble	名	自
 quibbler	名
 quiche	名
-quick	形	形	形	形	形	名	副	-
+quick	形	形	形	形	形	名	副	副
 quick bread	名
 quick time	名
 quick-change	自
@@ -32431,9 +32431,9 @@ R.C.	-	-
 R.C.Ch.	-
 R.D.	名
 R.I,RI	-
-R.I.P.	略
+R.I.P.	間
 R.N.	名	名
-R.S.V.P.	略
+R.S.V.P.	他
 R.W.	名
 RA	名
 RAC	名
@@ -33589,7 +33589,7 @@ repeated	形
 repeatedly	副
 repeater	名	名	名	名	名	名
 repel	他	他	他	他
-repellent	形	-	名
+repellent	形	形	名
 repent	自	他
 repentance	名
 repentant	形
@@ -33924,7 +33924,7 @@ reversionary	形	形
 revert	自	自	自
 revery	-
 revetment	名
-review	他	他	他	他	他	他	C	-	U,C	C	C	C
+review	他	他	他	他	他	他	C	U,C	C	C	C
 reviewer	名
 revile	他	自
 reviler	名
@@ -34628,7 +34628,7 @@ Salk vaccine	名
 Salome	名
 Salt Lake City	名
 Salvation Army	名
-Sam.	略
+Sam.	名
 Samaritan	名	-	形
 Samoa	名
 Samoan	形	名
@@ -34903,7 +34903,7 @@ s.a.e.	-
 s.d.	副
 s.o.	-	-
 s.s.,S.S.	-	名	-
-s.v.	略
+s.v.	副
 sabbatarian	名	形
 sabbatical	C	形
 sabbatical year	名
@@ -35573,7 +35573,7 @@ scuba	名	形
 scud	自	自	U	U	C
 scuff	他	自	自	名	名
 scuffle	名	自
-scull	名	-	名	自	他
+scull	名	名	名	自	他
 sculler	名	名
 scullery	名
 scullion	名	名
@@ -36049,8 +36049,8 @@ septum	名
 septuple	形	他
 sepulcher,sepulchre	名
 sepulchral	形	形	形
-seq.	-	略
-seqq.	略
+seq.	-	代
+seqq.	代
 sequel	名	名
 sequence	U,C	C	U	C
 sequence of tenses	名
@@ -36147,7 +36147,7 @@ setscrew	名
 setsquare	名
 sett	名	名
 settee	名
-setter	-	名
+setter	名	名
 setting	C	C	C	C	U,C	C	U	C
 settle	他	他	他	他	他	他	他	他	他	自	自	自	自	名
 settled	形	形	形
@@ -36245,7 +36245,7 @@ shako	名
 shaky	形	形	形
 shale	名
 shale oil	名	名
-shall	-	助	助	助	-	助	助	助	助	助	助	助	助	助
+shall	助	助	助	助	助	助	助	助	助	助	助	助	助	助
 shallop	名
 shallot	名	名
 shallow	形	形	名	他	自
@@ -36271,7 +36271,7 @@ shantey	-
 shantung	名
 shanty	名	-
 shape	C,U	他	自
-shaped	形	-
+shaped	形	形
 shapeless	形	形
 shapeliness	名
 shapely	形
@@ -38162,8 +38162,8 @@ sputter	自	自	自	他	他	名	名
 sputum	名
 spy	名	名	自	自	他
 spyglass	名
-sq.	略
-sqq.	略
+sq.	-
+sqq.	名
 squab	名
 squabble	名	自
 squabby	形
@@ -38198,7 +38198,7 @@ squashy	形
 squat	自	自	自	自	自	形	形	名
 squatter	名	名
 squatty	形
-squaw	-
+squaw	名
 squawk	名	名	自	自
 squeak	自	自	自	名	名
 squeaky	形
@@ -38229,7 +38229,7 @@ squirt gun	名
 squirter	名
 squish	他	自	名
 squishy	形
-st.	略	-
+st.	名	-
 sta.	-	-
 stab	他	他	他	自	名	名	名	名
 stabbing	形	形
@@ -38972,7 +38972,7 @@ style	C,U	C	C,U	C	C	C	C	U,C	他	他	他
 styler	名
 styli	名
 stylish	形
-stylist	名	-
+stylist	名	名
 stylistic	形
 stylistically	副
 stylistics	名
@@ -40457,7 +40457,7 @@ thankful	形
 thankless	形	形
 thanks	間	名
 thanksgiving	U	-
-that	代	代	-	代	代	形	接	副	形	形	形	接	-	-	-	-	接	-	接	接	接	接	接	副
+that	代	代	代,形	代	代	形	接	副	形	形	形	接	接	接	接	接	接	接	接	接	接	接	接	副
 that's	縮
 thatch	U	C	C	他
 thatched	形
@@ -40512,7 +40512,7 @@ therapeutically	副
 therapeutics	名
 therapist	名
 therapy	名	-
-there	副	副	副	間	代	形	自	-	名	間
+there	副	副	副	間	代	形	自	副	名	間
 there's	縮
 thereabout	-
 thereabouts	副
@@ -40622,7 +40622,7 @@ thirteenth	名	C	形	形
 thirtieth	名	C
 thirty	C	C	名	形	形
 thirty-second note	名
-this	代	代	代	-	代	形	形	形	副
+this	代	代	代	代,形	代	形	形	形	副
 thistle	名
 thistledown	名
 thither	副
@@ -40704,7 +40704,7 @@ throne	名	名
 throng	名	自	他
 throstle	-
 throttle	名	名	他	他	他
-through	前	前	前	前	副	前	前	前	前	-	副	形	形	形	形	形	形	形
+through	前	前	前	前	副	前	前	前	前	前	副	形	形	形	形	形	形	形
 throughout	前	前	副	副
 throughput	名	名
 throughway	-
@@ -40979,7 +40979,7 @@ toddy	名	名
 todo	名
 toe	名	名	名	名	他	他	他	自
 toecap	名
-toed	形	-
+toed	形	形
 toehold	名
 toenail	名	名
 toff	名
@@ -42843,7 +42843,7 @@ unwrap	他	自
 unwritten	形	形
 unyielding	形
 unzip	他	自
-up	副	副	副	副	副	副	副	副	副	副	副	-	副	副	副	前	前	前	形	名	名	名	名	他	他	他	自	自
+up	副	副	副	副	副	副	副	副	副	副	副	間	副	副	副	前	前	前	形	名	名	名	名	他	他	他	自	自
 up and up,up-and-up	形
 up-and-coming	形
 up-to-date	形
@@ -43069,7 +43069,7 @@ Vulg.	-
 Vulgar Latin	名
 Vulgate	名
 v.	前
-v.i.	-	略
+v.i.	-	他
 v.s.	-
 v.t.	-
 v.v.	-
@@ -43447,9 +43447,9 @@ victory	名
 victual	名	他
 victualer,victualler	名	名
 vicuna,vicuña	C	U
-vide	略
-vide infra	略
-vide supra	略
+vide	他
+vide infra	他
+vide supra	他
 videlicet	副
 video	U	C	形	形
 videodisc	名
@@ -44644,7 +44644,7 @@ wight	名
 wiglet	名
 wigwag	他	他	名	名
 wigwam	名
-wilco	間	-
+wilco	間	自
 wild	形	形	形	形	形	形	形	形	形	形	形	形	副	名
 wild boar	名
 wild oat	名	名
@@ -44665,7 +44665,7 @@ wildness	名	名
 wile	名	他	他
 wilful,willful	形	形
 wiliness	名
-will	助	助	助	助	助	助	助	助	助	助	助	助	助	助	助	-	U,C	U	C,U	U	U	C	他	他	他
+will	助	助	助	助	助	助	助	助	助	助	助	助	助	助	助	助	U,C	U	C,U	U	U	C	他	他	他
 will-o'-the-wisp	名	名
 willies	名
 willing	形	形	形
@@ -44815,7 +44815,7 @@ witchcraft	名
 witchdoctor	名
 witchery	-	名
 witching	形	形
-with	前	前	前	前	前	前	前	前	前	前	前	前	前	前	前	前	-
+with	前	前	前	前	前	前	前	前	前	前	前	前	前	前	前	前	前
 withal	副	-
 withdraw	他	他	他	他	自	自	自	他
 withdrawal	名	名	名
@@ -44828,7 +44828,7 @@ withering	形	形
 withers	名
 withhold	他	他
 withholding tax	名
-within	前	-	-	-	前	前	副	名
+within	前	前	前	前	前	前	副	名
 without	前	接	前	前	前	前	副	名	接
 withstand	他
 withy	-
@@ -45053,7 +45053,7 @@ worthless	形
 worthwhile	形
 worthy	形	名
 wot	他
-would	助	助	助	助	助	助	助	-	助	助	助	助	助	助	助	助
+would	助	助	助	助	助	助	助	助	助	助	助	助	助	助	助	助
 would-be	形
 wouldest	-
 wouldn't	助
@@ -45094,7 +45094,7 @@ wretch	名	名
 wretched	形	形	形
 wriggle	自	自	自	他	名
 wriggler	名	名
-wright	-
+wright	名
 wring	他	他	他	他	他	他	名
 wringer	名
 wrinkle	名	他	自	名
@@ -45259,7 +45259,7 @@ yeoman	名	名	名	-	名
 yeoman service	名
 yeomanry	名	名
 yep	間
-yes	-	間	間	間	間	接	-	間	間	間	間	名	自
+yes	間	間	間	間	間	接	間	間	間	間	間	名	自
 yes-man	名
 yeshiva,yeshivah	名	名
 yesterday	名,副	名,副	名	名,副	形
@@ -45295,7 +45295,7 @@ young	形	形	形	形	形	名	名
 younger	形	形	C	名
 youngish	形
 youngster	名
-your	形	形	形	-
+your	形	形	形	形
 yours	代	形	名
 yourself	代	代
 yourselves	代
