@@ -18,6 +18,7 @@ pos.py data が書き出した pos.tsv を入力にして、次の順に直す�
      the の、用法の注記 (《…に付けて》など) だけで `-` の区分は 冠
   6. `-` の区分: 元素記号 (「…の化学記号」) は 名 (4 の略と同じ)。注記だけの区分で、注記が
      品詞を示すもの (GRAMMAR_NOTES: 《関係代名詞》など) はその品詞
+  7. 不定詞 (人の方針): 不定詞に付く to の用法の区分 (INFINITIVE) には品詞を付けず `-` にする
 
 区分の先頭の《…》だけを見る。区分の途中のタグ (成句の小見出しなど) と《略》は扱わない。
 C,c の「《C》《C》《米》(学校の成績の)C」の 2 つ目は成績の文字 (統一より前は〈C〉《C》) なので、
@@ -62,6 +63,9 @@ ABBR_NOUNS = re.compile(r"の化学記号|[ァ-ヴー]州")
 GRAMMAR_NOTES = {
     "関係代名詞": "代", "疑問代名詞": "代", "関係副詞": "副", "疑問副詞": "副", "関係形容詞": "形",
 }
+
+# 不定詞に付く to の用法を示す、区分の先頭の注記
+INFINITIVE = {"名詞的用法", "形容詞的用法", "副詞的用法", "独立用法", "文全体を修飾する慣用語句"}
 
 # 区分の訳語が《…》の注記だけか
 NOTE_ONLY = re.compile(r"(\s*《[^《》]*》)+\s*")
@@ -137,6 +141,8 @@ def update(word, senses, values, stats, report):
             notes = [GRAMMAR_NOTES[t] for t in tags if t in GRAMMAR_NOTES]
             if len(set(notes)) == 1:
                 new = notes[0]
+        if word == "to" and tags and tags[0] in INFINITIVE:
+            new = "-"
         if new != value:
             stats[(value, new)] += 1
         result.append(new)
