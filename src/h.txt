@@ -3,21 +3,21 @@ H-bomb	=hydrogen bomb
 H.B.M.	His(Her) Britannic Majesty英国国王(女王)陛下
 H.C.	Holy Communion聖餐(せいさん)式,聖体拝領
 H.E.	His Eminence 猊下(げいか)(枢機卿に対する尊称) / His(Her) Excellency《間接的に》閣下(夫人)
-H.H.	His Highness / Her Highness / His Holiness
-H.I.	Hawaiian Islands
+H.H.	《略》His Highness / 《略》Her Highness / 《略》His Holiness
+H.I.	《略》Hawaiian Islands
 H.J.	hic jacet(ラテン語)ここに[埋葬されて]眠る(=here lies)
 H.L.	=House of Lords
-H.M.	His(Her) Majesty
+H.M.	《略》His(Her) Majesty
 H.M.S.	His(Her) Majesty's Service英国官用 / His(Her) Majesty's Ship 英国軍艦
 H.Q.,h.q.	headquarters司令部
 H.R.	House of Representatives 下院
 H.R.H.	His(Her) Royal Highness 殿下
-H.S.	High School
+H.S.	《略》High School
 H.T.	high-tension 高電圧
 H.V.,h.v.	high velocity 高速
 HF	high frequency 短波,高周波
 HG	High German 高地ドイツ語
-HI	Hawaii
+HI	《略》Hawaii
 HP,H.P.,hp,h.p.	horsepower馬力
 HST	Hawaiian Standard Time ハワイ標準時
 HUD	Department of Housing and Urban Development 米国住宅都市開発省
@@ -55,7 +55,7 @@ Hb	hemoglobin
 He	heliumの化学記号
 Hearn	ハーン(『Lafcadio Hearn』;1850‐1904;小説家・著述家;1890年来日,小泉八雲と名乗った)
 Heaviside layer	電離層
-Heb.	Hebrew[s]
+Heb.	《略》Hebrew[s]
 Hebraic	=Hebrew
 Hebraism	ヘブライ的性格,ヘブライ精神,ヘブライ人の慣習
 Hebrew	《C》ヘブライ人,イスラエル人,ユダヤ人 / 《U》古代ヘブライ語(旧約聖書はほとんどこの言語で書かれた);現代ヘブライ語 / (またHebraic)ヘブライ人の,ヘブライ語の,ヘブライ文化の
@@ -96,7 +96,7 @@ Highlander	スコットランド高地人(スコットランド北部の高地�
 Highway Code	(英国の)交通法
 Himalayan	ヒマラヤの,ヒマラヤ山脈の
 Himalayas	ヒマラヤ山脈(インドとチベットの間にあるEverest山を含む世界最高の山脈)
-Hind.	Hindi / Hindu / Hindustan / Hindustani
+Hind.	《略》Hindi / 《略》Hindu / 《略》Hindustan / 《略》Hindustani
 Hindi	ヒンディー語(北部インド地方で話される印欧語系の言語) / 北部インドの
 Hindu	ヒンズー教徒 / インド人,(特に)北部インド人,ヒンズー人 / ヒンズー教[徒]の;インド(ヒンズー)人の
 Hinduism	ヒンズー教,インド教
@@ -141,7 +141,7 @@ Homer	ホメロス,ホーマー(紀元前8世紀ごろのギリシアの詩人;I
 Homeric	ホメロスの,ホメロスの詩の / (笑いが)大声の
 Homo	ヒト属(霊長目ヒト科の一属),ヒト[の学名]
 Homo sapiens	ヒト,人類(動物学での学名)
-Hon.	The Honorable
+Hon.	《略》The Honorable
 Honduras	ホンジュラス(中央アメリカの共和国;首都はTegucigalpa)
 Hong Kong	ホンコン(香港;英国植民地) / =Victoria 4
 Honolulu	『ホノルル』(米国Hawaii州の州都)
@@ -163,9 +163,9 @@ Hudson	ハドソン川(米国New York湾に注ぐ川)
 Hugo	ユーゴー(Victor Hugo;180285;フランスの詩人・小説家・劇作家)
 Huguenot	ユグノー(16‐17世紀のフランスの新教徒)
 Hun	フン族(4‐5世紀ヨーロッパに浸入したアジアの遊牧民族) / 《しばしばh-》(文化の)破壊者,野蛮人
-Hun.	Hungarian / Hungary
+Hun.	《略》Hungarian / 《略》Hungary
 Hundred Years War	百年戦争(1337‐1453,王位継承をめぐる英仏間の戦争)
-Hung.	=Hungarian / Hungary
+Hung.	=Hungarian / 《略》Hungary
 Hungarian	ハンガリーの;ハンガリー人の;ハンガリー語の / ハンガリー人;《U》ハンガリー語
 Hungary	ハンガリー(ヨーロッパ中部の共和国;首都はBudapest)
 Hunnish	フン族の,フン族のような / 野蛮な,破壊的な
@@ -174,7 +174,7 @@ Hyde Park	ハイドパーク(ロンドンにある大公園)
 Hydra	ヒドラ(ギリシア神話の九頭の蛇でHerculesに退治された) / 《C》《h-》ヒドラ(ヒドラ属の腔腸(こうちょう)動物)
 Hymen	ヒューメン(ギリシア神話の婚姻の神) / 《U》《the h-》処女膜
 Hz	〈略〉ヘルツ(Hertz の略。周波数の単位で「1秒間の周期数」を表す)
-h.,H.	hour / harbor / high
+h.,H.	《略》hour / 《略》harbor / 《略》high
 h.c.f.	highest common factor 最大公約数
 ha	おや,はああ,ああ(驚き・喜び・疑い・ためらいなどを表す声) / hectare; hectares
 ha-ha	はは(笑い声) / 境界溝, 隠れ垣, 景観を損なうことなく土地の境界を示すのに使われた擁壁(ようへき)付きの溝
@@ -623,11 +623,11 @@ hazelnut	ハシバミの実
 hazily	かすんで,もうろうとして
 haziness	かすんだ状態,ぼんやりした様子
 hazy	もやのかかった,かすんだ / (考えなどが)もうろうとした,はっきりしない
-hd.	hand / head
+hd.	《略》hand / 《略》head
 hdbk	handbook
-hdkf.	handkerchief
-hdqrs.	headquarters
-hdw.,hdwe.	hardware
+hdkf.	《略》handkerchief
+hdqrs.	《略》headquarters
+hdw.,hdwe.	《略》hardware
 he	彼は,彼が / 《指す人の性別が分からないか,または分かる必要のない場合に》その人,あの人,自分 / 《he who(that)の形で》《文》…するものはだれでも / (動物の)おす(雄) / 鬼ごっこ(tag,tick,tig)
 he'd	he had; he wouldの短縮形
 he'll	he will; he shallの短縮形
@@ -976,9 +976,9 @@ hexapod	六脚類,昆虫
 hey	おや,おい,へえ,ちょっと(注意を促したり,喜び・驚き・困惑などの突然わき起こった感情の発声)
 hey presto	突然,あっという間に / (手品で)はい,さあどうしよう
 heyday	(若さ・人気・繁栄などの)盛り,全盛,最盛期
-hf.	half / high frequency
-hgt.	height
-hgwy.	highway
+hf.	《略》half / 《略》high frequency
+hgt.	《略》height
+hgwy.	《略》highway
 hi	《話》(あいさつとして)『やあ』,こんにちは / 《英》(注意を促す発声として)おい,ちょっと(hey)
 hi-fi	《U》ハイファイ(high fidelity),原音再生忠実度が高いこと / 《C》ハイファイ音声再生装置 / ハイファイの
 hiatus	《文》すきま,割れ目 / 欠文,脱字 / 《文》(時間などの)中絶,とぎれ
@@ -1304,7 +1304,7 @@ homonym	同音異義語(bear「熊」とbare「裸」のように発音は同じ
 homophile	=homosexual
 homophone	同音字(c[s]とs, c[k]とkなど) / 同音異形異義語(=homonym)
 homosexual	同性愛の / 同性愛の人
-hon.	honor / honorable
+hon.	《略》honor / 《略》honorable
 honcho	長,親方,ボス・日本語の「班長」が語源
 hone	砥石(特にかみそり用) / (砥石で)〈かみそりなど〉を研ぐ
 honest	(人が)『正直な』,信頼できる / (行動などが)誠実さのある,偽りのない,ありさまの / 正当[手段で得た] / 本物の,混ぜ物のない(genuine)
@@ -1382,7 +1382,7 @@ hopped-up	《俗》(人が)麻薬で興奮した / 《話》(車が)エンジン
 hopper	ぴょんぴょん跳びはねる人(動物,虫,物) / (石炭・穀物などを挿入する)ホッパー / (泥土を運ぶ)底開き船
 hopsacking	(綿・羊毛などでできた)あらい織物
 hopscotch	石けり遊び
-hor.	horizon / horizontal
+hor.	《略》horizon / 《略》horizontal
 hora	ホラ(イスラエルの伝統的な民族舞踊)
 horde	(中央アジア草原地方の)遊牧民の群れ,遊牧民族 / (…の)群衆《+『of』+『名』》 / (動物などの)大群《+『of』+『名』》
 horehound	ニガハッカ(ヨーロッパ原産のシソ科の多年草;苦い薬用の液が出る) / ハッカで風味をつけた薬(砂糖菓子)
@@ -1448,7 +1448,7 @@ horsetail	馬の尾(昔トルコで軍旗として用いた) / トクサ(シダ�
 horsewhip	馬を打つむち / (人や馬を)むちで打つ
 horsewoman	女騎手,婦人乗馬者
 horsey,horsy	馬の[ような] / 馬好きの,競馬好きの
-hort.	horticultural / horticulture
+hort.	《略》horticultural / 《略》horticulture
 hortative	=hortatory
 hortatory	勧告の,奨励的な
 horticultural	園芸の,園芸学(術)の
@@ -1458,7 +1458,7 @@ hosanna	ホサナ(神・キリストをたたえていう言葉) / ホサナの�
 hose	《U》《集合的に》《複数扱い》靴下類(ソックスおよびストッキングを含む;商売に用いられる語) / 《U》《複数扱い》(昔男性がはいた)半ズボン,長ズボン,タイツ / 《C》《U》(水まきなどに使う)ホース,注水管 / …にホースで水をかける《+『down』+『名,』+『名』+『down』》
 hosier	靴下・下着商,メリヤス商
 hosiery	靴下類,メリヤス類
-hosp.	hospital
+hosp.	《略》hospital
 hospice	(特に僧院に付属している参拝者・巡礼者の)宿泊所 / (病人・貧困者などの)収容所
 hospitable	(人が)『もてなしのよい』 / (もてなし・応対などが)手厚い,とてもよい / 《補語にのみ用いて》心広く受け入れる;(新しいものなどを)よく受け入れる《+『to』+『名』》
 hospitably	あいそよく,手厚く
@@ -1581,9 +1581,9 @@ howler	どなる(わめく)人;遠ぼえする獣 / 《話》ばかげた失敗,
 howling	ほえる,うなる,わめく / 《話》どえらい,ものすごい
 howsoever	たとえ…でも
 hoyden	おてんば娘
-hr.	hour[s]
-hrs.	hours
-ht.	height
+hr.	《略》hour[s]
+hrs.	《略》hours
+ht.	《略》height
 hub	(車輪の)こしき,中心部 / (活動などの)中心,中枢《+『of』+『名』》
 hubble-bubble	一種の水ぎせる / ぶくぶく[いう音]
 hubbub	(群集などの)がやがや,わいわい / 騒動(uproar)
@@ -1717,8 +1717,8 @@ hutch	(小動物,特にウサギを飼うための,網のある)おり,箱 / (�
 hutment	仮兵舎宿営地
 hutzpa,hutzpah	厚かましさ(=chutzpah)
 huzzah,huzza	=hurray
-hvy.	heavy
-hwy.	highway
+hvy.	《略》heavy
+hwy.	《略》highway
 hyacinth	《C》ヒヤシンス / 《U》ヒヤシンス色(青みがかったスミレ色)
 hyaena,hyena	=hyena / ハイエナ(アジア・アフリカ産; 死肉を食べ夜行性で,ほえ声は悪魔の笑い声にたとえられる)語源はギリシア語「雌豚」の意・貪欲な人
 hyalite	玉滴石
@@ -1768,7 +1768,7 @@ hymeneal	結婚の,結婚式の
 hymn	(神をたたえる)『賛美歌』,聖歌 / (一般に)賛歌,喜び(感謝)の歌 / 〈神〉を賛美歌を歌ってたたえる;〈賛美の念〉を賛美歌を歌って表す
 hymnal	賛美歌の,聖歌の / (礼拝で使う)賛美歌集,聖歌集
 hymnody	賛美歌の吟唱(作曲) / 《集合的に》賛美歌,聖歌
-hyp.	hypotenuse / hypothesis / hypothetical
+hyp.	《略》hypotenuse / 《略》hypothesis / 《略》hypothetical
 hype	…を刺激する,駆り立てる / (不正な手段で)〈評判など〉を高める,強化する / 不正な手段 / (皮下注射による)麻薬中毒者
 hyperacidity	酸過多;胃酸過多症
 hyperactive	(子供などが)異常に(過度に)活発な
@@ -1810,7 +1810,7 @@ hypodermic syringe	皮下注射器
 hypoglycemia	低血糖症,血糖減少症
 hypotension	低血圧[症]
 hypotenuse	(直角三角形の)斜辺
-hypoth.	hypothesis / hypothetical
+hypoth.	《略》hypothesis / 《略》hypothetical
 hypothecate	…を仮定する;…という仮説を作る《+『that節』》 / 仮説を立てる
 hypothermia	低体温;(医療における)体温低下[法]
 hypothesis	仮説,仮定,前提

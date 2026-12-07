@@ -1,5 +1,5 @@
 Z,z	英語アルファベットの第26字(最後の字) / z 字形[のもの]
-Z.,z.	zone
+Z.,z.	《略》zone
 ZPG	《略》zero population growth
 Zaire	ザイール(アフリカ中部の共和国;旧名 Congo;首都 Kinshasa)
 Zambezi	(南アフリカの)ザンベジ川
@@ -68,7 +68,7 @@ zone	(何らかの目的・特徴などによって他の地域と区別され�
 zoning	(都市計画の)区画制,地区制
 zonked	《おもに米俗》(麻薬で)うっとりしている;(酒で)酔っている
 zoo	『動物園』
-zool.	zoological / zoology
+zool.	《略》zoological / 《略》zoology
 zoological	動物の;動物学の
 zoological garden	動物園 = zoo
 zoologist	動物学者

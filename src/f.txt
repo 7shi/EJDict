@@ -1,9 +1,9 @@
 F,f	《C》英語アルファベットの第6字 / 《U》《通例F》(音階の)ヘ音;ヘ調 / 《C》《F》《米》(学校の成績の)F(日本の不可にあたる) / farad / forte
-F.	Fahrenheit / (数学)function / fluorineの化学記号 / French / Friday / February
+F.	《略》Fahrenheit / (数学)function / fluorineの化学記号 / 《略》French / 《略》Friday / 《略》February
 F.A.S.	free alongside ship船側渡し
-F.D.	Fire Department
+F.D.	《略》Fire Department
 F.E.T.	Federal Excise Tax連邦消費税
-F.O.	foreign Office / forward observer
+F.O.	《略》foreign Office / 《略》forward observer
 F.O.B.,f.o.b.	free on board(貨物が)本船(貨車)渡し
 F.O.R.	free on rails貨車(鉄道)渡し
 F.O.S.	free on steamer 汽船渡し
@@ -18,9 +18,9 @@ FDIC	Federal Deposit Insurance Corporation《米》連邦預金保険公社
 FEPC	Fair Employment Practices Committee公共雇用委員会
 FHA	Federal Housing Administration《米》連邦住宅庁
 FIO	free in and out(船が)出入り自由の
-FL	Florida
+FL	《略》Florida
 FM	frequency modulation 周波数変調
-FPO	field post office / fleet post office
+FPO	《略》field post office / 《略》fleet post office
 FRS	Federal Reserve System《米》連邦準備制度
 FTC	Federal Trade Commission《米》連邦取引委員会
 FWD	four-wheel drive四輪駆動
@@ -28,7 +28,7 @@ FY	fiscal year 会計年度
 FYI	for your information 参考のために
 FYR	《略》 =for your reference / ご参考まで(に)
 Fabian	持久戦法の[ローマ将軍Fabius Maximusの戦法から] / フェビアン協会の(英国の平和的社会主義団体the Fabian Societyについていう)
-Fahr.	Fahrenheit
+Fahr.	《略》Fahrenheit
 Fahrenheit	華氏温度計の,華氏の / 華氏温度計[華氏温度計を発明したドイツの物理学者(1686‐1736)の名から]
 Far East	極東(中国,日本など)
 Father Christmas	=Santa Claus
@@ -36,9 +36,9 @@ Fathers Day	父の日(6月の第3日曜日で父親への感謝を示す日)
 Faust	ファウスト(全知全能を望み悪魔に魂を売ったドイツの伝説的な人物;Goetheがこれを悲劇に仕組んだ)
 Fauve	野獣派(20世紀初頭のフランス絵画の一派;マチス,ルオーなど)
 Fe	ironの化学記号
-Feb.	February
+Feb.	《略》February
 February	『2月』(《略》『Feb.』)
-Fed.	Federal
+Fed.	《略》Federal
 Federal Bureau of Investigation	=FBI
 Federal District	連邦区(連邦政府の官庁所在地である特別行政区)
 Federal Reserve Bank	《米》連邦準備銀行
@@ -52,12 +52,12 @@ Fiji	フィージー(ニュージーランド北方の南太平洋にある国)
 Filipina	フィリピン人(女性)
 Filipine	=Philippine
 Filipino	フィリピン人 / =Philippine
-Fin.	Finland / Finnish
+Fin.	《略》Finland / 《略》Finnish
 Finland	フィンランド(北欧の共和国;首都はHelsinki)
 Finn	フィンランド人
 Finnish	フィンランド(Finland)の;フィンランド人(語)の / フィンランド語
-Fl.	Flanders / Flemish
-Fla.	Florida
+Fl.	《略》Flanders / 《略》Flemish
+Fla.	《略》Florida
 Flanders	フランダース,フランドル(中世紀にヨーロッパ西部にあった国;ベルギー・オランダの南部およびフランスの北部を含む;ルネサンス期の音楽・美術の一中心地)
 Fleet Street	フリート街(Londonの新聞社街) / 英国の新聞界,新聞人
 Flem,Flem.	Flemish
@@ -78,7 +78,7 @@ Four Hundred	(ある都市・地域の)社交界の人々,お歴々
 Four-H club	4Hクラブ(農業技術・家政の指導をする農業青年団)[head,heart,hands,healthの向上を目標としていることから]
 Fourth of July	米国独立記念日(1776年7月4日に独立を宣言した記念日)(Independence Day)
 Fr	franciumの化学記号
-Fr.	France / French / Father / Friday
+Fr.	《略》France / 《略》French / 《略》Father / 《略》Friday
 France	『フランス』(ヨーロッパの共和国;首都はParis)
 Francis of Assisi	アシジの聖フランシスコ(1182?‐1226;フランシスコ修道会の創始者)
 Franciscan	フランシスコ修道会の / フランシスコ修道士
@@ -115,10 +115,10 @@ Frenchwoman	女のフランス人
 Freud	フロイト(『Sigmund』~;1856‐1939;精神分析学の創始者)
 Freudian	フロイトの,フロイト学派の / フロイト学派の人,精神分析家
 Freudian slip	思わずもらした本音,本音を表す失言
-Fri.	Friday
+Fri.	《略》Friday
 Friday	金曜日(《略》Fr.,Fri.)
 Frigid Zone	寒帯
-Fris.	Frisian
+Fris.	《略》Frisian
 Frisbee	フリスビー(プラスチックの軽い円盤を向き合って投げ合うゲーム;その円盤)
 Frisian	フリージアン種の乳牛(《米》Holstein)
 Frisian Islands	フリジア諸島(オランダ・西ドイツ・デンマーク沿岸の列島)
@@ -127,7 +127,7 @@ Fuehrer,Fuhrer	=Fuhrer,Fuehrer / 《der~》ナチスドイツの総統(Hitlerの
 Furies	(ギリシア神話で)3人姉妹の復しゅうの女神
 f-number	エフナンバー(レンズの直径と焦点距離の比率で数値の小さいほど明るい)
 f-stop	絞りがf値で示されるカメラレンズ
-f.	female / feminine / franc / farthing / foot; feet
+f.	《略》female / 《略》feminine / 《略》franc / 《略》farthing / 《略》foot; feet
 f.b.,fb	freight bill運賃請求書 / fullback
 f/	f number
 fa	ファ(全音階の第4音)
@@ -141,7 +141,7 @@ fabricator	製作者 / ほら吹き;(文書などの)偽造者
 fabulist	寓話作者
 fabulous	伝説上の,架空の / 信じられないような,驚くべき / 《話》とてもすばらしい
 fabulously	信じられないほど,途方もなく
-fac.	facsimile / factor / factory / faculty
+fac.	《略》facsimile / 《略》factor / 《略》factory / 《略》faculty
 facade,façade	(建物の)正面(front) / (物の)外観;見せかけ
 face	《C》『顔』 / 《C》表情,顔つき / 《C》(物の)『表面』(surface),(建物の)正面(front),(貨幣・カードなどの)表《+『of』+『名』》 / 《C》(…の)外観,様子《+『of』+『名』》 / 《U》面目,面子(めんつ) / 《C》(多角面体の)面 / 《C》(活字・版の)面(印刷する部分);(活字の)書体 / 《C》(鉱山の)採掘現場 / …に『面する』,のほうを向く / (…のほうに)…を向ける《+『名』+『toward』+『名』》 / 〈人が〉〈危険など〉に直面する,立ち向かう,対抗する;〈危険などが〉〈人〉に迫る / 〈事実・現実など〉を直視する,認める / (…で)〈壁など〉に上塗り(上張り)をする《+『名』+『with』+『名』》 / (ある場所・方角に)面する,向く《+『on』(『to』,『toward』)+『名』》
 face flannel	=washcloth
@@ -389,7 +389,7 @@ fatback	豚のわき腹上部の脂身[肉](通例塩漬けにされる)
 fate	《U》『運命』,宿命 / 《U》(運命として定められた)最期,破滅,(特に)死 / 《the Fates》(ギリシア・ローマ神話の)運命の三女神(Clotho,Lachesis,Atropos) / …を運命づける
 fated	宿命の,破滅を運命づけられた,運のつきた
 fateful	運命を決する,決定的な / 予言的な(prophetic);不吉な / 致命的な(fatal)
-fath.	fathom
+fath.	《略》fathom
 fathead	ばか,おろか者
 father	《C》『父』,父親 / 《one's fathers》(男の)『祖先』,父祖(forefather) / 《C》(…の)『創始者』,生みの親,始祖,元祖(founder)《+『of』+『名』》 / 《複数形で》(市町村議会などの)長老,元老 / 《[the] F-,Our F-》神,天帝,造物主 / 《敬称として》神父,教父,…師 / …の父となる / …の父親らしくふるまう / …を創始する(originate)
 father figure	(父親のように)頼れる人,年長の相談相手
@@ -433,7 +433,7 @@ favoritism,favouritism	えこひいき;情実
 fawn	《C》(1歳以下の)子ジカ,(特に)黄ジカの1歳児 / 《U》淡黄茶色 / 淡黄茶色の / 〈犬が〉(…に)じゃれつく / 〈人が〉(…に)こびへつらう,おもねる
 fay	妖精(ようせい)(fairy)
 faze	…の心を騒がせる,をあわてさせる,をたじろがせる
-fcy.	fancy
+fcy.	《略》fancy
 fealty	(領主に対する臣下の)忠誠
 fear	《C》《U》『恐れ』,恐怖(dread) / 《C》《U》『不安』,心配,気づかい(anxiety) / 《U》(神に対する)おそれ,崇敬(awe) / …を『恐れる』,こわがる(進行形にできない) / …を『気づかう』,あやぶむ / 《古》〈神など〉を恐れる / 恐れる,こわがる / (…を)気づかう,心配する《+『for』+『名』》
 fearful	『恐ろしい』,こわい / 《補語にのみ用いて》心配して,気づかって / 恐ろしがる,心配そうな / 《おもに英話》たいへんな,ひどい
@@ -467,7 +467,7 @@ fecundate	…を肥沃(ひよく)にする,実らせる / …を受胎(受精)�
 fecundity	多産,肥沃 / 豊かな創造力,(創造力の)豊かさ
 fed	feedの過去・過去分詞 / 連邦政府役人
 fed up	うんざりして,がっかりして,不愉快な
-fed.	federal / federated / federation
+fed.	《略》federal / 《略》federated / 《略》federation
 fedayeen	(特に反イスラエル運動している)パレスチナのゲリラ隊
 federal	(国・州などが)『連邦の』,連邦制の / 《F-》『米国連邦国家の』,米国国家の / 《F-》(南北戦争当時の)北部同盟の / (南北戦争当時の)北部同盟支持者,北軍兵
 federalism	連邦制度,連邦主義;《F-》(米国初期の)連邦党の主張
@@ -475,7 +475,7 @@ federalist	連邦主義者;《Federalist》(米国初期の)連邦党党員
 federalize,federalise	…を連邦政府の支配下におく / …を連邦にする,統合させる
 federate	…を連邦制度にする;…を連合させて(…を)作る《+『名』+『into』+『名』》 / 連邦化する,連合する
 federation	《C》連合,連盟 / 《C》連邦制度;連邦政府 / 《U》連邦にすること
-fedn.	federation
+fedn.	《略》federation
 fedora	フェドーラ(へりのそったフェルト製の中折れ帽)
 fee	《C》(弁護士などの専門家に払う)(…に対する)『料金』,謝礼,報酬,手数料《+『for』+『名』》 / 《U》(封建時代に領主から与えられた)領地,封土 / …に料金を払う,謝礼する
 fee-paying	(学校などが)納付金(料金)を必要とする / (人が)納付金(料金,謝礼)を払っている
@@ -603,7 +603,7 @@ few	《aをつけて肯定的に》『少しはある』,多少の,いくつか�
 fey	《軽べつして》(人やふるまいが)気のきかない,役立たずの / 《おもにスコットランド》呪文にかかったような,のろわれた / 超自然的な / 死の迫った
 fez	トルコ帽(頂上に黒ふさのついた赤色のフェルト帽)
 ff	fortissimo
-ff.	and the following [pages,verses,etc.] / folios
+ff.	《略》and the following [pages,verses,etc.] / 《略》folios
 fiance	(女性からみた)婚約者,いいなずけの男
 fiancee	(男性からみた)婚約者,いいなずけの女
 fiasco	(企画などの)大失敗
@@ -743,7 +743,7 @@ filthy lucre	金,ぜに
 filtrate	ろ過水,ろ過液 / =filter
 filtration	ろ過,ろ過作用
 fin	(魚などの)ひれ / (形・働きが)ひれに似た物 / (飛行機の)垂直安定板 / 《話》手,腕
-fin.	finance / financial / finish
+fin.	《略》finance / 《略》financial / 《略》finish
 finable	罰金を課せられる
 finagle	〈人〉をだます;(…を)〈人〉をだまして手に入れる《+『名』〈人〉+『out of』+『名』》 / 〈物〉をだまし取る / ごまかす
 final	《名詞の前にのみ用いて》『最終の』,最後の / 『最終的な』,決定的な(decisive);究極の(ultimate) / 《しばしば複数形で》(競技などの)『決勝戦』 / 《米》学期末試験;《英》《複数形で》(大学などの)最終試験 / 《the ~》《話》(新聞のその日の)最終版
@@ -958,8 +958,8 @@ fizz	シューシュー(パチパチ)音をたてて発泡する / シューと�
 fizzle	(消え入りそうな)シューという音をたてる / 《話》しりすぼみになる《+『out』》 / 《C》《U》(…の)かすかにシューシューという音《+『of』+『名』》 / 《C》《話》失敗,しくじり
 fizzy	泡立つ
 fizzy lemonade	レモンスカッシュ(lemon squash)
-fl.	florin / fluid / flourished
-fl.oz.	fluid ounce
+fl.	《略》florin / 《略》fluid / 《略》flourished
+fl.oz.	《略》fluid ounce
 flab	筋肉などのたるみ(ゆるみ)
 flabbergast	…をびっくり仰天させる
 flabby	(筋肉などが)たるんだ,締まりのない / (人・性格などが)気力のない,だらしない,締まりのない
@@ -1297,10 +1297,10 @@ flyway	(繁殖地と越冬地の間の)渡り鳥の飛路
 flyweight	(ボクシング・レスリングの)フライ級の選手(112ポンド(約50.8キログラム)以下)
 flywheel	(回転を助ける)はずみ車
 flywhisk	はえ払い(馬の毛で作り,しばしば権威の象徴)
-fm.	fathom / from
+fm.	《略》fathom / 《略》from
 fn	footnote
 fo'c's'le,fo'c'sle	=forecastle
-fo.	folio
+fo.	《略》folio
 foal	ウマ科の動物(馬・ロバ・シマウマなど)の子;(特に)ウマ科の動物の1歳未満の子 / 〈雌馬が〉子馬を生む / 〈雌馬が〉〈子馬〉を生む
 foam	(液体表面の)『泡』(あわ)[のかたまり] / 《話》=foam rubber / 『泡立つ』 / 泡立って流れる(吹き出る)
 foam rubber	フォームラバー(ふとん・クッションなどに使う気泡ゴム)
@@ -1332,7 +1332,7 @@ foible	(性格上の)ちょっとした欠陥,弱点,欠点,短所
 foie gras	フォアグラ(特別に太らせたガチョウの肝臓で珍味)
 foil	《U》金属の薄片,箔(はく) / 《C》(比較・対照により他者の)引き立て役となる人(物)《+『for(to)』+『名』》 / 〈相手・計画など〉の裏をかく,を失敗させる,をくじく(baffle) / フォイル(けがをしないように先に皮のたんぽがつけてあるフェンシング練習用の剣)
 foist	(…に)〈偽物など〉を押しつける,つかませる《+『名』+『on(upon)』+『名』》
-fol.	folio / followed / following
+fol.	《略》folio / 《略》followed / 《略》following
 fold	《副詞[句]を伴って》〈紙など〉を『折る』,折り重ねる / 〈両手など〉を『組む』;〈鳥が〉〈翼〉を畳む / (…に)…を巻き付ける《+『around(about)』+『名』》 / …を抱き締める(embrace) / 《副詞[句]を伴って》〈扇などが〉折り畳める / 《話》〈事業などが〉つぶれる,閉じる《+『up』》 / ひだ / 折り目,畳み目 / (土地の)くぼみ / 起伏 / (家畜,特に羊を入れておく)囲い,おり / 《比喩(ひゆ)的に》キリスト教会
 foldaway	折り畳み式の
 foldboat	=faltboat
@@ -1358,7 +1358,7 @@ folksong	民謡,フォークソング / 民謡調の歌
 folksy	(話し方・態度などが)気取りのない / 付き合いのいい・愛想のいい,(時に過度に)親しげな,くだけた / 庶民的な
 folktale	伝説物語,民間説話,民話
 folkways	民俗,習俗(ある社会・集団に共通の思考・行動様式)
-foll.	following
+foll.	《略》following
 follicle	小嚢(しょうのう),卵胞 / (植物の)袋果(たいか)
 follow	…の『後について行く』;…の後に続く(来る) / 〈道など〉を『たどる』,に沿って行く / 〈規則など〉に『従う』 / 〈動きなど〉をじっと見詰める,観察する / …を理解する(understand) / …をまねる,模範とする / 〈職業〉に従事する / …から起こる(result from) / 〈人・動物など〉を追跡する,追う / 『後について行く』(『来る』) / 『続いて起こる』,次に来る / (論理的に)…という結論になる,当然の結果として…となる
 follow-the-leader	大将ごっこ(子供たちが大将(leader)になった子の後に続き,その子がするとおりにすべてをまねる遊戯)
@@ -1441,7 +1441,7 @@ footwork	(ボクシング・ダンスなどの)足のさばき,足の運び,フ�
 fop	しゃれた男,めかし屋
 foppish	気取り屋の,めかしこんだ
 for	《時間・距離》『…の間』 / 《利益・貢献》『…のために』 / 《適応・用途》『…向きの(に);』…用の(に);…のための(に) / 《目的・意向》『…のために』,に / 《敬意・記念》『…のために;』…を記念して / 《獲得・追求》『…を得るために』,を求めて / 《行く先・方向》『…あてに;』…[方面]行きの,に向けて / 《交換・報償など》『…に対して』;…と引き換えに;…のお返しに / 《原因・理由》『…のために』,なので / 《代理・代表》『…の代わりに;』…を代表して / 《形容詞の後に用いて》『…にとって』,には / 《比較級の後に用いて》『…の結果として』,…のために / 《対比》『…としては』,のわりには / 《関連》『…について』,の点では / 《資格・属性》『…として』 / 《賛成・支持》…『に賛成して』,を支持して / 《傾向・好み》…『に対する』,には / 《模倣》《おもに米》《英》《文》…の名を取って(after) / 《割合》…に対して / 《『for』+『名』〈人〉+『to』 doの形で,〈人〉が不定詞to doの意味上の主語を表して》…が(…することは,…するために) / […というのは]…だから
-for.	foreign
+for.	《略》foreign
 fora	forumの複数形
 forage	《U》(牛馬の)飼料,かいば,まぐさ / 《U》《a~》食糧あさり / 〈動物などが〉食糧をあさる / (…を)捜し回る《+『about』+『名』》 / 〈食べ物〉をあさる / 〈ある場所〉から食糧を入手する
 forage cap	(第二次世界大戦ごろの)英国兵士の略帽
@@ -1711,10 +1711,10 @@ foxhunt	キツネ狩り
 foxtrot	フォックストロット(4/4拍子の軽快なダンス;その曲)
 foxy	悪賢い,ずるい
 foyer	(劇場・ホテルなどの)休憩室,ロビー(lobby) / 《米》玄関の広間
-fp.	foolscap / foot-pound / freezing point
+fp.	《略》foolscap / 《略》foot-pound / 《略》freezing point
 fpm	feet per minute
 fps	feet per second
-fr.	franc / from / fragment
+fr.	《略》franc / 《略》from / 《略》fragment
 fracas	(通例多人数の)けんか騒ぎ;騒々しい口論
 fraction	『破片』,断片;(…の)一部,わずか《+『of』+『名』》 / 『分数』
 fractional	断片の;わずかの,取るに足りない / 分数の
@@ -1952,7 +1952,7 @@ frowsty	むっとした,風通しの悪い
 frowzy,frowsy	(髪などが)だらしない,汚い / 《まれ》(部屋などが)いやなにおいのする,むっとする
 froze	freezeの過去形
 frozen	freezeの過去分詞 / 凍った,凍結した / (態度などの)冷たい,冷淡な / (資産などが)凍結された
-frt.	freight
+frt.	《略》freight
 fructification	(植物が)実を結ぶこと,結実 / 良い結果を生むこと
 fructify	…を実らせる,結実させる / …を成功させる / 結実する,実をつける / 良い結果を生む,成功する
 fructose	《U》果糖
@@ -1980,12 +1980,12 @@ frusta	frustumの複数形の一つ
 frustrate	〈計画・努力など〉をざ折させる,失敗させる / (計画などで)〈人〉をざ折させる,やる気をくじく《+『名』+『in』+『名』》
 frustration	《U》(努力・計画などの)失敗,ざ折,落胆,失意;《C》(具体的な事柄の)失敗,ざ折 / 《U》(心理学で)欲求不満,フラストレーション
 frustum	円錐(すい)台(円錐の上部を切り取った形)
-frwy.	freeway
+frwy.	《略》freeway
 fry	…を『油で揚げる』,油でいためる / 揚げ物になる,揚がる / 《話》(日光浴などして)焼く,日焼けする / (野外で行う)揚げ物の会食 / 幼魚,稚魚
 fry-up	《U》(食物を)揚げること,いためること / 《C》フライ,いため物
 frying pan	フライパン
 ft-lb	foot-pound, foot-pounds
-ft.	foot / feet
+ft.	《略》foot / 《略》feet
 fuchsia	フクシャ(釣り鐘状の桃色,赤,紫の花を咲かせる観賞植物) / 赤紫色の
 fuck	性交する / [男性が]…と性交する / 性交 / 性交するためだけの女 / いらいらする時などに発する強勢語
 fucker	(特に男の)ばか者,とんま
@@ -2146,4 +2146,4 @@ futurology	未来学
 fuze	=fuse2
 fuzz	《話》ふわふわした物,綿ぼこり,綿毛 / 《時にa ~》《話》うぶ毛 / 《米》《俗》交番,警察
 fuzzy	毛羽立った / 薄毛のような / はっきりしない,ぼやけた
-fwd.	forward
+fwd.	《略》forward

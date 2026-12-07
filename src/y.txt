@@ -1,6 +1,6 @@
 Y,y	yttrium(イットリウム)の化学記号 / 《C》英語アルファベットの第25字 / 《C》Y字形[のもの] / 《U》《C》(数学で)第2未知数(量) / y-axis
 Y-chromosome	Y染色体
-Y.T.	Yukon Territory
+Y.T.	《略》Yukon Territory
 YMCA,Y.M.C.A.	Young Men's Christian Association《通例 the YMCA,Y.M.C.A.》キリスト教青年会
 YMHA	Young Men's Hebrew Association ユダヤ青年団
 YWCA,Y.W.C.A.	Young Women's Christian Association《通例 the ~》キリスト教女子青年会
@@ -34,7 +34,7 @@ Yule	クリスマス(Christmas) / =Yuletide
 Yule log	クリスマス前夜に炉にたく大薪
 Yuletide	《ときに y-》《おもに詩》クリスマスの季節
 y-axis	(グラフの)y軸,縦軸
-y.	year / yard
+y.	《略》year / 《略》yard
 yacht	『ヨット』,(大型で豪華な発動機つきの)快走船 / ヨットに乗る,ヨットを走らせる,ヨット競走をする
 yachting	ヨット遊び,ヨット航海(競走);ヨット操縦術
 yachtsman	ヨット操縦者;ヨット所有者
@@ -62,7 +62,7 @@ yawl	(2本マストの)小型帆船 / (オールでこぐ)船載ボート
 yawn	『あくびをする』 / 〈口・割れ目などが〉大きく開く / …とあくびをしながら言う / 『あくび』
 yaws	いちご腫
 yclept,ycleped	《古》…と呼ばれる
-yd.	yard[s]
+yd.	《略》yard[s]
 ye	=you / 《主格で特に呼びかけとして》なんじ[ら]は(が) / =the(擬古文においてしばしばつかわれる.15世紀にþ(=th)をyと混同したことから)
 yea	はい,さよう,しかり / 全く,実に,げに / 賛成,肯定,賛成の返事,賛成投票[者]
 yeah	=yes
@@ -141,8 +141,8 @@ youthful	(人が)『若い』 / 若者に特有の,青年にふさわしい,(洋
 youthfully	若々しく,青年らしく
 youthfulness	若々しさ,青年らしさ
 yowl	(動物の)長く悲しそうな叫び声 / 〈動物が〉長く悲しそうに叫ぶ(howl)[擬声語]
-yr.	year[s] / your
-yrs.	years / yours
+yr.	《略》year[s] / 《略》your
+yrs.	《略》years / 《略》yours
 ytterbium	イッテルビウム(希土類元素;化学記号は Yb)
 yttrium	イットリウム(希土類元素;化学記号は Y)
 yuan	ユアン,元(中華人民共和国の貨幣単位)

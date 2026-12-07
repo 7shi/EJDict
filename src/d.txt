@@ -1,11 +1,11 @@
 D,d	deuterium(重水素)の化学記号 / 〈文字〉アルファベットの4番目の文字 D / 〈略〉日(day) / 銅(chemical symbol: Cu の誤用として稀に) / 駆動(drive) / 〈記号〉音階の「レ」
 D-day	欧州大陸進撃の日(第二次大戦で連合軍がNormandyに上陸した1944年6月6日) / 《C》攻撃開始予定日
 D.	December(12月) / Democrat(民主主義者) / Dutch(オランダ人)
-D.A.	District Attorney (米国の)地方検事 / Department of Agriculture農務省 / doesn't answer; don't answer
+D.A.	District Attorney (米国の)地方検事 / Department of Agriculture農務省 / 《略》doesn't answer; don't answer
 D.C.,DC,d.c.,dc	da capo / ワシントンD.C. (=District of Columbia;コロンビア特別区) / direct current 直流
 D.F.C.	Distinguished Flying Cross(米・英軍)空軍殊勲十字章
 D.F.M.	Distinguished Flying Medal(英軍)殊勲章
-D.G.	by the grace of God / Director General
+D.G.	《略》by the grace of God / 《略》Director General
 D.H.L.	=DHL / DHL Worldwide Express ディー・エイチ・エル(アメリカの国際宅配便会社)
 D.J.	disk jockey ディスクジョッキー / District Judge 地方裁判所判事
 D.L.O.	Dead Letter Office(郵便局の)配達不能郵便物係
@@ -14,27 +14,27 @@ D.M.D.	Dentariae Medicinae Doctor(ラテン語)=Doctor of Dental Medicine 歯科
 D.O.A.	dead on arrival 到着時すでに死亡
 D.O.B.,d.o.b.	date of birth 生年月日
 D.P.,DP	《略》国外追放者 / 避難民(displaced person) / differential pressure (圧力差)
-D.S.	(音楽で)dal segno / Doctor of Science
+D.S.	(音楽で)dal segno / 《略》Doctor of Science
 D.S.C.	Distinguished Service Cross (米陸軍)殊勲十字章 / Doctor of Surgical Chiropody 外科的足病治療の博士(または足病外科医)
 D.S.M.	Distinguished Service Medal (米・英軍)殊勲章
 D.S.O.	Distinguished Service Order (英軍)殊勲章
 D.V.	Deo volente(ラテン語)(God willing) / Douay Version[of the Bible]ドウエー聖書
-D.V.M.	Doctor of Veterinary Medicine
-D/A	days after acceptance / deposit account 預金勘定
+D.V.M.	《略》Doctor of Veterinary Medicine
+D/A	《略》days after acceptance / deposit account 預金勘定
 DABs	Digital Audio Broadcasting デジタルラジオ放送
-DD	dishonorable discharge
+DD	《略》dishonorable discharge
 DDT	ディーディーティー(殺虫剤の一種)
-DE	Delaware
+DE	《略》Delaware
 DEW	《U》露(つゆ) / =Directed Energy Weapon(レーザーなど指向性エネルギー兵器)
-DI	Department of the Interior 内務省 / drill instructor 教練係下士官 / discomfort index
-DM	Deutsche mark
+DI	Department of the Interior 内務省 / drill instructor 教練係下士官 / 《略》discomfort index
+DM	《略》Deutsche mark
 DMZ	demilitarized zone非武装地帯
 DNA	deoxyribonucleic acidディオキシリボ核酸
 DOD	Department of Defense米国防省
 DOE	Department of Energyエネルギー省
 DOT	Department of Transportation(米国の)運輸省
 DPhil	Doctor of Philosophy
-DST	daylight-saving time
+DST	《略》daylight-saving time
 DU shell	劣化ウラン弾:DU shell〔DU=depleted uranium〕:depleted uranium bomb / depleted uranium shells [munitions] / uranium-tipped ammunition :depleted uranium ordnance
 DX	(無線で)distance / (また)distant
 Dacron	ダクロン(ポリエステル合成繊維の一種;商標名) / 《複数形で》ダクロン製シャツ(服)
@@ -47,7 +47,7 @@ Dalmatian	ダルメシアン,ダルマティアン犬(白い体に黒い斑点�
 Damascene	ダマスカスの / 《d-》波状模様のある / 〈鋼鉄・鉄〉に波状模様をつける
 Damascus	ダマスカス(シリアの首都)
 Damocles	ダモクレス(ギリシア神話において、シラクサの王ディオニュシウスの廷臣)
-Dan.	Danish / Daniel
+Dan.	《略》Danish / 《略》Daniel
 Dane	デンマーク人 / デーン人(10世紀ごろ英国に侵入した北欧人)
 Daniel	ダニエル 《男性名; 愛称 Dan,Danny》 / ダニエル 《ユダヤの預言者》 / ダニエル書 (The Book of Daniel) 《旧約聖書中の一書; 略 Dan.》 / 《C》(ダニエルのような)名裁判官 《「聖書外典(がいてん)」から》
 Danish	デンマーク(Denmark)の;デンマーク人(語)の / デーン人(Dane)の / デンマーク語
@@ -70,18 +70,18 @@ Dead Sea	死海
 Dear John	(女からの)絶縁状
 Death Valley	死の谷(米国California州およびNevada州南部の乾燥盆地)
 Debussy	ドビュッシー(『Claude ~』;1862‐1918;フランスの作曲家)
-Dec.	December
+Dec.	《略》December
 Decalogue,Decalog	=Ten Commandments
 December	『12月』(《略》『Dec.』)
 Declaration of Independence	(米国の)独立宣言(1776年7月4日)
 Decoration Day	=Memorial Day
 Defoe	デフォー(Daniel~;1659?‐1731;英国の小説家・ジャーナリスト;Robinson Crusoeの作者)
-Del.	Delaware
+Del.	《略》Delaware
 Delaware	デラウェア州(米国東部の州;《略》『Del.,DE』)
 Delhi	デリー(インド北部の連邦政府直轄地;Mogul帝国の旧都)
 Delphi	デルフィ,デルポイ(ギリシアの古都;神託で有名なApolloの神殿があった)
 Delphic	デルフィ(Delphi)の / (アポロ神殿の神託のように)難解な
-Dem.	Democrat, Democratic
+Dem.	《略》Democrat, Democratic
 Demeter	デメテル(ギリシア神話の農業と豊饒(ほうじょう)の女神)
 Democratic Party	民主党
 Demosthenes	デモステネス(384?‐322B.C.;古代ギリシアの雄弁家・政治家)
@@ -103,7 +103,7 @@ Dionysus,Dionysos	ディオニソス(ギリシア神話で酒と演劇の神;ロ
 Director of Public Prosecutions	公訴官
 Dispersion	=Diaspora
 District of Columbia	コロンビア特別区(米国の首都Washingtonが全域を占める特別行政区;《略》『D.C.』)
-Div.	divine / divinity
+Div.	《略》divine / 《略》divinity
 Dixie	米国南部諸州の異名(特に南北戦争で南部同盟に参加した州)
 Dixieland	=Dixie / デキシーランド(ジャズ音楽の一形式)
 Djakarta	ジャカルタ(インドネシアの首都;旧称はBatavia)
@@ -111,7 +111,7 @@ Dnieper	ドニエプル川(黒海に注ぐロシア西部の川)
 Doberman pinscher	ドーベルマンピンシェル(ドイツ種の中型犬)
 Doctor of Philosophy	博士号 / 博士(《略》『Ph.D.』)
 Dog Star	シリウス(大犬座の主星)
-Dom.	Dominica / Dominican
+Dom.	《略》Dominica / 《略》Dominican
 Domesday Book	土地調査簿[台帳](1086年ごろ編纂(さん)された,2部から成る英国の土地台帳)
 Dominica	ドミニカ島(西インド諸島の島)
 Dominican	ドミニコ教会の / ドミニカ共和国の / ドミニコ教会の会員 / ドミニカ共和国人
@@ -130,7 +130,7 @@ Dr.,Dr	Doctor
 Dramamine	ドラマミン(乗物酔い予防の抗ヒスタミン剤の商標名)
 Dresden	ドレスデン(東ドイツ南東部,エルベ川に臨む都市)
 Druid	ドルイド教の僧侶(キリスト教伝来以前に古代ケルト族の間で信仰されていた宗教の僧)
-Du.	Duke / Dutch
+Du.	《略》Duke / 《略》Dutch
 Dublin	ダブリン(アイルランド共和国の首都)
 Dutch	『オランダの』 / オランダ人(語)の / 《U》『オランダ語』 / 《the ~》《集合的;複数扱い》『オランダ人』
 Dutch barn	壁のない丸屋根の納屋
@@ -261,7 +261,7 @@ dashing	威勢のよい,活発な / さっそうとした,はでな
 dashpot	ダッシュポット(機械の急激な動きを緩和する装置)
 dastard	ひきょう者,卑劣漢
 dastardly	おくびょうな,卑しい
-dat.	dative
+dat.	《略》dative
 data	『資料』,事実;情報
 data processing	データ処理(必要な情報を得るためにデータを処理すること)
 databank	データバンク(コンピューターを利用して多くの情報を必要に応じて取り出せるようにした装置)
@@ -273,7 +273,7 @@ dateline	日付変更線 / (新聞の)発信地と日付を示す行
 dative	(文法で)与格(の)
 dative case	与格(名詞・代名詞が間接目的語となっているときの格)
 datum	dataの単数形 / 既知の事実
-dau.	daughter
+dau.	《略》daughter
 daub	(塗料などで)…を塗りつぶす《+『名』+『with』+『名』》 / (…に)〈塗料など〉を塗り付ける《+『名』+『on』+『名』》 / へたくそに(雑に)塗る(描く)
 dauber	塗る人,塗装工 / 塗りばけ,塗り道具
 daughter	『娘』 / 女の子孫 / (娘のように)生み出されたもの
@@ -410,7 +410,7 @@ debunk	〈人〉の仮面をはぐ,〈物事〉の正体を暴露する
 debunker	正体をあばく人,仮面をはぐ人
 debut,début	社交界へ初めて出ること;初舞台;(いろいろな場への)初登場 / (…として)デビューする
 debutante,débutante	社交界に初めて出る(出た)女性
-dec.	deceased / decimeter / decreased
+dec.	《略》deceased / 《略》decimeter / 《略》decreased
 decade	『10年間』
 decadence	堕落,衰微;(美術・文学の)退廃,デカダンス
 decadent	退廃的な,衰微の / デカダン派の / デカダン派の芸術家(文士)
@@ -821,7 +821,7 @@ deodorant	脱臭剤,臭気止め
 deodorize,deodorise	…の臭気を取り除く
 deoxidize,deoxidise	…から酸素を除く,〈酸化物〉を還元する
 deoxyribonucleic acid	デオキシリボ核酸 (=thymonucleic acid)(細胞核染色体の基礎物質で遺伝情報をもつ; 略 DNA)
-dep.	department / depart, departure / deposit / deputy
+dep.	《略》department / 《略》depart, departure / 《略》deposit / 《略》deputy
 depart	《文》(…から)(遠くへ)『立ち去る』,出発する《+『from』+『名』》 / (通常のことから)『はずれる』,変わる《+『from』+『名』》
 departed	今はない,過ぎし / 故人;《集合的に》死者たち
 department	(政府・会社・学校などの組織の)『部門』,部,課;《英》(官庁の)局(《米》bureau) / (フランスなどの)県,州
@@ -881,14 +881,14 @@ depressive	憂うつにさせる,気をめいらす,(精神を)抑圧する
 deprivation	《U》(特権などの)はく奪 / 《C》喪失,損失
 deprive	(所有しているものを)〈人〉から『奪う』《+『名』〈人〉+『of』+『名』》
 deprived	恵まれない,貧困な / 《名詞的に》《the~》恵まれない人々
-dept.	department / deputy
+dept.	《略》department / 《略》deputy
 depth	《U》《C》《通例単数形で》『深さ』;奥行き / 《U》(知識・知性などの)『深遠さ』,深さ / 《U》(声・音などの調子の)『低さ』;(色の)濃さ / 《C》《複数形で》『奥まった場所』,奥地 / 《C》深い所,深み / 《U》《C》《時に複数形で》最中
 depth charge	(潜水艦攻撃用の)[水中]爆雷
 deputation	《U》代理委任 / 《C》代表団
 depute	〈人〉を代理者(代表者)にする;(…するように)〈人〉を代表にする《+『名』+『to』 do》 / (代理者に)〈権限・任務など〉を委任する《+『名』+『to』+『名』》
 deputize,deputise	…を代理に任命する / (…の)代理を務める《+『for』+『名』》
 deputy	『代理人』,代表者 / (フランスなどの)代議士 / 《米》郡保安官代理
-der.	derivation,derivative,derive
+der.	《略》derivation,derivative,derive
 derail	〈電車・列車〉を脱線させる / 脱線する
 derailleur	(自転車の)変速装置
 derailment	脱線
@@ -902,7 +902,7 @@ deride	〈人〉をあざ笑う,ばかにする
 derision	あざけり,あざ笑い;《C》あざけりの的,物笑いの種
 derisive	嘲笑的な
 derisory	嘲笑すべき;取るに足りない,つまらない
-deriv.	derivation / derivative / derive[d]
+deriv.	《略》derivation / 《略》derivative / 《略》derive[d]
 derivation	《U》導き出すこと,誘導 / 《U》《C》起源,由来,語源 / 《U》(語の)派生,展開;派生語[論]
 derivative	派生した,由来した;独創性のない,借り物めいた / 派生語 / 派生した物
 derive	《『derive』+『名』+『from』+『名』(do『ing』)》(…から)…を『引き出す』,得る,求める / 《『derive from』+『名』(do『ing』)》《文》(…から)派生する,(…に)由来する
@@ -1007,7 +1007,7 @@ destructive	『破壊的な』,破滅的な / 破壊主義的な,否定的な
 destructor	廃物焼却炉
 desuetude	廃止[状態],不用
 desultory	気まぐれな,散漫な / 主題からそれた,とっぴな
-det.	detach / detachment / detail
+det.	《略》detach / 《略》detachment / 《略》detail
 detach	(…から)…を引き離す,分離する,取り外す《+『名』+『from』+『名』》 / (特別任務に)〈部隊・軍艦など〉を派遣する,分遣する
 detachable	分離できる,取り外すことができる
 detached	離れた,分離した;分遣された / (意見・判断が)公平な / 超然とした,無関心の
@@ -1056,7 +1056,7 @@ deuce	《C》(カードの)2の札,(さいの)2の目(2点) / 《U》(テニス�
 deuced	ひどい(ひどく),いまいましい(しく)
 deuterium	重水素(化学記号は『D』)
 deuteron	重陽子(重水素の原子核)
-dev.	deviation
+dev.	《略》deviation
 devaluate	…の価値を下げる;〈貨幣〉の平価を切り下げる
 devaluation	(貨幣の)平価切り下げ,デノミ
 devalue	=devaluate
@@ -1128,7 +1128,7 @@ diacritical	区別に役立つ;発音を区別する
 diacritical mark	発音区別符号(同一文字の種々の発音を示すために用いる符号)
 diadem	王冠 / (東方諸国の王が頭に巻いた)王冠型髪飾り
 diaeresis	(音節の)分切;分音 / 分音符号(naïveなど)
-diag.	diagram / diagonal
+diag.	《略》diagram / 《略》diagonal
 diagnose	〈病気〉を診断する
 diagnosis	診断[書] / (問題の原因などの)判断,分析 / (問題の)解決;結論
 diagnostic	診断の,診断のために役立つ
@@ -1140,7 +1140,7 @@ diagrammatical	=diagrammatic
 diagrammatically	図表(図式)で
 dial	(時計の)『文字盤』;(各種計器類の)目盛り盤,指針盤 / (ラジオ・テレビの)『ダイヤル』 / (電話の)ダイヤル / 日時計(sundial) / 〈ラジオ・テレビ〉のダイヤルを回す;〈番組・波長〉にダイヤルを合わせる / 〈電話・番号〉のダイヤルを回す;〈人〉に電話をかける / (電話の)ダイヤルを回す
 dial tone	(自動電話の)発信音(《英》dialling tone)
-dial.	dialect / dialectal / dialectic
+dial.	《略》dialect / 《略》dialectal / 《略》dialectic
 dialect	『方言』,なまり / (ある階級・人種・職業などの)通り言葉
 dialectal	方言の,通り言葉の / 方言(通り言葉)に特有の
 dialectic	弁証法的な / 弁証法,弁証法的論証
@@ -1151,7 +1151,7 @@ dialling code	=dialing
 dialling tone	=dial tone
 dialogue,dialog	対話,会話,問答 / 対話体;(文学作品の)会話の部分,対話体の文学作品
 dialysis	透析(コロイド溶液を半透膜で分離すること)
-diam.	diameter
+diam.	《略》diameter
 diamagnetic	反磁性の,逆磁気の
 diameter	《C》『直径』
 diametric	=diametrical
@@ -1188,7 +1188,7 @@ dickey	ディッキー(カラーと前身頃(まえみごろ)だけの胸当て�
 dicky	《形》調子が悪い / 壊れかけの / 体調が優れない《英略式》 / 《C》胸当てシャツ / 小型の補助座席
 dickybird	=dickey4
 dicotyledon	双子葉植物
-dict.	dictation / dictator / dictionary
+dict.	《略》dictation / 《略》dictator / 《略》dictionary
 dicta	dictumの複数形
 dictate	(人に)〈文章など〉を『書き取らせる』,口述する《+『名』+『to』+『名』》 / …を命じる,命令する,指図する:《『dictate』+『名』+『to』+『名』》…を…に命じる / (人に)書き取らせる,口述する《+『to』+『名』》 / (…に)命令する,指図する《+『to』+『名』》 / (権威ある)命令;(良心などの)命じるところ
 dictation	《U》『口述』,『書き取り』 / 《C》書き取られたもの,口述されたもの / 《C》《U》命令,指図
@@ -1219,7 +1219,7 @@ dietary	食事の;規定食の,食養生の / 規定食,特別食
 dietetic	食事の;規定食の
 dietetics	栄養学
 dietitian,dietician	栄養士,栄養学者
-diff.	difference / different
+diff.	《略》difference / 《略》different
 differ	『違う』,『異なる』 / 『意見を異にする』
 difference	『違い』,『相違点』,意見などの食い違い / 『差』,差額
 different	『異なった』,違う / 《名詞の前にのみ用いて》『個々の』,別々の;『種種の』 / 《話》風変わりな
@@ -1237,7 +1237,7 @@ diffraction	(光線・音波などの)回折
 diffuse	〈光・熱・液体など〉を散らす,放散する,拡散させる / 〈学問・知識など〉を広める,普及させる / 散る,放散する,拡散する / 広まる,普及する / 広く散った,広がった / 〈文体などが〉締まりのない,散漫な
 diffusion	放散,発散,拡散[作用] / 普及,流布 / (文体などの)散漫,冗漫
 dig	〈地面・穴など〉を『掘る』 / …を『掘り出す』《+『up』+『名』,+『名』+『up』》 / (…から)…を見つけ出す,探り出す《+『名』+『from』+『名』》 / …を突く;(…に)…を突っ込む《+『名』+『in』(『into』)+『名』》 / 《俗》…を理解する,好む / 『地面を掘る』,掘り返す / 《話》(資料などを)丹念に調べる《+『at』+『名』》 / (…を)小突くこと《+『in』+『名』》 / (…に対する)当てこすり《+『at』+『名』》 / 考古学上の発掘地 / 《複数形で》《英》《話》下宿
-dig.	digestive
+dig.	《略》digestive
 digest	〈食物〉を『消化する』,こなす / …をこなして自分のものとする / …を系統的に整理する,要約する / 〈食物が〉『消化される』,こなれる / 『要約』,摘要;要約集
 digestibility	こなれやすいこと,消化能力,消化のよしあし
 digestible	消化しやすい / 要約しやすい
@@ -1274,7 +1274,7 @@ diluent	(液体を)薄める,希薄用の / 希釈剤
 dilute	(…で)〈液体〉を薄める《+『名』+『with』+『名』》 / 〈力・効力など〉を弱める / (液体などが)薄い
 dilution	《U》(液体などを)薄めること / 《C》薄めたもの,希釈液
 dim	『薄暗い』,ほの暗い / はっきり見えない(聞こえない,理解できない) / (考え・記憶などが)はっきりしない,ぼんやりした / (色などが)くすんだ,光沢のない / 批判的な,悲観的な / 《話》(人が)ばかな,愚かな / (目が)かすんだ / …を『薄暗くする』,ぼんやりさせる / 『薄暗くなる』,かすかになる
-dim.	dimension / diminished / diminuendo / diminutive
+dim.	《略》dimension / 《略》diminished / 《略》diminuendo / 《略》diminutive
 dime	ダイム(米国およびカナダの10セント銀貨)
 dime store	安物雑貨店
 dimension	《C》(長さ・幅・厚さなどの)『寸法』 / 《通例複数形で》大きさ,範囲,規模 / 《C》広がり,展望(scope) / 《C》(数学で)次元
@@ -1329,7 +1329,7 @@ dioxide	二酸化物
 dip	(水などに)…を『ちょっと浸す』,さっとつける《+『名』+『in』(『into』)+『名』》 / (中の物を取り出すために)(…に)〈手・バケツ・ひしゃくなど〉を入れる《+『名』+『into』+『名』》 / …を浸して染める / (…から)…をすくい出す,くみ出す,すくい上げる《+『名』+『from』(『out of』)+『名』》 / 〈旗など〉をちょっと下げてまたすぐ上げる / (…に)『ちょっとつかる』,さっと潜る《+『into』+『名』》 / 下がる,沈む / 〈土地・道路などが〉下に傾く / (液体や容器に)手(さじなど)を突っ込んで取り出す《+『into』+『名』》 / (ある問題を)ちょっと調べる,のぞく;(本などを)拾い読みする《+『into』+『名』》 / 《C》《話》ちょっと浸す(浸る)こと,一浴び / 《C》(スープなどの)一すくい;一くみ / 《U》(クラッカーを浸す)味付けソース;(染色などの)浸液;(羊を洗う)消毒液 / 《C》(土地・道路の)傾斜,下り坂;沈下,くぼみ / 《C》(値段の)下落
 diphtheria	ジフテリア(呼吸困難を起こすのどの病気)
 diphthong	二重母音
-dipl.	diplomat / diplomatic
+dipl.	《略》diplomat / 《略》diplomatic
 diploid	(生物の染色体が)二倍性の,倍数の / 二倍体(半数染色体を二組持つ生物体・組織)
 diploma	(大学・専門学校などの)卒業証書,修了証書 / (一般に)免許状,特許状,賞状 / 《複数形で》古文書
 diplomacy	外交 / 外交的手腕,人扱いの手腕,駆け引き
@@ -1433,7 +1433,7 @@ disc	=record / =disk
 disc brakes,disk brakes	=disk brakes / ディスクブレーキ(回転軸の円板をしめつけて回転を止めるブレーキ)
 disc harrow,disk harrow	=disk harrow / ディスクハロー(回転円板で土をくだく農機具)
 disc jockey	=disk jockey
-disc.	discount / discovered
+disc.	《略》discount / 《略》discovered
 discard	〈不用品・習慣など〉を『捨てる』,廃棄する / 〈人〉を解雇する / (カードゲームで)〈不用の札〉を捨てる / 《C》捨てられた物(人) / 《U》廃棄 / 《U》(カードゲームで)手札の投げ出し / 《C》捨て札
 discern	…を『見分ける』,識別する / (…と…を)識別する,見分ける《+『between』+『名』》
 discernible	認識できる;区別できる,見分けがつく
@@ -1722,7 +1722,7 @@ dissonance	《U》《C》不協和音 / 《U》(信念・行為と信念の)不�
 dissonant	(音が)調和しない,不協和音の / 不調和な;矛盾する
 dissuade	(…を)〈人〉に思いとどまらせる《+『名』+『from』+『名』(do『ing』)》
 dissuasion	(説得して)思いとどまらせること
-dist.	distance / district
+dist.	《略》distance / 《略》district
 distaff	糸巻き棒(羊毛などの糸を紡ぐとき使用した) / 《the~》女性
 distaff side	(家系の)母方,母系
 distal	中心から遠い,末梢(まっしょう)[部]の,末端[部]の
@@ -1749,7 +1749,7 @@ distinguishable	区別できる;(…と)見分けがつく《+『from』+『名�
 distinguished	『目立った』,顕著な;抜群の;優秀な
 distort	〈形〉をゆがめる,ねじる / 〈事実・真実など〉を曲げる,ゆがめる
 distortion	《U》(話・真実・事実などを)ゆがめること,曲げて伝えること / 《U》(形の)ゆがみ,ねじれ;《C》ゆがんだ(ねじれた)もの / (光の)ひずみ,収差
-distr.	distribute / distribution / distributor
+distr.	《略》distribute / 《略》distribution / 《略》distributor
 distract	(…から)〈人〉の『注意』(『気持ち』,『関心』)『をそらす』,〈注意・心など〉を『そらす』《+『名』+『from』+『名』》 / 《しばしば受動態で》〈人〉の『心を乱す』,をまごつかせる,当惑させる《+『名』+『with』(『by』)+『名』》
 distracted	注意をそらされた,気の散った / (心配・後悔などのために)取り乱した,分別を失った
 distraction	《U》気を散らすこと,注意散漫 / 《C》気を散らすもの,気晴らし / 《U》精神錯乱,狂気《文》
@@ -1784,7 +1784,7 @@ ditto	同上,同前(語の繰り返しを避けて計算書・一覧表などに
 ditty	小歌曲
 diuretic	排尿促進の,利尿の / 利尿剤
 diurnal	昼間の,日中の / 毎日起こる,日ごとの / (花が)昼咲きの,(鳥・昆虫などが)昼行性の
-div.	divided / dividend / division / divisor / divorced
+div.	《略》divided / 《略》dividend / 《略》division / 《略》divisor / 《略》divorced
 diva	(オペラなどの)プリマドンナ
 divagate	〈話が〉わき道にそれる,枝葉末節にわたる
 divagation	(話などが)わき道にそれること,枝葉末節にわたること
@@ -1837,21 +1837,21 @@ dizzily	目まいがして;目がくらむほど
 dizziness	目まい
 dizzy	(人が)めまいがする,ふらふらする / 《名詞の前にのみ用いて》(場所・状況などが)めまいを起こさせる,目をくらませるような / 《補語にのみ用いて》(…で)浮き浮きした《+with+名》 / 愚かな,ばかな / …にめまいを起こさせる,をふらつかせる / …をまごつかせる,の心を混乱させる
 djinn	=genie
-dk.	deck / dock
+dk.	《略》deck / 《略》dock
 dl	deciliter[s]
-dlr.	dealer
-dlvy.	delivery
+dlr.	《略》dealer
+dlvy.	《略》delivery
 dm	decimeter(デシメートル)
-dn.	damn
+dn.	《略》damn
 do	《疑問文・否定文を作る》 / 《否定命令文を作る》 / 《助動詞とbe動詞のどちらも含まない文に用いて付加疑問を作る》 / 《強意語として》 / 《文》《助動詞とbe動詞のどちらも含まない文に用いて倒置文を作る》 / 《あいづちを打つ場合に》 / 《先行する動詞またはそれを含む述部の代用》 / 《so,nor,neitherで始まる簡略文で》 / …を『する』,行う,果たす / 《通例have done,時にbe doneの形で》…を『終える』,済ませる / …を作る,作り出す / …を『処理する』,整える,片付ける / 〈学課〉を『勉強する』,専攻する / 〈利益・害など〉を与える,もたらす / 〈人〉に『役立つ』,用が足りる(serve) / …の速度で進む,距離を行く / …を見物する / 〈劇〉を上演する;…の役を演じる / …の役目(仕事)をする / 《おもに英》…をだます,かつぐ / 《話》…をへとへとにさせる / 『する』;活動する / 《通例have done,時にbe doneの形で》(…を)『終える』,済ます《+『with』+『名』》 / 〈事が〉『運ぶ』;〈人が〉暮らしていく,健康である / 〈物が〉(…に)『間に合う』,十分である;〈人が〉(…に)役に立つ,向く《+『for』+『名』》 / 《複数形で》すべきこと / 《C》《おもに英》大宴会,大パーティー / 《C》《英》《話》詐欺,ぺてん / ド(全音階の第1音)
 do-gooder	空想的社会改良家
 do-it-yourself	自分でやる;しろうと用の / しろうと仕事,日曜大工
 do-nothing	(改革や改善のための)努力をしない
-do.	ditto
+do.	《略》ditto
 doable	する(行う)ことができる,なされうる
 dobbin	農耕馬
 doc	=doctor
-doc.	document
+doc.	《略》document
 docent	(大学の)講師
 docile	扱いやすい,すなおな;教えやすい
 docility	扱いやすいこと,従順
@@ -1925,7 +1925,7 @@ dogwood	《C》ミズキ(ヤマボウシ類の低木) / 《U》ミズキの材
 doh	(音階の)=do
 doily	ドイリー(テーブルの装飾や保護のため花びん・皿などの下に敷く小さな下敷き)
 doings	(特に社会的な)活動,行為,工作;出来事,事件 / ふるまい,行動 / 必需品
-dol.	dollar
+dol.	《略》dollar
 doldrums	(赤道付近の)無風海域 / 憂うつ
 dole	(金銭・食物の)施し物 / 《英》《話》失業手当 / 《dole out+名,dole+名+out》〈金銭・食物〉を少しずつ分配する,けちけち与える
 doleful	悲しい,悲しそうな;陰うつな
@@ -1944,7 +1944,7 @@ dolorous	悲しみを誘う,悲しそうな,悲しい,痛ましい
 dolphin	『イルカ』 / シイラ(温帯水域に産する大型の細長い魚)
 dolt	まぬけ,とんま
 doltish	ばかな,愚かな,まぬけの
-dom.	domain / domestic
+dom.	《略》domain / 《略》domestic
 domain	(国の)領地,領土;(個人の)所有地 / (関心・活動などの)範囲,分野 / (個人・一族の)所有地 / (数学で)変域(関数の独立変数がとる値の集合)
 dome	(半球形の)『丸屋根』,丸天井,ドーム / 丸屋根状のもの / …にドームをつける,をドームでおおう
 domed	ドーム形の,丸天井の
@@ -2137,13 +2137,13 @@ dowsing rod	=divining rod
 doxology	栄光の賛歌,頌栄(しょうえい)(礼拝で歌う短い賛美歌)
 doyen	(団体などの)古参者,長老,大御所
 doyley,doyly	=doily
-doz.	dozen
+doz.	《略》dozen
 doze	うたた寝をする,居眠りをする《+『off』》 / 〈時〉をうとうとと過ごす《+『away』+『名』》 / うたた寝,居眠り
 dozen	『ダース』,12個の組(《略》『doz.,dz.』)
 dozenth	12番目の(twelfth)
 dozy	眠そうな;眠気を催させる / 《英》《話》(人が)愚かな
 dpt	department / deponent
-dr.	debit / debtor / drachma / dram[s] / drawer / drum
+dr.	《略》debit / 《略》debtor / 《略》drachma / 《略》dram[s] / 《略》drawer / 《略》drum
 drab	単調な,退屈な,おもしろくない / くすんだ茶色の / くすんだ茶色,灰色がかったかっ色,土(つち)色
 drabs	=dribs
 drachm	dram / drachma
@@ -2491,7 +2491,7 @@ dwelling	『住居』,住宅
 dwelling house	(店・事務所などに対して)住居,住宅
 dwelt	dwellの過去・過去分詞
 dwindle	小さくなる,減少する《+『away』》
-dwt.	pennyweight[s]
+dwt.	《略》pennyweight[s]
 dyarchy	両頭政治 = diarchy
 dybbuk	(人に取り付くというユダヤ民俗の)悪霊(りょう),死人の霊
 dye	(髪・布などの)『染料』 / 染め色,色合い / …を『染める』,に色をつける / 〈布などが〉『染まる』
@@ -2518,7 +2518,7 @@ dyspepsia	消化不良,胃腸障害
 dyspeptic	消化不良の / 憂うつな / 消化不良の人,胃腸障害の人
 dysprosium	ジスプロシウム(希土類元素;化学記号は『Dy』)
 dystrophy	栄養障害 / 筋萎縮症,筋ジストロフィー(筋肉の退化・萎縮・運動障害などが起こる病気)
-dz.	dozen[s]
+dz.	《略》dozen[s]
 décolletage,decolletage	デコルテ《U》大きくえりをくって首筋・胸を出すこと / 《C》大きくえりぐりした婦人服
 décolleté,decollete	(婦人服の)えりぐりの深い
 décor,decor	(室内などの)装飾 / 舞台装置

@@ -1,19 +1,19 @@
 L,l	lira(イタリアの貨幣単位リラ) / pound(英国の貨幣単位ポンド;ラテン語libraの略) / 《C》英語アルファベットの第『12』字 / 《C》『L』字形[のもの] / 《U》(ローマ数字の)『50』 / liter[s]
 L-driver	運転教習生
 L-plate	仮免許プレート(運転者が教習生であることを示す)
-L.	Latin / Licentiate / Linnaean / Lake / latitude / 《英》learner(自動車の運転の仮免許マーク)
-L.A.	Los Angeles
-L.I.	Long Island
+L.	《略》Latin / 《略》Licentiate / 《略》Linnaean / 《略》Lake / 《略》latitude / 《英》learner(自動車の運転の仮免許マーク)
+L.A.	《略》Los Angeles
+L.I.	《略》Long Island
 L.P.	low pressure 低圧
-L.S.	left side / letter signed
-L.T.	long ton / low-tension
+L.S.	《略》left side / 《略》letter signed
+L.T.	《略》long ton / 《略》low-tension
 L/C	(また『l/c』) letter of credit
 LD	lethal dose(薬の)最小致死量
 LDC	less developed country発展途上国,低開発国
-LED	light-emitting diode
+LED	《略》light-emitting diode
 LEM	lunar excursion module 月着陸船
-LF	low frequency
-LG	Low German
+LF	《略》low frequency
+LG	《略》Low German
 LL.B.	Legum Baccalaureus(ラテン語)法学士(=Bachelor of Laws)
 LL.D.	Legum Doctor(ラテン語)法学博士(=Doctor of Laws)
 LM	lunar module月着陸船
@@ -24,15 +24,15 @@ LPG	liquefied petroleum gas 液化石油ガス
 LSD	エルエスディー(一時的な幻覚や精神分裂症を引き起こす薬剤)
 LSS	life support system 生命保持装置
 LTL	less than truckload 積載量以下の
-LZ	landing zone
+LZ	《略》landing zone
 La	lanthanumの化学記号
 La Paz	ラパス(ボリビアの都市で政府所在地;名目上の首都はSucre)
-La.,LA	Louisiana
+La.,LA	《略》Louisiana
 Lab	Labour Party(英国の)労働党
-Lab.	Labrador
+Lab.	《略》Labrador
 Labor Day	労働祭(米およびカナダの法定休日で,9月の第1月曜日)
 Labrador	ラブラドル半島(カナダ北東部) / ラブラドル地方
-Lam.	Lamentations
+Lam.	《略》Lamentations
 Lamaism	ラマ教
 Lamaze technique	無痛分娩導入法
 Lamb	ラム(『Charles~』;1775‐1834;英国の文人・随筆家・批評家)
@@ -47,7 +47,7 @@ Las Vegas	ラスベガス(米国Nevada州南東部の歓楽街のある都市)
 Last Judgment	(キリスト教で)最後の審判(=Judgment Day)
 Last Supper	最後の晩餐(ばんさん)(キリストが処刑される前夜に12人の弟子と共にした)
 Lastex	ラステックス(ゴム芯(しん)糸の商標名)
-Lat.	Latin
+Lat.	《略》Latin
 Latakia	ラタキアたばこ(トルコ産の高級たばこ)
 Latin	《U》(古代ローマで用いた)『ラテン語』 / 《C》(古代ローマに住んでいた)ラティウム人,古代ローマ人 / 《C》ラテン[系]民族の人 / 『ラテン語の』 / ラテン系民族の;ロマンス語族の言語を使う民族(諸国)の
 Latin America	ラテンアメリカ(中南米諸国;ラテン系言語を話していることから)
@@ -59,7 +59,7 @@ Latter Day Saint	モルモン教徒(Mormon)
 Latvia	ラトビア(バルト海東岸にある旧ソ連邦の共和国)
 Latvian	《C》ラトビア人;ラトビアに住む人 / 《U》ラトビア語,レット語 / ラトビアの;ラトビア人の;ラトビア語の
 Lazarus	ラザロ(聖書の人物;キリストにより死からよみがえった)
-Ld.	Lord
+Ld.	《略》Lord
 League of Nations	国際連盟(1919‐46年;the United Nationsが成立した翌年解散した)
 Leaning Tower of Pisa	(イタリアの)ピサの斜塔
 Lebanon	レバノン(地中海東岸の共和国;首都はBeirut)
@@ -86,7 +86,7 @@ Libra	(星座の)天秤(てんびん)座 / (占星術で)天秤宮
 Libya	リビア(アフリカ北部の共和国;首都はTripoli)
 Libyan	リビアの / 《C》リビア人 / 《U》リビア語
 Liechtenstein	リヒテンシュタイン(オーストリアとスイスにはさまれたヨーロッパ中部の小公国;首都Vaduz)
-Lieut.	lieutenant
+Lieut.	《略》lieutenant
 Lilliputian	小人国の;非常に小さい / 小人国の住人[ガリバー旅行記の中の想像の小人国Lilliputから]
 Lima	リマ(ペルー共和国の首都)
 Limburger cheese	リンバーガーチーズ(ベルギー産の強いにおいと風味のある白色のチーズ)
@@ -108,7 +108,7 @@ Little Rock	リトルロック(米国Arkansas州の州都)
 Liverpool	リバプール(英国西部の港市)
 Liverpoolian	リバプール市民 / リバプール[市民]の
 Livingstone	リビングストン(『David~』;1813‐73;スコットランド生まれの宣教師・アフリカ探検家)
-Lk.	Luke
+Lk.	《略》Luke
 Loire	ロワール川(フランス最長の川)
 Lombard Street	ロンバード街(ロンドンの金融街;米国のWall Streetにあたる)
 London	ロンドン(英国の首都) / 《the City of ~》首都ロンドンの商業(金融)中心地である旧市部(他の区とは違った権限を持つ;略称 the City)
@@ -133,11 +133,11 @@ Lower House	(2院制の議会の)下院
 Lowlander	スコットランド低地人
 Lr	lawrenciumの化学記号
 Lsd,￡sd	ポンド・シリング・ペンス / 金銭(money)
-Lt.	lieutenant
-Lt.Col.	lieutenant colonel
-Lt.Comdr.	lieutenant Commander
-Lt.Gen.	lieutenant general
-Ltd.,ltd.	limited
+Lt.	《略》lieutenant
+Lt.Col.	《略》lieutenant colonel
+Lt.Comdr.	《略》lieutenant Commander
+Lt.Gen.	《略》lieutenant general
+Ltd.,ltd.	《略》limited
 Lu	lutetiumの化学記号
 Lua	組み込み用途向きプログラミング言語(ポルトガル語の月に由来)
 Lubbock	ラバック(米国 Texas州の都市)
@@ -151,11 +151,11 @@ Luzon	ルソン島(フィリピン群島の主島)
 Lw	lawrenciumの化学記号
 Lydia	リジア(昔小アジア西部にあった富裕な王国)
 Lyons	リヨン(フランス東部の都市)
-l.	lake / left / length / (複『ll.』)line
+l.	《略》lake / 《略》left / 《略》length / (複『ll.』)line
 l.c.	loco citato(ラテン語)上記引用文中(=in the place cited)
 l.c.d.,L.C.D.	lowest(least) common denominator最小公分母
 l.c.m.,L.C.M.	lowest(least) common multiple最小公倍数
-l.h.	left hand / lower half
+l.h.	《略》left hand / 《略》lower half
 la	ラ(全音階の第6音)
 la-di-da,la-de-de	気どった,上品ぶった
 lab	実験室(laboratory)
@@ -320,7 +320,7 @@ landslip	=landslide1,2
 landsman	陸上生活者;陸上勤務者
 landward	陸の方へ,陸に向かって / (海岸から離れて)陸地寄りにある,陸に面した;陸地の方へ向かう
 lane	『小道』,横町,路地,いなか道 / (船・飛行機などの)航路,(車道の)車線 / (ボウリングの)レーン
-lang.	language
+lang.	《略》language
 language	《U》『言語』,言葉 / 《C》(一国家・一民族の持つ)『国語』,…語 / 《U》(文字・話し言葉以外の)伝達記号,人工言語;(動物の)伝達手段(鳴き声・身ぶりなど) / 《U》(個人・特定のグループなどの)『言葉遣い』,語法,(専門の)用語,術語 / 《U》語学,言語学(linguistics)
 language laboratory	ラボ,語学実習室
 languid	活気のない,熱意のない;ものうい,だるい
@@ -398,7 +398,7 @@ last word	(議論の末の)最後の言葉,結論 / 《話》(…の)最新型,�
 last-ditch	絶体絶命の,死力を尽くした
 lasting	『永続する』;長持ちする
 lastly	最後に,結局
-lat.	latitude
+lat.	《略》latitude
 latch	(ドアなどにつける戸締まり用の)『掛け金』,かんぬき / 〈ドアなど〉に掛け金を掛ける / 〈ドアなどが〉掛け金が掛かる
 latchkey	(玄関・門などの)掛け金のかぎ
 latchkey child	かぎっ子
@@ -511,8 +511,8 @@ lazy	(人・動物が)『怠惰な』,無精な,物ぐさな / (物事が)(人�
 lazy Suzan	レイジー・スーザン:回転式食卓・回転盆(底に小さな車輪が付いており、円形の卓上に乗せて使う盆。中華料理店の円卓の中央にあり、その上に料理を乗せてクルクル回せるようになっているもの)
 lazybones	怠け者,無精者
 lb,lb.	pound(重量単位のポンド)[ラテン語libraの短縮形]
-ld.	load
-ldg.	landing
+ld.	《略》load
+ldg.	《略》landing
 lea	草原,牧草地(meadow)
 leach	〈水など〉をこす,ろ過する / (灰・土・鉱石などから)〈可溶成分〉をこして取る《+『out』+『名』(+『名』+『out』)+『from』+『名』》
 lead	《方向を表す副詞[句]を伴って》…を『導く』,案内する / 〈道・灯火などが〉…に道筋を示す;(…へ)…を導く《+『名』+『to』(『into』)+『名』》 / …の先頭になる,1番である / …の『率いる』,指揮する / 〈ある人生・生活〉を経験する,生きる,送る / 『先頭に立つ』,(競技・成績などで)リードする / 〈人が〉『案内する』,先導する / (…に)〈道などが〉『通じている』《+『to』+『名』》 / (…の)結果となる《+『to』+『名』(do『ing』)》 / 《U》《the~》『先頭』,首位 / 《C》《a~》相手を引き離した点(時間,距離) / 《C》模範,手本(example) / 《C》(問題解決の)手がかり,ヒント(clue) / 《C》(劇・映画などの)主役,主演俳優 / 《C》(新聞報道記事などの本文の前におく要約した)前文,前書き,リード / 先頭の,主要な / 《U》『鉛』(化学記号は『Pb』) / 《C》鉛のおもり,測鉛 / 《C》《複数形で》(ガラスをはめる)鉛の枠(わく);《英》(屋根をふくのに用いる)鉛板 / 《U》《C》黒鉛,鉛筆のしん / 《U》《集合的に》(鉛の)弾丸 / …に鉛をかぶせる,鉛を詰める,鉛のおもりを付ける
@@ -584,7 +584,7 @@ lecher	好色家
 lecherous	(特に男性が)好色な
 lechery	好色
 lecithin	レシチン(神経細胞や卵黄などに含まれるリン脂質)
-lect.	lecture / lecturer
+lect.	《略》lecture / 《略》lecturer
 lectern	講演者用の机 / (教会の)聖書台
 lecture	(…についての)『講義』,講演(speech)《+『on』+『名』》 / (…についての)(長い)『説教』,訓戒《+『on』(『for』)+『名』(do『ing』)》 / (…に対して…の)『講義をする』,講演をする《+『on』+『名』+『to』+『名』》 / (…について)…に講義する,講演する《+『名』+『on』+『名』》 / (…について)を訓戒する,しかる《+『名』+『for』+『名』(do『ing』)》
 lecture theater,lecture theatre	講堂
@@ -651,7 +651,7 @@ legibly	読みやすく
 legion	(古代ローマの)軍団(3,000‐6,000人の歩兵と300‐700人の騎兵より成る) / 軍勢,軍隊(army) / 多数,無数(multitude) / 《the L-》在郷軍人会,軍団 / きわめて多い
 legionary	(古代ローマ軍の)兵士
 legionnaire	《しばしばL-》米国在郷軍人会員 / 軍団員
-legis.	legislation / legislative / legislature
+legis.	《略》legislation / 《略》legislative / 《略》legislature
 legislate	法律を制定する;(…を)法律で禁止する《+『against』+『名』(do『ing』)》 / …を立法する
 legislation	『立法』,法律制定 / 《集合的に》(制定された)『法律』
 legislative	立法の,立法権のある
@@ -760,7 +760,7 @@ lexicographer	辞書の執筆者(編集者)
 lexicography	辞書の執筆(編集)
 lexicon	辞書(特にギリシア語・ヘブライ語・ラテン語などの古典語辞典) / (特定分野の)語彙用語集,語彙目録
 lexis	(特定の言語・分野・個人の)総語彙
-lg.	large / long
+lg.	《略》large / 《略》long
 liability	《U》(…の)傾向のあること《+『to』+『名』》 / 《U》(特に債務などに対する)責任・義務 / 《C》不利な点,ハンディキャップ / 《C》《複数形で》《単数扱い》負債
 liable	(法律的に)責任(義務)のある / 《『be liable to』+『名』》(病気などに)『かかりやすい』 / 《『be liable to』 do》(性質・習慣などにより)…しがちである,しやすい;《話》…しそうな,たぶん…する
 liaise	(おもに軍隊・企業で)(…と)連絡をつける(保つ)《+『with』+『名』》
@@ -913,7 +913,7 @@ lily of the valley	スズラン
 lily pad	(水に浮かんだ)スイレンの葉
 lily-livered	おく病な
 lilywhite	ユリのように白い,純白の
-lim.	limit
+lim.	《略》limit
 lima bean	ライマメ(食用の平たい豆;インゲン豆の一種)
 limb	(動物の)『手足』;(鳥の)翼 / (木の)大枝
 limber	しなやかな,柔軟な / 〈体〉を柔軟にする《+『up』+『名』,+『名』+『up』》 / 柔軟になる《+『up』》 / 砲の前車 / 〈他〉〈砲架〉に前車を付ける《+『名』+『up』,+『up』+『名』》
@@ -945,7 +945,7 @@ limpet	カサ貝(岩にぴったりはりつく) / (地位などに)かじりつ
 limpid	透明な,清く澄んだ
 limpidity	透明;清澄
 limy	石灰質の
-lin.	lineal / linear
+lin.	《略》lineal / 《略》linear
 linage,lineage	(原稿・印刷物の)行数 / 血統,家系 / 《集合的に》子孫,一族
 linchpin	(車の)輪止め,くさび
 line	『線』,筋,けい / (色・縫い目などの)『線』,しま;(顔・手などの)しわ(wrinkle) / (物・人の)『列』,行列(row) / 『綱』,糸,針金 / 電線,電話線,電信線 / (文章の)『行』;(詩の)『行』 / 《しばしばa~》《話》『短い手紙』(note) / 《複数形で》輪郭,外形(outline) / 境界線(boundary);限界,限度(limit) / (鉄道・バスなどの)路線;航路,空路 / 《複数形で》せりふ / 進路,道順(course);(考えなどの)筋道,方針 / 《しばしばone's~》(活動の)分野,方面;得意 / 家系,血統,血筋 / 在庫商品,仕入れ品 / 導管,パイプライン / 《しばしば複数形で》戦線,防御線 / …に『線を引く』,筋(しま,しわ)をつける / …に『沿って並ぶ;』(…を)…に沿って並べる《+『名』+『with』+『名』》 / (材料で)〈着物など〉に裏を付ける《+『名』『with』+『名』》 / (…で)…を満たす,(…を)…に詰め込む《+『名』+『with』+『名』》
@@ -1018,7 +1018,7 @@ lipid	脂質,あぶら
 lipped	くちびる(口)のある,唇状の
 lipstick	(棒状の)口紅
 lipsync,lipsynch	口合わせ,口歌い(録音した歌やせりふに口を合わせること)
-liq.	liquid / liquor
+liq.	《略》liquid / 《略》liquor
 liquefaction	溶解,液化;液化状態
 liquefy	…を液化させる / 液化する
 liquescent	液化中の / 液化性の
@@ -1061,7 +1061,7 @@ literate	読み書きのできる / 学問のある / 読み書きのできる�
 literati	学者連中,知識階級
 literatim	一字一句・逐語的に,文字通りに
 literature	『文学』 / 文献 / 文筆業,著述業 / 《話》(特に広告,宣伝の)印刷物《+『on』(『of』)+『名』》
-lith.	lithograph / lithographic / lithography
+lith.	《略》lithograph / 《略》lithographic / 《略》lithography
 lithe	(動作・体が)しなやかな
 lithic	石(質)の・(膀胱(ぼうこう)などにできた)結石の
 lithium	リチウム(金属元素;化学記号は『Li』)
@@ -1128,7 +1128,7 @@ living space	生活圏(国が人口増加などのために必要と主張する
 living standard	(階級・個人の)生活水準(=standard of living)
 living wage	生活給(最低生活ができる賃金)
 lizard	トカゲ / トカゲの皮
-ll.	lines
+ll.	《略》lines
 llama	ラマ(南米産ラクダの一種;その毛は織物の材料となる)
 llano	(中南米諸国の)樹木のほとんどない大草原
 lo	見よ,そら
@@ -1220,7 +1220,7 @@ loftiness	非常に高いこと / 高尚,高潔 / 高慢,尊大
 lofty	(山・塔などが)『非常に高い』,そびえ立つ / (思想・目的・感情などが)高尚な,高潔な
 log	『丸太』,丸木 / (また『logbook』)航海(航空)日誌 / 測程儀(船の速力を測る器械) / 〈木〉を丸太に切る / 〈土地〉の立ち木を切り倒す / …を航海(航空)日誌に記入する / (船・飛行機で)〈ある距離・時間〉を航行する,飛ぶ / 木材を伐採する / 丸太の
 log cabin	丸太小屋
-log.	logarithm / logic
+log.	《略》logarithm / 《略》logic
 loganberry	ローガンベリー(黒イチゴと黄イチゴとの雑種) / ローガンベリーの実(暗黒色で酸味のある大きな実)
 logarithm	対数
 logarithmic	対数の,対数に関する
@@ -1282,7 +1282,7 @@ long-playing	(レコードが)長時間演奏の
 long-range	長距離に達する, 遠大な, 長期の
 long-sighted	=far-sighted
 long-term	長期の,長い目で見ての
-long.	longitude
+long.	《略》longitude
 longboat	長艇
 longbow	大弓,長弓
 longevity	長生き,長寿
@@ -1451,7 +1451,7 @@ loyalist	(特に反乱時における)国王(政府)の支持者,王党員 / 《
 loyally	忠義を尽くして,忠実に
 loyalty	《U》(…に対する)忠義,忠誠;忠実,忠節《+『to』+『名』》 / 《C》《複数形で》忠実な行為;忠節関係
 lozenge	ひし形;ひし形の物(紋・窓ガラスなど) / (もと,ひし形の)甘味入り錠剤
-lt.	light
+lt.	《略》light
 luau	ルーアウ(豪勢なハワイ料理の宴会)
 lubber	(体の大きな)ぶこつ者,無器用者 / 未熟な水夫
 lube	潤滑油[を塗ること]
@@ -1553,7 +1553,7 @@ luxuriant	(草木などが)繁茂した,生い茂った(thick) / (土地が)肥�
 luxuriate	(…を)大いに楽しむ,(…に)ふける《+『in』+『名』(do『ing』)》 / ぜいたくな生活をする / 繁茂する,盛んになる
 luxurious	『ぜいたくな』,豪華な / 快楽にふける,甘美な
 luxury	《U》『ぜいたく』,おごり / 《C》『ぜいたく品』 / 《C》楽しさ,快楽,満足
-lv.	leave[s]
+lv.	《略》leave[s]
 lyceum	《C》《米》(演説・音楽会などを催す)文化運動団体 / 《C》(上記の催し物を行う)文化会館 / 《the『L-』》リュケイオン(アリストテレスが哲学を説いたアテネ郊外の学園);アリストテレス学派
 lych gate	墓地門(教会墓地入口の屋根付きの門)
 lychee	《C》ライチ(果物)

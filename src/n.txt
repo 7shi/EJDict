@@ -1,37 +1,37 @@
 N,N.,n	nitrogenの化学記号 / North; Northern / 英語アルファベットの第14字(子音字) / N字型のもの / 《n》不定整数
 N-bomb	核爆弾
-N.A.	North America / not applicable(不適格) / not available(該当なし)
+N.A.	《略》North America / not applicable(不適格) / not available(該当なし)
 N.B.,n.b.	ラテン語
-N.C.,NC	North Carolina
-N.D.,ND	North Dakota
-N.Dak.	North Dakota
-N.E.,NE	New England / North-East[ern] / Nebraska / northeast[ern] / northeast; northeastern
+N.C.,NC	《略》North Carolina
+N.D.,ND	《略》North Dakota
+N.Dak.	《略》North Dakota
+N.E.,NE	《略》New England / 《略》North-East[ern] / 《略》Nebraska / 《略》northeast[ern] / 《略》northeast; northeastern
 N.G.	National Guard《米》州民軍,州兵 / (また『n.g.』)no good
-N.H.,NH	New Hampshire
-N.J.,NJ	New Jersey
-N.M.,NM,N.Mex.	New Mexico
-N.S.	Nova Scotia / New Style
+N.H.,NH	《略》New Hampshire
+N.J.,NJ	《略》New Jersey
+N.M.,NM,N.Mex.	《略》New Mexico
+N.S.	《略》Nova Scotia / 《略》New Style
 N.T.P.	normal temperature and pressure 平常体温ならびに血圧
-N.Y.,NY	New York
-N.Y.C.	New York City
-N.Z.	New Zealand
+N.Y.,NY	《略》New York
+N.Y.C.	《略》New York City
+N.Z.	《略》New Zealand
 NAACP	National Association for the Advancement of Colored People全米有色人種地位向上協会
 NAS	National Academy of Sciences《米》連邦学術会議
 NASA	The National Aeronautics and Space Administration 米国航空宇宙局
-NATO	North Atlantic Treaty Organization
-NB	Nebraska
+NATO	《略》North Atlantic Treaty Organization
+NB	《略》Nebraska
 NBS	National Bureau of Standards《米》規格基準局
 NCO	Noncommissioned Officer陸軍下士官
 NEA	National Education Association《米》連邦教育委員会
 NEB	New English Bible新英訳聖書
 NET	National Educational Television 米教育テレビジョン
-NF,N.F.	no funds預金なし(銀行から小切手払出入への通知) / Norman French
-NGK.,N.GK.	New Greek
+NF,N.F.	no funds預金なし(銀行から小切手払出入への通知) / 《略》Norman French
+NGK.,N.GK.	《略》New Greek
 NHI	National Health Insurance(英国の)国民健康保険
-NHS	National Health Service
-NL	New Latin
-NNE	north-northeast
-NNW	north-northwest
+NHS	《略》National Health Service
+NL	《略》New Latin
+NNE	《略》north-northeast
+NNW	《略》north-northwest
 NORAD	North American Air Defense Command北米大陸防空総軍司令部
 NRA	National Recovery Administration 米国産業復興局
 NRC	Nuclear Regulatory Commission 米国原子力規制委員会
@@ -40,8 +40,8 @@ NSA	National Security Agency(米国の)国家安全保障局
 NSC	National Security Council(米国の)国家安全保障会議
 NSF	National Science Foundation 全米科学財団 / not sufficient funds(銀行の)預金不足
 NT,N.T.	New Testament 新約聖書
-NV	Nevada
-NW,N.W.,n.w.	northwest / northwestern
+NV	《略》Nevada
+NW,N.W.,n.w.	《略》northwest / 《略》northwestern
 Na	sodium(ラテン語natrium)の化学記号
 Nairobi	ナイロビ(ケニア)Kenya共和国の首都
 Nanking	ナンキン(南京)(揚子江に臨む港市で,もと中国の首都)
@@ -67,7 +67,7 @@ Ne	neonの化学記号
 Neanderthal man	《U》ネアンデルタール人(旧石器時代の原始人類) / 《C》《話》(頑強だが)鈍い男
 Neapolitan	ナポリの,ナポリ風の / ナポリ[生まれの]人,ナポリの住人
 Near East	《the~》近東
-Neb.,Nebr.	Nebraska
+Neb.,Nebr.	《略》Nebraska
 Nebraska	ネブラスカ州(米国中部の州;州都はLincoln;《略》『Neb.,Nebr.,NB』)
 Negress	黒人女性
 Negritude	(特にアフリカの)黒人文化,黒人としての誇り
@@ -81,10 +81,10 @@ Neptune	ネプチューン(ローマ神話の海神で,ギリシア神話のPose
 Nereid	ネレイス(ギリシア神話の海の精)
 Nero	ネロ(キリスト教徒を迫害した残虐なローマ皇帝)
 Nestor	《単数形で》《文》賢明な老人,長老
-Neth.	Netherlands
+Neth.	《略》Netherlands
 Netherlander	オランダ人
 Netherlands	『オランダ』(Hollandの公式名;首都はAmsterdam,政府所在地はThe Hague)
-Nev.	Nevada
+Nev.	《略》Nevada
 Nevada	ネバダ州(米国西部の州;州都はCarson City;《略》『Nev.,NV』)
 New Deal	ニューディール政策(米国大統領F.D.Rooseveltが1933年にとった経済復興と社会保障増進の政策)
 New Delhi	ニューデリー(インド北部都市;インド共和国の首都)
@@ -107,7 +107,7 @@ New Yorker	ニューヨーク市民,ニューヨーク州の住民
 New Zealand	『ニュージーランド』(オーストラリア南東方の英国自治領;南北両島から成る;首都Wellington;《略》『N.Z.』)
 New-Year	《名詞の前にのみ用いて》新年の,元日の
 Newcastle	ニューカッスル(イングランド北部東海岸の貿易港;造船・製鉄の中心地;アメリカの同名の都市はNew Castleとつづる)
-Newf.	Newfoundland
+Newf.	《略》Newfoundland
 Newfoundland	ニューファンドランド島(カナダ東部の大きな島;カナダ領) / 《C》ニューファンドランド犬(Newfoundland原産;水泳の巧みなスパニエル種の大型犬) / ニューファンドランド 《カナダ東端の島または同島および Labrador 地方を含む州;略 N.F., NFD, Nfd., Nfld., Newf.》
 Newton	ニュートン(『Sir Isaac ~』;1642‐1727;英国の物理学者)
 Newtonian	ニュートン学説信奉者
@@ -132,13 +132,13 @@ Nisei	二世(米国在住日本人の2代目)
 Nissen hut	かまぼこ型組立兵舎,英国の技師 Peter Nissenの名前に由来する
 Nixon	ニクソン(『Richard Milhous~』;1913‐;米国第37代大統領1969‐74)
 No	nobeliumの化学記号
-No.,no.	《C》《数字の前に用い,冠詞をつけず》『…番』,第…号,…番地 / north; northern
+No.,no.	《C》《数字の前に用い,冠詞をつけず》『…番』,第…号,…番地 / 《略》north; northern
 Noah	ノア(ユダヤの信仰厚い家長;大洪水(the Flood)のとき,神の命により箱舟(ark)を作り,家族とすべての動物一つがいずつを入れて難を逃れた:旧約聖書「創世記」)
 Noah's ark	ノアの箱舟
 Nobel Prize	ノーベル賞
 Nobelist	ノーベル賞受賞者
 Noel,Noël	《U》クリスマス / 《C》《n-》クリスマス祝歌(Christmas carol)
-Nor.	North / Norman / Norway; Norwegian
+Nor.	《略》North / 《略》Norman / 《略》Norway; Norwegian
 Nordic	北欧人の(特にスカンジナビアのゲルマン人種をいう)
 Norman	《C》ノルマン人;《the Normans》ノルマン民族 / 10世紀にノルマンジーを征服した古代スカンジナビア / 1066年,英国を征服したフランス人と古代スカンジナビア人の混血の子孫 / (フランス北部ノルマンジー地方に住む人) / =Norman French / ノルマンジーの;ノルマン民族の / (建築が)ノルマン式の
 Norman Conquest	(また『the Conquest』)ノルマン人の英国征服(1066年ノルマンジー公William the Conquerorによる英国征服)
@@ -159,20 +159,20 @@ Northern Hemisphere	北半球
 Northern Ireland	北アイルランド(アイルランドの北部の自治地方で英本国の一部;《略》『N.I』)
 Northman	古代スカンジナビア人(特に8‐11世紀にフランス北部および英国に侵入した海賊)
 Northwest Territory	《the~》(もと)北西部属領地域(現在はIllinois,Indiana,Michigan,Ohio,Wisconsin,およびMinnesota州の一部に分けられている) / 《複数形で》(北カナダの)北西地区
-Norw.	Norway / Norwegian
+Norw.	《略》Norway / 《略》Norwegian
 Norway	ノルウェー(スカンジナビア半島の西半分を占める王国;首都はOslo)
 Norwegian	ノルウェーの / 《C》ノルウェー人 / 《U》ノルウェー語
-Nos.,nos.	Numbers
+Nos.,nos.	《略》Numbers
 Notre Dame	(パリにある)ノートルダム寺院 / 聖母マリア
-Nov.	November
+Nov.	《略》November
 Nova Scotia	ノウァスコシア(カナダ南東部の半島,またその州)
 November	11月(《略》Nov.)
 Novocaine	ノボカイン(特に歯科治療などの局所麻酔剤の商標名)
 Np	neptuniumの化学記号
 Number Ten	No.10 Downing Streetダウニング街10番地(英国首相官邸所在地で政府中枢部)
 Numbers	民数記(旧約聖書の第四書)
-Nv.	Nevada
-n.	noun / north; northern / noon / number / note / name / neuter
+Nv.	《略》Nevada
+n.	《略》noun / 《略》north; northern / 《略》noon / 《略》number / 《略》note / 《略》name / 《略》neuter
 n.d.	no date日付なし
 n.e.s.,N.E.S.	not elsewhere specified 特に別記なき場合は
 n.p.	no pagination ページを付けずに / no place of publication 発行地名を付けずに / (また『N.P』)no protest(手形で)拒絶証書不要
@@ -254,7 +254,7 @@ nastily	不快に / 意地悪く / みだらに
 nastiness	不快さ / 意地悪さ / みだらさ
 nasturtium	キンレンカ(黄や赤の花をつける園芸植物)
 nasty	『意地悪な』,卑劣な / 『不快な』,いやな(unpleasant) / みだらな,下品な / 厄介な,ひどい
-nat.	national / natural
+nat.	《略》national / 《略》natural
 natal	《おもに文》誕生の
 natality	出生率
 nates	《複数形》しり,臀部(でんぶ)
@@ -309,12 +309,12 @@ naughty	(子供が)『いたずらな』 / 《遠回しに》みだらな,わい
 nausea	吐き気 / 強い嫌悪(けんお)(loathing)
 nauseate	…に吐き気を起こさせる / …にひどくいやな感じを与える
 nauseous	《形》吐き気を催すような / 吐き気がする / (比喩的)不快な,むかむかする
-naut.	nautical
+naut.	《略》nautical
 nautch	ノーチ(インドの踊り子の演じるショーダンス)
 nautical	船の;船員の;航海の
 nautical mile	海里(1,852メートル)
 nautilus	オウムガイ(南太平洋・インド洋産の渦巻き貝)
-nav.	naval / navigable
+nav.	《略》naval / 《略》navigable
 naval	『海軍の』;軍艦の
 nave	(教会の)身廊(しんろう),会衆席
 navel	へそ / 中心(center)
@@ -389,7 +389,7 @@ needn't	need notの短縮形
 needs	《直ちに, 当面》 必要なもの[こと], 要求, 要望されるもの
 needy	非常に暮らしに困っている / 《名詞的に;the~》《集合的に;複数扱い》貧困者たち
 nefarious	不正の,ふらちな,邪悪な
-neg.	negative
+neg.	《略》negative
 negate	…を無効にする,無意味にする / 〈存在・真実など〉を否定する(deny)
 negation	否定,打ち消し / 無,非存在
 negative	『否定の』,反対の / 『消極的な』,控えめの / 陰電気の;(数値が)負の,マイナスの(minus);(写真が)陰画の,ネガの;(医学検査結果が)陰性の / 『否定』,拒否,「いやだ」と言うこと / 否定語[句] / 《the~》(特に討論会の)反対者側,反対派 / (電気分解に用いる)陰極板 / (数値の)負数 / (写真の)陰画,ネガ / 《しばしば受動態に用いて》…に反対投票をする / =negate
@@ -480,7 +480,7 @@ neurology	神経学(神経・神経系の病気に関する学問)
 neuron	神経単位,神経細胞,ニューロン,ノイロン
 neurosis	神経症,ノイローゼ
 neurotic	神経症の,ノイローゼの / 神経症患者
-neut.	neuter
+neut.	《略》neuter
 neuter	(文法で)中性の / (文法で)中性,中性名詞(形容詞,代名詞) / …を去勢する
 neutral	『中立の』;中立国の / 『公平な』,不偏不党の / (人・物が)特色のはっきりしない;(色が)はっきりしない,くすんだ / (酸性でもアルカリ性でもない)中性の / (電気が)中性の,(物体が)帯電していない / (自動車などのギアが)ニュートラルの / (文法で)中性の / 《C》(戦争・論争などで)中立の人;中立国民;中立国 / 《C》くすんだ色,灰色 / 《U》(自動車などのギヤの)ニュートラル(動力のかかっていない状態・位置)
 neutral spirits	中性スピリット(ウィスキーなどの調合用アルコール)
@@ -719,7 +719,7 @@ nolle prosequi	(原告の)訴訟取り下げ
 nolo contendere	不抗争の答弁(刑事訴訟で被告人が有罪を認めないが抗弁はしないということ)
 nom de guerre	仮名,筆名,(戦時)仮名,ペンネーム
 nom de plume	(作家の)ペンネーム(pen name)
-nom.	nominative
+nom.	《略》nominative
 nomad	《しばしば複数形で》遊牧民 / 放浪者
 nomadic	遊牧の / 放浪の
 nomenclature	(各分野で用いる)専門用語法 / (体系に基づく)科学的命名法
@@ -956,7 +956,7 @@ nullah	(インドで大雨の後などにできる)水路
 nullification	無効,破棄,取り消し / 無効の状態
 nullify	…を無効にする / …をゼロにする,台なしにする
 nullity	《U》(法律上の)無効;《C》(文書・行為などの)法律上無効のもの / 《U》無;無力,無意味 / 《C》つまらぬ人(物)
-num.	numeral; numerals
+num.	《略》numeral; numerals
 numb	麻痺(まひ)した,感覚を失った,しびれた / …の感覚を失わせる,をしびれさせる
 number	《U》《C》(数えて得られる)『数,数量』 / 《C》(概念としての)『数,数字』 / 《C》『番号』 / 《C》(演奏会や演劇の)番組,出し物;曲目 / 《C》(雑誌の)号 / 《U》(文法で)数(すう) / 《複数形で》数の上の優勢 / 《複数形で》算数 / 《C》《単数形で》《話》(商品としての)洋服の1点;商品,売り物 / 《C》《単数形で》《俗》女の子 / …を数える / (…の中に,…として)…を含める,加える《+『among』(『with, as』)+『名』》 / …に番号をつける / …の数となる / 《しばしば受動態で》…の数を制限する / 総計(…に)なる《+『in』+『名』〈数〉》
 number one	《話》本人自身,自分独自 / (組織などの)長,指揮者,ボス / 《名詞の前または後に形容詞的に用いて》第一,最高級

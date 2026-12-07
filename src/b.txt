@@ -1,36 +1,36 @@
 B,b	《C》英語アルファベットの第2字 / 《U》(音階の)ロ音,ロ調 / 《C》《B》《米》(学校の成績の)B
 B-girl	(酒場・バーなどの)ホステス,女給
-B.	bachelor / bacillus / (野球の)base / bass; basso / Bible / book / born / British / (チェスの)bishop
+B.	《略》bachelor / 《略》bacillus / (野球の)base / 《略》bass; basso / 《略》Bible / 《略》book / 《略》born / 《略》British / (チェスの)bishop
 B.A.	Bachelor of Arts文学士
 B.B.A.	Bachelor of Business Administration 経営学士
 B.C.,BC	before Christ(西暦紀元前)
 B.C.G.	Bacillus Calmette-Guerin ビーシージー(結核予防ワクチン)
 B.C.S.	Bachelor of Commercial(Chemical) Science 商業学士(化学士)
-B.D.	Bachelor of Divinity 神学士 / bank draft / bills discounted
-B.E.	Board of Education《米》教育委員会,《英》(もとの)教育局 / Bachelor of Education(Engineering)
+B.D.	Bachelor of Divinity 神学士 / 《略》bank draft / 《略》bills discounted
+B.E.	Board of Education《米》教育委員会,《英》(もとの)教育局 / 《略》Bachelor of Education(Engineering)
 B.E.F.	British Expeditionary Forceイギリス遠征軍
 B.F.A.	Bachelor of Fine Arts美術学士
 B.G.	Brigadier General(米軍)准将
 B.L.	Bachelor of Laws法学士
 B.L.S.	Bachelor of Library Science図書館学士
 B.O.	body odor 汗による不快な体臭 / box office 切符売場
-B.P.	bills payable / blood pressure
+B.P.	《略》bills payable / 《略》blood pressure
 B.S.,B.Sc.	Bachelor of Science理学士
-B.S.A.	Boy scouts of America
+B.S.A.	《略》Boy scouts of America
 B.V.	Besloten Vennootschap(有限責任会社) / Biblical Verse(聖書の節番号) / Bacterial Vaginosis(細菌性膣症) / Bachelor of Veterinary Science(学位) / Boiling Vessel(沸騰器具)
-B.W.I.	British West Indies
-B/D	bank draft / bills discounted 割引手形 / brought down(会計の)次期繰り越し
+B.W.I.	《略》British West Indies
+B/D	《略》bank draft / bills discounted 割引手形 / brought down(会計の)次期繰り越し
 B/E	bill of exchange為替手形
 B/F	brought forward(帳簿で前ページ・前期より)繰り越し
 B/L	bill of lading(船荷証券)
 B1	black(鉛筆の軟度を示す;硬度は『H』(=hard)で表す) / boronの化学記号
 BBB	Better Business Bureau 商務改善協会
 BBC	British Broadcasting Corporation 英国放送協会
-BLT	bacon, lettuce and tomato [sandwich]
+BLT	《略》bacon, lettuce and tomato [sandwich]
 BM	basal metabolism基礎代謝
 BMR	basal metabolic rate基礎代謝率
 BTW	《インターネットで使われる略語》= by the way・ところで、話は変わるが、余談ですが、それはそうとして、ときに、ちなみに、途中で、ついでながら、(話の)ついでに、なお
-BW	black and white
+BW	《略》black and white
 Ba	bariumの化学記号
 Baal	バール神(古代セム人の豊作の神) / 《C》《時にb-》邪神
 Babbitt	低俗な実業家[米の小説家S.ルイスの小説の主人公の名から]
@@ -62,7 +62,7 @@ Balzac	バルザック(『Honoré de』~;1799‐1850;フランスの写実主義
 Bangkok	バンコク(タイの首都)
 Bangladesh	バングラデシュ人民共和国(インド半島東部の国;首都Dacca)
 Bantu	《C》バンツー族(人)(アフリカ南部・中部に住む諸族) / 《U》バンツー語
-Bap.,Bapt.	Baptist
+Bap.,Bapt.	《略》Baptist
 Baptist	バプテスト派(浸礼派)の会員(幼児洗礼・滴礼に反対し,成人になって自ら選んで浸礼を行うキリスト教新教の一派) / 《the ~》洗礼者ヨハネ
 Barbados	バルバドス(西インド諸島の英連邦に属する独立国)
 Barcelona	バルセロナ(スペイン北東部の地中海の港市)
@@ -80,7 +80,7 @@ Beelzebub	ベルゼブブ(新約聖書に出てくる悪魔の王)
 Beethoven	ベートーヴェン(Ludwig van~;1770‐1827;ドイツの作曲家)
 Beirut	ベイルート(Lebanonの港市で首都)
 Belfast	ベルファスト(英国北アイルランド東海岸の港市で首都)
-Belg.	Belgian / Belgium
+Belg.	《略》Belgian / 《略》Belgium
 Belgian	ベルギー[人]の / ベルギー人(《略》『Belg.』)
 Belgium	ベルギー(ヨーロッパ西部,フランス北部にある北海に臨む王国;首都Brussels;《略》『Belg.』)
 Belgrade	ベオグラード(ベルグラード)(セルビア共和国の首都、旧ユーゴスラビアの首都)
@@ -135,7 +135,7 @@ Bogota	ボゴタ(南米コロンビア共和国の首都)
 Bohemia	ボヘミア(チェコスロバキア西部の地方で,もと王国)
 Bohemian	ボヘミアの;ボヘミア人(語)の / 《b-》放浪する;伝統にとらわれない / 《C》ボヘミア人;《U》ボヘミア語 / 《C》《b-》伝統にとらわれない自由な生活をする人
 Boise	ボイジー(米国Idaho州の州都)
-Bol.	Bolivia
+Bol.	《略》Bolivia
 Bolivia	ボリビア(南米の共和国;首都は,公式にはLa Paz,行政上はSucre)
 Bolivian	ボリビアの / ボリビア人
 Bologna	ボローニャ(イタリア北部の都市;マカロニ・ソーセージの産地)
@@ -158,7 +158,7 @@ Boxing Day	クリスマスの翌日(12月26日;この日に使用人や郵便配
 Boy Scouts	ボーイスカウト団
 Boyle's law	ボイルの法則(Robert Boyleが発見した法則;一定温度において,気体の圧力とその体積は互いに反比例する)
 Br	bromine
-Br.	Britain / British
+Br.	《略》Britain / 《略》British
 Brahma	ブラーマ,梵天(ぼんてん)(ヒンズー教の最高神で創造の神)
 Brahman	バラモン(インド四姓中の最高位の僧侶階級)
 Brahmanism,Brahminism	バラモン教
@@ -175,7 +175,7 @@ Brig.Gen.	(陸軍,空軍,海兵隊の)代将,准将(大佐と少将との中間�
 Bright disease	ブライト病(子供の腎臓炎)
 Brisbane	ブリスベン(オーストラリア・クイーンズランド州の州都)
 Bristol	ブリストル(英国南西部最大の貿易港)
-Brit.	Britain / British / Briticism
+Brit.	《略》Britain / 《略》British / 《略》Briticism
 Britain	『英国』,ブリテン / 大ブリテン島(Great Britain)(England, Wales, Scotlandを含む) / イギリス連合王国(the United Kingdom [of Great Britain and Northern Ireland])
 Britannia	Great Britainの古代ローマ名 / 英国;イギリス連合王国 / 《詩》大英帝国 / ブリタニア像
 Britannia metal	ブリタニアメタル(装飾品などに用いられるスズ・アンチモン・銅の白色の合金)
@@ -202,8 +202,8 @@ Brunswick stew	ウサギやリスの肉を野菜と煮こんだシチュー
 Brussels	ブリュッセル(ベルギー王国の首都)
 Brussels sprout	芽キャベツ,コモチカンラン
 Brutus	ブルータス(『Marcus』 Brutus;85‐42B.C.;ローマの政治および軍指揮者;Julius Caesarの暗殺に参加)
-Bt.	Baronet[t]
-Btu.,BTU	British thermal unit
+Bt.	《略》Baronet[t]
+Btu.,BTU	《略》British thermal unit
 Bucharest	ブカレスト(ルーマニア社会主義共和国の首都)
 Buckingham Palace	バッキンガム宮殿(Londonにある英国王の宮殿)
 Buckinghamshire	バッキンガムシャー州(英国南部の州)
@@ -213,12 +213,12 @@ Buddhism	仏教
 Buddhist	仏教徒 / 仏教の;仏教徒の
 Buenos Aires	ブエノスアイレス(アルゼンチン共和国の首都)
 Buffalo	バッファロー(米国New York州西部の都市)
-Bulg.	Bulgaria / Bulgarian
+Bulg.	《略》Bulgaria / 《略》Bulgarian
 Bulgaria	ブルガリア(欧州南東部の人民共和国;首都Sofia)
 Bulgarian	ブルガリアの;ブルガリア人(語)の / ブルガリア人; / ブルガリア語
 Bunsen burner	(化学実験用の)ブンゼンバーナー[ドイツの化学者Robert Bunsen(1811‐99)の考案]
 Bunyan	バニヤン / (『John』 ~;1628‐88;英国の作家でPilgrim's Progressの作者) / (『Paul』 ~;アメリカ民話の大男)
-Bur.	Burma
+Bur.	《略》Burma
 Burberry	ロンドンのバーバリー社のレインコート
 Burgundy	ブルゴーニュ,バーガンディ(フランス南東部の地方) / 《U》《しばしばb-》ブルゴーニュぶどう酒
 Burma	ビルマ(アジア南東部の共和国;首都はRangoon)
@@ -231,11 +231,11 @@ Byzantine	ビザンチン(Byzantium)の,東ローマ帝国の;(建築様式が)�
 Byzantine Empire	ビザンチン帝国(東ローマ帝国の別名;395‐1453)
 Byzantium	ビザンチン(東ローマ帝国の首都;現在のIstanbulの古称)
 b and b	bed and breakfast
-b.	bachelor / (野球の)base / bass; basso / blend of; blended / book / born / breadth / brother
+b.	《略》bachelor / (野球の)base / 《略》bass; basso / 《略》blend of; blended / 《略》book / 《略》born / 《略》breadth / 《略》brother
 b.i.d.	bis in die(処方箋で)1日2回
-b.o.	branch office / buyer's option
-b.p.	bills payable / boiling point
-b.r.,B.R.	bills receivable
+b.o.	《略》branch office / 《略》buyer's option
+b.p.	《略》bills payable / 《略》boiling point
+b.r.,B.R.	《略》bills receivable
 b.s.	bill of sale売渡し証 / balance sheet貸借対照表
 baa	メー(ヒツジの鳴き声)[擬声語] / 〈ヒツジが〉メーと鳴く
 baba	ラム酒に浸したブリオッシュ風の焼き菓子 / (インド英語)おばあさん / (インドや中東で)聖人,導師
@@ -394,7 +394,7 @@ baking powder	ふくらし粉
 baking soda	=sodium bicarbonate
 baklava	バクラバ(蜂蜜とクルミをはさんだ中近東諸国のパイの一種)
 baksheesh	(中近東で)チップ,お礼[の金]
-bal.	balance
+bal.	《略》balance
 balaclava,Balaklava	(頭・耳・首を包む)防寒帽
 balalaika	バラライカ(ギターに似た3弦のロシアの楽器)
 balance	《C》『天びん』,『はかり』 / 《U》《C》『つり合い』,均衡,平衡 / 《U》《C》(絵・デザインなどの)調和 / 《the~》《話》残り / 《単数形で》(貯金などの)差引き残高,(取引の)収支勘定 / …を『つり合わせる』,の平衡を保つ / 〈重さ・重要性〉を比較評価する,比べて考える / …を差引き勘定する / …とつり合う,調和する / 均衡(平衡)を保っている,つり合っている / 決算する,収支が合う / (どちらを取ろうかと)迷う,ちゅうちょする
@@ -544,7 +544,7 @@ bar graph	棒グラフ
 bar mitzvah	ユダヤ教の成人式(13歳になった男子をユダヤ教社会の成人として受け入れる儀式) / その儀式を受ける男子
 bar parlor,bar parlour	(ホテルの)面談室
 bar sinister	《C》盾形などにつける庶子(正妻でない女から生まれた子)の印 / 《U》《the bar sinister》《文》庶子であること(身分)
-bar.	barometer / barometric / barrel
+bar.	《略》barometer / 《略》barometric / 《略》barrel
 barb	(矢じり・つり針などの)あご,かかり / (針金につける)さかとげ,針 / …にあご(かかり,とげ)をつける
 barbarian	未開人,野蛮人;(ギリシア・ローマ人からみた)異邦人,異教徒 / 未開人の,野蛮な;無教養の
 barbaric	野蛮人の[ような];野蛮な / (文体・表現などが)奔放な,荒けずりの
@@ -726,7 +726,7 @@ baton twirler	バトンガール
 batrachian	無尾両生類の動物(カエルなど)
 bats	気の狂った
 batsman	(クリケットの)打者(batter)
-batt.	battalion / battery
+batt.	《略》battalion / 《略》battery
 battalion	(陸軍の)大隊 / 《しばしば複数形で》(…の)大軍,多数《+『of』+『名』》
 batten	(板の継ぎ目をふさぐ)小割り,小角材;(船舶の防水用の)当て木 / (特に,防水のため)(船の甲板昇降口など)に当て木をする《+『down』+『名』,+『名』+『down』》 / 《文》〈牛などが〉肥える / たらふく食う;(特に他人の金で)肥え太る,ぜいたくに暮らす《+『on』(『upon』)》 / (機会・口実などを)とらえる《+『on』+『名』》
 batter	(野球・クリケットの)『バッター』,『打者』 / …を乱打する,打ち壊す,たたきつぶす / (ひどい扱いで)…を壊す,だめにする / 乱打する,打つける / 練り粉(牛乳・鶏卵・バター・メリケン粉などをこね混ぜたもの)
@@ -765,10 +765,10 @@ bayonet	銃剣 / …を銃剣で突く
 bayou	《米》(アメリカ南部の)沼地性の入り江
 bazaar,bazar	バザー,慈善市 / (東洋の)商店街;公設市場 / 大雑貨店,特売場
 bazooka	バズーカ砲(携行用対戦車ロケット砲)
-bb.	ball bearing / base on balls 四球出塁
+bb.	《略》ball bearing / base on balls 四球出塁
 bbl	barrel
-bd.	board / bond / bound
-bdrm.	bedroom
+bd.	《略》board / 《略》bond / 《略》bound
+bdrm.	《略》bedroom
 be	《連結語として補語を伴なって》…『である』,…だ,…です / 《位置・場所を表す語句を伴って》(…に)『ある』,いる(occupy a place or situation) / 〈物事が〉『存在する』,ある(exist);〈生物が〉生存する,生きている(live) / 行われる,起こる,発生する(take place, occur) / 存続する,そのままでいる(remain as before) / 《『be to』 do》 / …する予定である,…することになっている / …すべきだ / 《受動態の不定詞を伴って》…できる / 《命令》…するのだ / 《条件節に》…する意図がある / 《『if…were to』 do》…するとしたなら / 《『be』 do『ing』》《進行形》 / 《進行中の動作》…している,しつつある / 《近い未来》…しようとしている,するつもり / 《動作の反復》(いつも)…している / 《『be』+『他動詞の過去分詞』》《受動態》…される,されている / 《『be』+『自動詞の過去分詞』》《完了形》…した[状態にある]
 be all and end all	最も重要な物(こと),肝要な要素
 beach	『浜』,海岸 / 海水浴場 / 〈ボートなど〉を浜に引き上げる
@@ -922,7 +922,7 @@ beetle-browed	まゆ毛が太く突き出た,毛虫まゆの / しかめっつ�
 beetling	=beetle 《形》
 beetroot	ビートの食用根
 beeves	beefの複数形
-bef.	before
+bef.	《略》before
 befall	〈悪事・災難などが〉…のに降りかかる,〈運などが〉…を訪れる / 〈災難・不運などを〉降りかかる,訪れる
 befit	《文》…に適する,ふさわしい,似合う
 befitting	適している,ふさわしい
@@ -1175,7 +1175,7 @@ biathlon	バイアスロン(射撃とスキーを組み合わせた競技)
 bib	よだれ掛け;(前掛けなどの)胸の部分
 bibelot	(装飾用)小形のこっとう品(美術品)
 bibl	biblical / bibliographical
-bibliog.	bibliographer / bibliography
+bibliog.	《略》bibliographer / 《略》bibliography
 bibliographer	書誌学者
 bibliographical,bibliographic	書誌学の;図書目録の
 bibliography	書誌学(書物の歴史・分類などを研究する)
@@ -1407,9 +1407,9 @@ bivouac	(軍隊の)露営,野宿,ビバーク / 露営する,野宿する
 biweekly	2週間に1回[の],隔週[の](every two weeks) / 《非標準》毎週2回[の](semiweekly) / 隔週出版物 / 《非標準》毎週2回の刊行物(semi-weekly)
 biyearly	2年に1回[の](biennial[ly]) / 《非標準》毎年2回[の](biannual[ly])
 bizarre	一風変わった,変な(odd);奇怪な,異様な(grotesque)
-bk.	bank
-bkt.	basket / bracket
-bl.	bale / barrel / black / blue
+bk.	《略》bank
+bkt.	《略》basket / 《略》bracket
+bl.	《略》bale / 《略》barrel / 《略》black / 《略》blue
 blab	〈秘密〉をぺらぺらしゃべる / 軽率にしゃべる / 《U》おしゃべり / 《C》=blabber
 blabber	おしゃべりをする人,口の軽い人
 blabbermouth	口の軽い人
@@ -1511,8 +1511,8 @@ blazer	ブレザーコート(運動選手・学生などが着るスポーティ
 blazing	赤々と(ぱっと)燃え上がる / 《名詞の前にのみ用いて》《話》誰の目にも明らかな,まぎれもない
 blazon	…を公表する,公告する《+『forth』(『out』,『abroad』)+『名』》 / …を鮮やかな色彩で飾る / 〈紋章〉を盾(たい)に描く,…を紋章で飾る / 紋章
 blazonry	紋章描画[法] / 《時にa blazonry》(色などの)鮮やかな表示;美装,美観
-bldg.	building
-bldr.	builder
+bldg.	《略》building
+bldr.	《略》builder
 bleach	(日光・薬品で)…を漂白する,さらす / 白くなる / 《C》漂白剤 / 《U》漂白作用
 bleacher	漂白する人;漂白剤 / 《複数形で》《米》(野球場・パレード見物などの)屋根のない板座席の観覧席,外野席
 bleaching powder	=chloride of lime
@@ -1569,7 +1569,7 @@ blithesome	楽しそうな,陽気な
 blitz	=blitzkrieg / 猛烈な空襲 / (一般に)急襲 / …を急襲する
 blitzkrieg	電撃戦 / (比喩)猛攻,集中的な取り組み
 blizzard	雪あらし
-blk.	black / block / bulk
+blk.	《略》black / 《略》block / 《略》bulk
 bloat	…をふくれ上がらせる / ふくれ上がる
 bloated	ふくれ上がった,むくんだ / (予算・設備などが)膨大な
 bloater	くん製ニシン
@@ -1715,8 +1715,8 @@ blurt	…をなにげなく言う,うっかり口をすべらせる《+『out』
 blush	(当惑・恥ずかしさのために)『顔を赤らめる』,赤面する / 《C》(当惑・恥ずかしさによる)『赤面』 / 《U》《C》赤み,ばら色
 bluster	〈風が〉吹きまくる,吹き荒れる / 〈人が〉たけり狂う,どなりちらす / …をどなって言う,どなりつける《+『out』+『名,』+『名』+『out』》 / (風の)吹き荒れること / どなりつけること,騒々しいこけおどし
 blustery	(風が)吹きまくる / (人が)たけり狂う,大声でどなる
-blvd.	boulevard
-bn.	battalion
+blvd.	《略》boulevard
+bn.	《略》battalion
 boa	(また『boa constrictor』)ボア(熱帯アメリカ産の大ヘビで獲物を絞め殺してから食べる習性がある) / ボア(毛皮または羽毛製の長い婦人用えり巻き)
 boa constrictor	《C》ボアコンストリクター(体長が非常に長く体を締めて獲物を捕食する蛇の一種)
 boar	(去勢しない)雄ブタ / =wild boar
@@ -1941,7 +1941,7 @@ booze	大酒を飲む / 《俗》(一般に)アルコール飲料
 boozer	大酒飲み
 boozy	《話》酔っぱらった,大酒飲み
 bop	(げんこつ・棒などで)…をなぐる,打つ《+『名』+『with』+『名』》 / 打撃,殴打
-bor.	borough
+bor.	《略》borough
 boracic	硼砂(ほうしゃ)を含んだ
 boracic acid	=boric acid
 borate	硼酸塩,硼酸エステル
@@ -1978,7 +1978,7 @@ bossiness	親分風を吹かすこと,横柄
 bossism	《米》親分制度,ボス的支配;(政党の)幹部専制
 bossy	《話》親分風を吹かせる,おうへいな
 bosun	=boatswain
-bot.	botanical / botanist / botany / bottle
+bot.	《略》botanical / 《略》botanist / 《略》botany / 《略》bottle
 botanic,botanical	植物[学]の
 botanical garden,botanic garden	植物園
 botanically	植物学上,植物学的に
@@ -2086,8 +2086,8 @@ boyfriend	《話》男友だち(恋人),ボーイフレンド / 男友だち(恋
 boyhood	『少年時代』 / 《集合的に》少年たち
 boyish	少年の;(よい意味で)少年らしい;(女の子が)男の子っぽい
 boysenberry	ボイセンベリー(木イチゴの一種)
-bp.	bishop
-br.	branch / brass / brother / brown
+bp.	《略》bishop
+br.	《略》branch / 《略》brass / 《略》brother / 《略》brown
 bra	=brassiere, brassière
 brace	つっぱり,支柱;かすがい,締め金 / 《複数形で》大かっこ({ }印) / 《複数形で》《英》ズボンつり(《米》suspenders) / (…の)1対,1つがい(pair)《+『of』+『名』》 / (ドリルの)曲がり柄 / (…にそなえて)〈神経など〉を引き締める,緊張させる《+『名』+『for』(『against』)+『名』》 / (…で)…につっぱりをする,支えをする《+『名』+『with』+『名』》 / …をしっかり固定させる
 brace and bit	繰子錐(くりこぎり)(ハンドル付きの錐(きり))
@@ -2270,7 +2270,7 @@ brier	《C》イバラ,野バラ / 《U》ブライア(シャクナゲ科の植�
 brier root	ブライアの根(パイプを作る) / ブライアの根製のパイプ
 brier wood	ブライアの木 / ブライアの根製のパイプ
 brig	ブリッグ(2本マストの帆船) / 《米おもに海軍俗》(特に艦内の)営倉
-brig.	brigade / brigadier
+brig.	《略》brigade / 《略》brigadier
 brigade	(陸軍の)旅団 / (ある目的のために組織した)団体,隊,組 / 〈人〉を旅団(隊,組)に編成する
 brigadier	《英》(陸軍の)代将,准将(大佐と少将の中間の位で旅団長に任命された者がその期間中に用いる称号) / 《米》=brigadier general
 brigadier general	(陸軍,空軍,海兵隊の)代将,准将(大佐と少将との中間で少将待遇)
@@ -2307,7 +2307,7 @@ bristle	(特に豚の)針毛,剛毛 / 剛毛に似たもの / (怒ったり・�
 bristly	剛毛の;剛毛が生えた;剛毛のような / 怒りっぽい,短気の
 britches	半ズボン(breeches)
 brittle	(堅くて弾力がないために)壊れやすい,もろい
-bro.,Bro.	brother
+bro.,Bro.	《略》brother
 broach	〈たるなど〉に口をあける / …を初めて口に出す
 broad	『幅の広い』 / 『広大な』,広々とした / 幅がある / 寛大な,包容力のある,偏見のない / 広範囲にわたる / 分かりやすい,明白な / くまなく行き渡った,さえぎるもののない,明るい / あけすけの,露骨な / 主要な;大まかな,大ざっぱな / (発音に)強いなまりのある / すっかり,広く(wide)
 broad bean	ソラ豆
@@ -2368,7 +2368,7 @@ brook	…をがまんする,忍ぶ,に耐える / 『小川』,細流
 brooklet	小川,細流
 broom	《C》(長い柄のついた)『ほうき』 / 《U》エニシダ(荒野に自生する植物)
 broomstick	長いほうきの柄(これにまたがって魔女は空を飛ぶと言われる)
-bros.,Bros.	brothers
+bros.,Bros.	《略》brothers
 broth	薄いスープ,(肉・さかなの)煮つゆ
 brother	『兄弟』,『兄』,『弟』 / 同僚,仲間;同業者 / 《文》同胞;同一教会員,同じ信仰の友 / (失望・不快・驚きを表して)いまいましい,ちくしょう
 brother in arms	武器を取っていっしょに戦った仲,戦友
@@ -2418,9 +2418,9 @@ brutalize,brutalise	〈人〉を残忍に扱う / …を非人間的にする / 
 brutally	野獣のように;残酷に
 brute	『けもの』,動物,畜生 / 《時に軽べつして,時におどけて》『けもののような人』,人非人 / 理性のない,動物的な / (けもののように)粗暴な,野卑な
 brutish	畜生のような,野卑な,粗暴な
-bsh.	bushel[s]
-btry.	battery
-bu.	bureau / bushel[s]
+bsh.	《略》bushel[s]
+btry.	《略》battery
+bu.	《略》bureau / 《略》bushel[s]
 bubble	《C》『あわ』,あぶく / 《U》あわ立ち,あわ立ちの音 / 《C》(すぐ消える)あわのようなこと / 《C》『シャボン玉』 / 『あわ立つ』 / ぶくぶくと音を立てる,あわ立って流れる / 〈特に女性が〉気持をわかす,はしゃぐ《+『over』》
 bubble and squeak	じゃがいもとキャベツと肉を油で調理した料理
 bubblegum	風船ガム(チューインガムの一種)
@@ -2504,7 +2504,7 @@ bulky	かさばった,ばかに大きい / 扱いにくい
 bull	『雄牛』 / (象,鯨,アザラシなどの)雄 / (株の)買い方,強気筋 / ローマ教皇の教書 / こっけいな矛盾 / …を押し進める
 bull session	(特に男性問題の)ざっくばらんな話合い
 bull's-eye	(洋弓で)金的,的の中心 / (舷(げん)側・屋上などの)丸窓 / 半球レンズ
-bull.	bulletin
+bull.	《略》bulletin
 bulldog	ブルドッグ
 bulldoze	…をブルドーザーで動かす(掘る,ならす) / 《話》〈事〉を無理に押し通す;(…するように)〈人〉に無理じいする《+『名』+『into』 do『ing』》
 bulldozer	ブルドーザー / 《話》おどしつける人,無理に押し通す人
@@ -2573,7 +2573,7 @@ buoy	浮標,ブイ(時に灯・鐘などがついている) / =life buoy / …�
 buoyancy	浮力・浮揚力 / 楽天的な性質,陽気
 buoyant	浮揚性のある,浮力のある / 気楽な,楽天的な
 bur,burr	(クリ・ゴボウの実などの)いが;いがのついた実ができる植物 / =bur / 荒い削り面,ぎざぎざ / (歯科用の)穴ぐり器 / rの喉音(こうおん);(のどの奥で)ブンブン(ゴーゴー)いう音 / 喉音で発音する;(のどの奥で)ブンブン(ゴーゴー)いう / 〈r音〉を喉音で話す
-bur.	bureau
+bur.	《略》bureau
 burble	ブクブク(ゴボゴボ)音をたてる / 小声でぺちゃくちゃしゃべる,早口でぶつぶつ言う《+『on』(『away』)》
 burden	《C》『荷物』,『積荷』 / 《U》荷物の運搬 / 《C》(…にとっての)(心を)『重荷』,苦しみ,悩み《+『to』(『on』)+『名』》 / (荷を)…に『負わせる』,積む《+『名』~『with』+『名』〈荷〉》 / 《C》(歌の)折り返し / 《the ~》くり返し説かれる要旨(主旨)
 burden of proof	(法律上の)立証責任
@@ -2710,7 +2710,7 @@ buzzard	(米国産の)ハゲタカ / (ヨーロッパ産の)ノスリ
 buzzer	ブザー;サイレン
 buzzword	(素人を感心させるような)専門語 / (専門家などの) 特殊用語 / (業界や仲間内の)通用語
 bwana	(アフリカ人がヨーロッパ人などに対して)親方,かしら,ボス
-bx.	box
+bx.	《略》box
 by	《場時・位置》…『のそばに』,の近くに;…の手もとに / 《経路・通過》…を経由して,を通って,のそばを通って / 《期限・期間》…『までに』,『の間に』 / 《根拠・理由》…『によって』,に従って,に基づいて / …『を単位として』 / 《差・程度》…だけ / 《手段・方法》…『で』,『によって』,を使って / …が原因で,…の結果 / 《動作を受ける部分を示して》…を,のところを / 《受動態で動作の主体を表して》『…によって』 / …に関しては,については / …に誓って,の名において,にかけて / …ずつ,ごとに,の順番に / 《寸法・乗除》…で;…を / …に対して,のために / 《訪問場所》…に / 『そばに』,近くに / そばを通って / わきへ,取りのけて / 《時の経過》過ぎて
 by-and-by	(古風)やがて,そのうち,まもなく / (古風)(詩的)来世,将来,未来
 by-election	補欠選挙

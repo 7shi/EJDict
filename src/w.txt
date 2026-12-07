@@ -1,27 +1,27 @@
 W,w	Watt / West; Western / wolfram(=tungsten,タングステン)の元素記号 / 英語アルファベットの第23文字 / W字形のもの / week / width / weight
-W.A.	Western Australia
+W.A.	《略》Western Australia
 W.B.C.	white blood cell 白血球
-W.I.	West Indies / West Indian
+W.I.	《略》West Indies / 《略》West Indian
 W.W.I	World War I
 W.W.II	World War II
 W/B,W.B.	waybill(貨物運送状)
-WA	Washington
+WA	《略》Washington
 WAC	Women's Army Corps 陸軍婦人部隊
 WAF	Women in the Air Force 空軍婦人部隊
 WASP,Wasp	《しばしば軽べつして》ワスプ(米国社会の中核をなすアングロサクソン系プロテスタントの白人)
 WATS	Wide Area Telecommunications Service 広域電話サービス
 WAVES	海軍婦人予備部隊
-WC,W.C.	water closet
+WC,W.C.	《略》water closet
 WCTU	Woman's Christian Temperance Union 女性キリスト教禁酒同盟
 WHO	世界保健機関(World Health Organization)
-WI	Wisconsin
+WI	《略》Wisconsin
 WL	wavelength 波長
 WNW,W.N.W.	west-northwest 西北西
 WO	Warrant Officer 准尉
-WP	word processing
+WP	《略》word processing
 WRAC	英国陸軍婦人部隊の隊員
 WSW,W.S.W.	west-southwest 西南西
-WV,W.Va.	West Virginia
+WV,W.Va.	《略》West Virginia
 WW	World War 世界大戦
 Wac	陸軍婦人部隊員
 Waf	空軍婦人部隊員
@@ -36,7 +36,7 @@ Wankel engine	ワンケルエンジン(ロータリーエンジンの一種)
 War Between the States	南北戦争
 War of Independence	=American Revolution
 Warsaw	ワルシャワ(ポーランド(Poland)人民共和国の首都)
-Wash.	Washington
+Wash.	《略》Washington
 Washington	『ワシントン市』(米国の首都;Washington州と区別してしばしば Washington, D.C.という) / 米国政府 / 『ワシントン州』(米国北西部の州;州都はOlympia;《略》『WA,Wash.』) / 『ワシントン』(『George~』;1732‐99;米国初代の大統領)
 Washington's Birthday	ワシントン誕生日(2月22日;ただし,ほとんどの州で二月の第3月曜日とされている)
 Water Bearer	=Aquarius
@@ -44,7 +44,7 @@ Watergate	ウォーターゲート事件(1972年Nixon米大統領が盗聴行為
 Waterloo	ワーテルロー(ベルギー中部の村;1815年 Napoleon が大敗した所) / 《C》《単数形で》(大成功後の)惨敗
 Weald	(英国の)ウィールド地方
 Webster	ウエブスター(Noah~;1758‐1843;米国の辞書編集者)
-Wed.	Wednesday
+Wed.	《略》Wednesday
 Wedgwood	ウェッジウッド焼き(英国の美術陶器の商標名)
 Wednesday	『水曜日』(《略》Wed.)
 Welch	=Welsh
@@ -108,7 +108,7 @@ Wordsworth	ワーズワース(William Wordsworth;1770‐1850;英国の詩人)
 World Bank	世界銀行(1944年創立)
 Wright	ライト(Orville Wright(1871‐1948),Wilbur Wright(1867‐1912);1903年飛行機を製作し飛行に成功した米国人兄弟)
 Wuhan	ウーハン,武漢(中国東部の省都)
-Wy.,WY,Wyo.	Wyoming
+Wy.,WY,Wyo.	《略》Wyoming
 Wyoming	ワイオミング州(米国北西部の州;州都は Cheyenne;《略》Wy.,WY,Wyo.)
 w.b.	water ballast 水脚荷(みずあしに)
 w/	with
@@ -887,8 +887,8 @@ whose	《疑問代名詞》 / 『だれの』 / 『だれのもの』 / 《関�
 whosever	《名詞節を導く》…する[ところの]だれの…でも / 《譲歩節を導く》だれのものでも / いったいだれの
 whoso	=whoever
 whosoever	whoever の強意形
-whse.,whs.	warehouse
-whsle.	wholesale
+whse.,whs.	《略》warehouse
+whsle.	《略》wholesale
 why	《疑問副詞》 / 『なぜ』,どうして,何のために / 《関係副詞》『[なぜ]…するのか[理由]』 / 理由,原因,動機 / 《驚き・意外》『おや』,まあ,これは / 《焦り》うーん,困った / 《熟考・反省》えーっと,そうね / 《反ばく・応酬》でも,だって / 《当然の気持》なんだ[そんなこと],そりゃもちろん
 wick	(ろうそく・石油ランプ・ライターなどの)芯,灯心
 wicked	(人・行為が)『悪い』,邪悪な,不正な / 《古》《話》(子供のように)いたずらっぽい / 《話》有害な,危険な;いやな,不愉快な / 《俗》すばらしい,巧みな
@@ -899,7 +899,7 @@ wickerwork	枝編み細工,柳細工
 wicket	小門,くぐり(大門のかたわらに作る) / (銀行・駅などの)窓口 / (クリケットの)三柱門,投球場 / (クローケーの)柱門
 wicketkeeper	(クリケットの)ウィケット・キーパー(三柱門の後方にいて通ってくるボールを捕るプレイヤー)
 wickiup	ウィキアップ(小枝やござなどで作ったアメリカインディアンの小屋)
-wid.	widow / widower
+wid.	《略》widow / 《略》widower
 wide	『幅の広い』 / 《修飾語を伴って》『幅が…の』,…の幅の / 『広範囲な』,多方面にわたる;広大な / 『大きく開いた』 / (球が)大きくそれた / 『広く』,広範囲に / 『広く開いて』,十分に開けて / (クリケットで)暴投球
 wide screen	映写画面の広い
 wide-angle	《おもに名詞の前に用いて》(レンズが)広角の
@@ -1134,8 +1134,8 @@ wives	wife の複数形
 wizard	(男の)魔法使い / 名人,鬼才
 wizardry	魔法,魔術 / すばらしい技能,巧妙さ
 wizened	しなびた
-wk.	week / work
-wkly.	weekly
+wk.	《略》week / 《略》work
+wkly.	《略》weekly
 wmk.	watermark 水位標
 woad	(大青(たいせい)から採った)青色染料
 wobble	よろよろする,ぐらぐらする,動揺する / 〈声などが〉震える / 〈意見・気持ちなどが〉ぐらつく / …をよろよろ(ぐらぐら)させる / よろめき,ぐらつき,動揺
@@ -1404,7 +1404,7 @@ writing desk	書き物机
 writing materials	筆記具
 writing paper	(印刷用紙に対して)筆記用紙 / (また notepaper)便せん
 written	write の過去分詞 / 『書かれた』,文書にした,成文の
-wrnt.	warrant
+wrnt.	《略》warrant
 wrong	『正しくない』,間違っている,誤った / (道徳的に)『悪い』,不正の / 『適当でない』,ふさわしくない / 《補語にのみ用いて》(…が)『ぐあいが悪い』,調子が悪い,故障した《+with+名》 / 裏の,逆の / 《U》『悪』,不正 / 《C》《U》『悪事』,不法行為,害 / 『誤って』,間違って / 不正に,悪く / …に悪いこと(ひどいこと)をする;を誤解する
 wrong side	(布・紙・衣類などの)裏側,内側
 wrongdoer	悪事(不正)を行う人;加害者,犯罪人
@@ -1421,7 +1421,7 @@ wrought-up	(神経が)ひどく興奮した,いらだった(excited) / 取り乱
 wrung	wring の過去・過去分詞
 wry	(表情が)ゆがんだ,ねじれた / 皮肉で(しんらつで,ひねくれて)おかしい
 wryneck	首曲がり / アリスイ(キツツキ科の小鳥)
-wt.	weight
+wt.	《略》weight
 wurst	ソーセージ
 wych hazel	=witch hazel
 wyvern	(紋章で)飛竜(2本足で翼を持ち,蛇の尾の架空の竜)

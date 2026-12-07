@@ -1,22 +1,22 @@
 K,k	Kelvin / Kindergarten / (チェスの)King / kalium(ラテン語)(=potassium)の化学記号 / 英語アルファベットの第11字 / 《K》K字形のもの
 K-ration	野戦食糧の一種
-K.	King[s] / Knight
-K.C.	Kansas City / King's Counsel / Knights of Columbus
+K.	《略》King[s] / 《略》Knight
+K.C.	《略》Kansas City / 《略》King's Counsel / 《略》Knights of Columbus
 K.J.V.	King James Version欽定訳聖書
-K.K.K.,KKK	Ku Klux Klan
+K.K.K.,KKK	《略》Ku Klux Klan
 K.P.H.,KPH,k.p.h.,kph	kilometers per hour
 KD	knockdown 底値の
 KGB	Komitat Gosudarstvennoy Bezopasnosti旧ソ連国家保安委員会
 KIA	killed in action戦死
-KO,KO.,k.o.	…をノックアウトする / knockout
-KP,K.P.	kitchen police
-KS	Kansas
+KO,KO.,k.o.	…をノックアウトする / 《略》knockout
+KP,K.P.	《略》kitchen police
+KS	《略》Kansas
 Kaaba	《the ~》カーバ神殿(メッカにあるイスラム教徒の霊所)
 Kabul	カブール(アフガニスタン共和国の首都)
 Kaddish	(ユダヤ教で日に3度の礼拝のたびごとに唱える)祈祷(きとう) / (会葬者の唱えるユダヤ教の)頌歌(しょうか)
 Kaiser	旧ドイツ皇帝(1871‐1918) / 旧オーストリア皇帝(1804‐1918) / 神聖ローマ皇帝(962‐1806)
-Kan.	Kansas.
-Kans.	Kansas
+Kan.	《略》Kansas.
+Kans.	《略》Kansas
 Kansas	カンザス州(米国中部の州;州都はTopeka;《略》『Kan.,Kans.,KS』)
 Kansas City	カンザス市 / 米国Missouri州西部の都市 / 米国Kansas州北東部の都市
 Kant	カント(『Immanuel~』;1724‐1804;ドイツの哲学者)
@@ -28,7 +28,7 @@ Keller	ケラー(『Helen Adams~』;1880‐1968;目・耳・口の三重苦を�
 Kelt	=Celt
 Keltic	=Celtic
 Kelvin	ケルビン(絶対)温度目盛りの(《略》K)
-Ken.	Kentucky
+Ken.	《略》Kentucky
 Kennedy	ケネディー(『John Fitzgerald~』;1917‐63;米国第35代大統領(1961‐63);Dallasで暗殺される)
 Kentucky	ケンタッキー州(米国中部の州で州都はFrankfort;《略》『Ken.,Ky.,Ky』)
 Kentucky bluegrass	ナガハグサ(ミシシッピー川流域に多い牧草)
@@ -49,7 +49,7 @@ Klan	=Ku Klux Klan / 《C》その支部
 Kleenex	クリネックス(tissue paperの一種の商標名)
 Kn	knots
 Knickerbockers	オランダ系ニューヨーク人 / ニューヨークの住人
-Knt.	Knight
+Knt.	《略》Knight
 Knuckleduster	=brass knuckles
 Koran	コーラン(イスラム教の経典)
 Korea	『朝鮮』(現在はthe Republic of Korea大韓民国(南朝鮮)とthe Democratic People's Republic of Korea朝鮮民主主義人民共和国(北朝鮮)に分かれている)
@@ -62,9 +62,9 @@ Ku Klux Klan	(the ~) (単複両扱い)クークラックスクラン(南北戦�
 Kuala Lumpur	クアラルンプール(マレーシアの首都)
 Kuomintang	[中国]国民党
 Kuwait	クウェート(アラビア北東部のイスラム教国;その首都)
-Ky.,KY	Kentucky
+Ky.,KY	《略》Kentucky
 Kyiv	キーウ,キエフ(ウクライナの首都)
-k.	karat / kilogram[s] / (チェスの)king / kitchen
+k.	《略》karat / 《略》kilogram[s] / (チェスの)king / 《略》kitchen
 kHz	kilohertz
 kabob	=kebab
 kaffeeklatsch	コーヒーパーティー
@@ -367,7 +367,7 @@ krishna	クリシュナ神(ヒンズー教の神;Vishnu神の化身)
 krona	(複‐nor)クローナ(スウェーデンの貨幣単位) / (複‐nur)クローナ(アイスランドの貨幣単位)
 krone	クローネ(デンマーク・ノルウェーの貨幣単位)
 krypton	クリプトン(希ガス元素;高性能電球の製造用;化学記号『Kr』)
-kt.	karat
+kt.	《略》karat
 kuchen	クーヘン(フルーツ入りのドイツ風のコーヒーケーキ)
 kudos	栄光;名声
 kudzu	クズ(葛)(マメ科の多年草・牛馬の飼料)

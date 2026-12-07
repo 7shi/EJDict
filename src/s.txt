@@ -1,41 +1,41 @@
 S&L	savings and loan[association]貯蓄貸付[組合]
-S&M	sadist and masochist
+S&M	《略》sadist and masochist
 S,s	sulfurの化学記号 / 《略》South[ern] / 英語アルファベットの第19字 / S字形[のもの]
-S.	Saturday / September / Sunday
-S.A.	Salvation Army 救世軍 / South America / South Africa
-S.Am.	South America / South American
+S.	《略》Saturday / 《略》September / 《略》Sunday
+S.A.	Salvation Army 救世軍 / 《略》South America / 《略》South Africa
+S.Am.	《略》South America / 《略》South American
 S.B.	Bachelor of Science理学士
-S.C.,SC	South Carolina
-S.D.,SD,S.Dak.	South Dakota
-S.L.	salvage loss
-S.O.B.,s.o.b.	son of a bitch
+S.C.,SC	《略》South Carolina
+S.D.,SD,S.Dak.	《略》South Dakota
+S.L.	《略》salvage loss
+S.O.B.,s.o.b.	《略》son of a bitch
 S.P.C.A.	Society for the Prevention of Cruelty to Animals 動物虐待防止協会
 S.P.C.C.	Society for the Prevention of Cruelty to Children 児童虐待防止協会
 S.T.D.	Sacrae Theologiae Doctor(ラテン語)神学博士(=Doctor of Sacred Theology)
-S.T.P.	standard temperature and pressure
+S.T.P.	《略》standard temperature and pressure
 SALT	Strategic Arms Limitation Talks戦略兵器制限交渉
 SAM	surface-to-air missile地対空ミサイル
 SAT	Scholastic Aptitude Test(大学の入学選考のための)学力適性検査
 SBA	Small Business Administration《米》中小企業庁
-SE,S.E.,s.e.	southeast / southeastern
+SE,S.E.,s.e.	《略》southeast / 《略》southeastern
 SEC	Securities and Exchange Commission《米》証券取引委員会
-SEN	State Enrolled Nurse
-SG.	senior grade / Secretary General / Solicitor General / Surgeon General
-SJ,S.J.	Society of Jesus / イエズス会
+SEN	《略》State Enrolled Nurse
+SG.	《略》senior grade / 《略》Secretary General / 《略》Solicitor General / 《略》Surgeon General
+SJ,S.J.	《略》Society of Jesus / イエズス会
 SLR	single-lens reflex 一眼レフ
 SOP	standard(standing) operating procedure管理運用規定
 SOS	(船・飛行機などの)遭難無電信号 / 救助を求める声
-SP	Shore Patrol / Specialist
-SR.	Seaman Recruit / shipping receipt
-SSE	south-southeast
+SP	《略》Shore Patrol / 《略》Specialist
+SR.	《略》Seaman Recruit / 《略》shipping receipt
+SSE	《略》south-southeast
 SSR	Soviet Socialist Republicソビエト社会主義共和国
 SSS	Selective Service System 選抜徴兵制
 SST	supersonic transport 超音速輸送[機]
-SSW	south-southwest
+SSW	《略》south-southwest
 STD	Subscriber Trunk Dialing加入者長距離ダイヤル直通方式
 STOL	短距離離着陸[short take off and landingの省略形]
 STP	LSDより強力な幻覚剤の一種
-SW,S.W.,s.w.	southwest
+SW,S.W.,s.w.	《略》southwest
 Sabbath	安息日(ユダヤ教と一部のキリスト教では金曜日の日没時から土曜日の日没時まで,キリスト教では通例日曜日,イスラム教では金曜日)
 Sabbath school	日曜学校(Sunday school)
 Sabin vaccine	セービンワクチン(小児麻痺予防用)
@@ -79,7 +79,7 @@ Santo Domingo	サントドミンゴ(ドミニカ共和国の首都)
 Sao Paulo	サンパウロ(ブラジル南部の州及びその州都でコーヒーの大産地)
 Saracen	(十字軍時代・中世の)イスラム教徒 / サラセン人(古代のアラビア人)
 Sarawak	サラワク(ボルネオ北西,マレーシア連邦の一州)
-Sat.	Saturday
+Sat.	《略》Saturday
 Satan	(キリスト教でいう)『サタン』,魔王,悪魔(the Devil)
 Satanism	悪魔崇拝;悪魔教
 Saturday	『土曜日』(Saturn's dayの意;《略》『Sat.』)
@@ -91,8 +91,8 @@ Sauterne,Sauternes	ソーテルヌ
 Saxon	《C》サクソン人;《the Saxons》サクソン族(アングロ族(the Angles)などと共に5‐6世紀に英国を征服したゲルマン民族) / 《C》(現代ドイツの)ザクセン地方(Saxony)の住民 / 《U》サクソン語 / サクソン(アングロサクソン)人(語)の / ザクセン地方の
 Sb	stibium(=antimony)の化学記号
 Sc	scandiumの化学記号
-Sc.	Scotch / Scotland / Scots
-Scand.	Scandinavia; Scandinavian
+Sc.	《略》Scotch / 《略》Scotland / 《略》Scots
+Scand.	《略》Scandinavia; Scandinavian
 Scandinavia	(またNorthland)スカンジナビア半島(ノルウエー・スウェーデンがある半島) / スカンジナビア,北欧(ノルウェー・スウェーデン・デンマーク,時にアイスランド・フィンランドも含める)
 Scandinavian	スカンジナビア[人,語]の;北欧[人,語]の / スカンジナビア人;北欧人 / スカンジナビア語,北欧語(Danish,Swedish,Icelandic,Norwegianを含むゲルマン語の一群)
 Schick test	シック試験(ジフテリア免疫試験法;発明者Bella Schickにちなむ)
@@ -121,7 +121,7 @@ Scott	スコット(Sir Walter Scott;1771‐1832;スコットランド出身の�
 Scottie	=Scotch terrier
 Scottish	《the ~》《集合的に》スコットランド人 / スコットランド方言 / 『スコットランドの』;スコットランド人(方言)の
 Scottish terrier	=Scotch terrier
-Script.	Scriptural / Scripture
+Script.	《略》Scriptural / 《略》Scripture
 Scrooge,scrooge	意地悪なけちん坊[DickensのA Christmas Carolの主人公Ebenezer Scroogeから]
 Scylla	スキュラ(ギリシア神話でMessina海峡の洞窟に住む6頭12足の怪物;海峡の反対側には大渦巻のCharybdis があり,Charybdisから溺死をまぬがれた水夫たちは,今度はScyllaの餌食になったという)
 Se	seleniumの化学記号
@@ -137,23 +137,23 @@ Sellotape	セロテープ(透明接着テープの商標名)(《米》Scotch tap
 Seltzer	セルツァ炭酸水(西ドイツの天然鉱泉水) / 《しばしばs-》(人工の)炭酸水
 Semite	セム族[の人](主として中東地域に居住するセム語を話す種族の総称;ユダヤ人・アラビア人など)
 Semitic	セム族(語)の / セム語(ヘブライ語・アラビア語など)
-Sen.,sen.	Senate / Senator
+Sen.,sen.	《略》Senate / 《略》Senator
 Seneca	(『Lucius Annaeus Seneca』;4B.C.‐A.D.65;ローマの哲学者・政治家)
 Senegal	セネガル(アフリカ西部の共和国;もとフランス領;首都 Dakar)
 Seoul	ソウル,京城(大韓民国の首都)
-Sep.	September
-Sept.	September
+Sep.	《略》September
+Sept.	《略》September
 September	『9月』(英米では学校の新学年の始まる月;Sept.,Sep.)
 Septuagesima	四旬節(Lent)前の第3日曜日
 Septuagint	セプチュアギンタ,70人訳ギリシア語聖書(旧約聖書の最古のギリシア語訳)
 Serb	= Serbian
 Serbia	セルビア(Yugoslaviaを構成する共和国の一つ)
 Serbian	セルビアの;セルビア人(語)の / セルビア人;《U》セルビア語
-Serg.,Sergt.	Sergeant
+Serg.,Sergt.	《略》Sergeant
 Sermon on the Mount	山上の垂訓(キリストが山上で,弟子たちにした有名な説教;新約聖書「マタイによる福音書」)
 Sexagesima	四旬節(Lent)から2週前の日曜日;復活祭前60日目
 Sfc	Sergeant First Class(米陸軍の)一等軍曹
-Sgt.	Sergeant
+Sgt.	《略》Sergeant
 Shah	(もと)イラン国王の称号
 Shakespeare	シェークスピア(『William~』;1564‐1616;英国の大劇作家・詩人)
 Shakespearean,Shakespearian,Shakesperian	シェークスピアの(風の) / シェークスピア学者
@@ -195,7 +195,7 @@ Sioux	《U》《C》スーインディアン,スー族[の人](スー語を話�
 Sirius	シリウス,天狼(てんろう)星(大犬座の中の星;最も明るい星)
 Sisyphus	シシュフォス(ギリシア神話で悪事の報いとして死後,地獄で大きな石を山頂に押し上げることを永遠に繰り返さねばならなかったというコリント王)
 Siva	=Shiva
-Skt.	Sanskrit
+Skt.	《略》Sanskrit
 Skylab	スカイラブ(米国の地球を周回する実験用宇宙ステーション)
 Slav	スラブ人;《the Slavs》スラブ民族(ロシア人・ポーランド人・チェコ人・ブルガリア人・スロバキア人など) / スラブ人の,スラブ民族の;スラブ語の
 Slavic	スラブ民族の,スラブ語族の / スラブ語族
@@ -205,8 +205,8 @@ Sm	samariumの化学記号
 Smokey	森林火災防止マーク 《森林消防団員の服を着た熊の漫画》[しばしば s-] / 《俗》 ハイウェーパトロール警官 《その制帽が森林消防団マスコットの熊のかぶる帽子に似ているところから》
 Sn	tin の化学記号
 Snow Belt	降雪地帯(米国の北東地方をいう) / 大西洋からロッキー山脈北部に至る北部地帯
-Snr.	Senior
-So.	south
+Snr.	《略》Senior
+So.	《略》south
 SoHo	ソーホー(ニューヨークのマンハッタンの一地域;美術館やスタジオ街で有名) South of Houston Streetの略
 Socialist Party	社会党
 Society of Friends	キリスト友会(ゆうかい)(この会員が通例Quakersと呼ばれるキリスト教の一派)
@@ -216,7 +216,7 @@ Sodom	ソドム(旧約聖書で死海南岸にあったとされる古代都市;
 Sofia	ソフィア(ブルガリアの首都)
 Soho	ソーホー(ロンドン市内の歓楽街で外国人経営のレストランが多い)
 Sol	(ローマ神話の)太陽の神 / 《文》太陽
-Sol.	Solicitor / Solomon
+Sol.	《略》Solicitor / 《略》Solomon
 Solomon	ソロモン大王(紀元前10世紀ごろの賢明なイスラエルの大王) / 《C》(ソロモンのような)賢い人
 Solon	ソロン(638?‐559?B.C.;古代アテネの立法家) / 《C》《米》立法府の議員
 Somalia	ソマリア(アフリカ東岸の共和国)
@@ -239,7 +239,7 @@ Southern Hemisphere	南半球
 Southern Yemen	南イエメン(アジア南西部の共和国;公式名People's Democratic Republic of Yemen(イエメン民主人民共和国);首都Aden)
 Soviet Russia	旧ソ連(the Soviet Union)の通称
 Soviet Union	《the~》『ソビエト連邦』(15の共和国より成る世界最大の国で公式名はthe Union of Soviet Socialist Republics(ソビエト社会主義共和国連邦);首都はMoscow) 1991年に崩壊,略は USSR
-Sp.	Spain / Spaniard / Spanish
+Sp.	《略》Spain / 《略》Spaniard / 《略》Spanish
 Spain	『スペイン』(ヨーロッパ南西部の王国;首都はMadrid)
 Spaniard	スペイン人
 Spanish	《the ~》《集合的に》『スペイン人』 / 『スペイン語』 / 『スペイン』[人]『の』;スペイン語の
@@ -256,11 +256,11 @@ Springer spaniel	スパニエル犬([狩]猟用の犬)
 Springfield	スプリングフィールド(米国Illinois州の州都)
 Sq.	square《名》2
 Sr	strontiumの化学記号
-Sr.	Senior / Sir / Sister
+Sr.	《略》Senior / 《略》Sir / 《略》Sister
 Sri	…様,…先生(英語の『Mr.』に相当する)
 Sri Lanka	スリランカ(インド洋にある島国の共和国;Ceylonの正式国名;首都Colombo)
 Ssh	=sh
-St.	Street / Strait / Saint(複SS.,Sts.)聖…,セント…
+St.	《略》Street / 《略》Strait / Saint(複SS.,Sts.)聖…,セント…
 St. Bernard	=Saint Bernard,St.Bernard
 St. Louis	セントルイス(米国Missouri州東部ミシシッピー河畔の港市)
 St. Paul	セントポール(ミシシッピー河畔にあるMinnesota州の首都)
@@ -298,7 +298,7 @@ Sudan	アフリカ北東部の共和国;首都Khartoum / アフリカのサハ�
 Suez Canal	スエズ運河(エジプト北東部にあって地中海と紅海とを結ぶ運河)
 Sumatra	スマトラ(マレー群島第2の大島)
 Sumerian	《C》シュメール人 / 《U》シュメール語 / シュメール(語)の
-Sun.	Sunday
+Sun.	《略》Sunday
 Sunbelt	米国南部地域(VirginiaからSouth Californiaまでの温暖地帯のこと)
 Sunday	『日曜日』(キリスト教の安息日で週の第1日;《略》Sun.)
 Sunday best	晴れ着
@@ -313,7 +313,7 @@ Surrey	サリー州(英国南部の州)
 Sussex	サセックス(England 南東部の州;行政上 East Sussex と West Sussex の2州に分かれている)
 Swahili	スワヒリ語(アフリカ東部・中部の共通語);《C》スワヒリ人
 Swaziland	スワジランド(アフリカ南東の王国)
-Swed.	Sweden / Swedish
+Swed.	《略》Sweden / 《略》Swedish
 Swede	スウェーデン人
 Sweden	スウェーデン(北欧の王国;首都は Stockholm)
 Swedish	スウェーデンの;スウェーデン人(語)の / 《the ~》《集合的に;複数扱い》スウェーデン人 / 《U》スウェーデン語
@@ -322,16 +322,16 @@ Swiss	『スイス人』;《the ~》《集合的に》スイス人,スイス国�
 Swiss chard	=chard 不断草,スイスチャード
 Swiss cheese	スイスチーズ(薄黄色の穴の多い固いチーズ)
 Swiss roll	ジャム(クリーム)入りロールパン,ゼリーロール
-Switz.	Switzerland
+Switz.	《略》Switzerland
 Switzerland	『スイス』(ヨーロッパ中部の共和国;首都はBern)
 Sydney	シドニー(オーストラリア最大の都市;東海岸にある海港)
 Syria	シリア(地中海東沿岸の共和国;首都は Damascus)
 Syrian	シリアの,シリア人の,シリア語の / シリア人
-s.	second[s] / section[s] / shilling[s] / singular
-s.a.e.	stamped addressed envelope
+s.	《略》second[s] / 《略》section[s] / 《略》shilling[s] / 《略》singular
+s.a.e.	《略》stamped addressed envelope
 s.d.	sine die 無期限に
-s.o.	seller's option / strikeout
-s.s.,S.S.	steamship / Secretary of State 国務長官 / Sunday School
+s.o.	《略》seller's option / 《略》strikeout
+s.s.,S.S.	《略》steamship / Secretary of State 国務長官 / 《略》Sunday School
 s.v.	sub verbo; sub voce(ラテン語)《参照の指示として》…という見出し語の下に
 sabbatarian	安息日厳守[主義]者 / 安息日厳守の
 sabbatical	《C》サバティカル休暇(長期有給休暇) / 《形》長期休暇の
@@ -702,7 +702,7 @@ say	《直接話法で》「…」と『言う』,述べる;(人に)「…」と
 say-so	《U》《the ~,one's ~》決定権,許可 / 《C》《one's ~》ひとりよがりの発言,独断
 saying	《U》『言うこと』;《C》言われた言葉 / 《C》『格言』,『ことわざ』
 says	sayの三人称単数現在
-sc.	scale / scene / science
+sc.	《略》scale / 《略》scene / 《略》science
 scab	(傷口の)かさぶた / 《話》(労働組合にはいらない)非組合員;スト破り / スト破りをする
 scabbard	(刀の)さや
 scabby	かさぶたでおおわれた,かさぶただらけの
@@ -850,7 +850,7 @@ schooner	スクーナー(2本以上のマストの帆船) / ビール用大型�
 schuss	(スキーの)直滑降 / 直滑降する
 schussboomer	猛スピードで直滑降するスキーヤー
 schwa	あいまい母音,シュワー(əで示される弱母音) / あいまい母音の発音記号
-sci.	science / scientific
+sci.	《略》science / 《略》scientific
 sciatic	座骨の / 座骨神経[痛]の
 sciatica	座骨神経痛
 science	《U》『科学』;(特に)自然科学 / 《C》(個々の)学問 / 《U》(修練を要する)技術
@@ -860,7 +860,7 @@ scientifically	科学的に,学術的に
 scientist	『科学者』,自然科学者
 scientology	サイエントロジー(精神衛生に関する総合科学に基づいた宗教運動)
 scifi	空想科学小説の(に関する) / =science fiction
-scil.	scilicet
+scil.	《略》scilicet
 scilicet	すなわち,換言すれば
 scimitar,scimiter	(アラビア人などが使った)三日月形の刀
 scintilla	微量(の…);(…の)気味《+『of』+『名』》
@@ -1109,7 +1109,7 @@ seaway	《C》海路,航路 / 《C》(外洋船が航行できる)内海路,内�
 seaweed	海草,海の藻
 seaworthy	(船が)航海に適する
 sebaceous gland	皮脂腺(皮膚に脂肪性物質を分泌する腺)
-sec.	second / secondary / secretary / section
+sec.	《略》second / 《略》secondary / 《略》secretary / 《略》section
 secant	(三角法で)セカント,正割 / (幾何で)割線 / (数学)切る / (線または面が)交わる,交差する
 secateurs	せん定ばさみ,植木ばさみ
 secede	(政党・同盟・団体などから)新しい組織を作るために脱退する,脱会(党)する《+『from』+『名』》
@@ -1164,7 +1164,7 @@ secretion	《C》分泌(ぶんぴつ)作用(過程) / 《C》分泌物 / 《U》
 secretive	隠しだてする,ないしょの;(…を)隠しだてする《+『about』+『名』》 / 分泌の,分泌する
 secretly	内密に,こっそり(in secrecy)
 sect	宗派,教派;(一般に)派
-sect.	section
+sect.	《略》section
 sectarian	宗派の,党派の / 宗派(党派)心の強い,視野の狭い / (特定の宗派に属する)宗徒;宗派(党派)心の強い人
 sectarianism	宗派(党派)心;派閥主義
 sectary	=sectarian
@@ -1250,7 +1250,7 @@ seismology	地震学
 seismometer	地震計
 seize	(急に)…を『ぐいとつかむ』,ひっつかむ / (力ずくで)…を奪い取る;(合法的に)…を押収する,差し押さえる,逮捕する / 〈機会・申し出など〉をとらえる,利用する / 〈意味・要点など〉を把握する,理解する(grasp) / 《しばしば受動態で》〈痛み・恐怖などが〉〈人〉を襲う / 《通例受動態で》《文》〈人〉に所有させる《+『名』+『of』+『名』》
 seizure	《U》《C》つかむ(つかまれる)こと / 《U》《C》強奪;差し押さえ;逮捕 / 《C》(病気・恐怖などが)襲うこと,発作
-sel.	select / selected / selection
+sel.	《略》select / 《略》selected / 《略》selection
 seldom	『めったに』…『ない』,まれに
 select	(最高・最適のものとして)…を『選ぶ』,選抜する,選出する / (人が)『えり抜きの』,精選された / 《名詞の前にのみ用いて》(製品・産物などが)『品質の良い』,粒よりの,高級(上もの)の / (クラブなどが)人選のやかましい,閉鎖的な
 select committee	(英議会の)特別委員会
@@ -1453,7 +1453,7 @@ sentimentalize,sentimentalise	(…に対した)感傷(感情)的になる《+『
 sentinel	歩哨(ほしょう),番人
 sentry	(特に軍隊の)番兵,歩哨;張り番
 sentry box	哨舎(しょうしゃ) / 番兵小屋
-sep.	separate / separated
+sep.	《略》separate / 《略》separated
 sepal	(花の)萼片(がくへん)
 separable	分離できる・引き離せる・(…から)分離できる《+『from』+『名』》
 separably	分離して
@@ -1466,7 +1466,7 @@ separatist	分離主義者,分離派
 separative	分離性の,分離する傾向のある / 分離を引き起こす
 separator	分離する人 / (もみがら・クリームなどの)分離器
 sepia	セピア(イカの墨から作る暗かっ色の絵の具) / セピア色,暗かっ色 / セピア色の
-sepn.	separation
+sepn.	《略》separation
 sepoy	(英国統治時代のインドで編成された)インド現地人兵
 sepsis	敗血症
 septet	7人(7個)一組のグループ / 七重奏(唱)曲
@@ -1478,7 +1478,7 @@ septum	(動・植物体の)隔膜,隔壁
 septuple	7倍の,7重の / …を7倍にする
 sepulcher,sepulchre	墓地,墓
 sepulchral	墓の / 埋葬の / 墓のような,陰気な
-seq.	sequel / sequens(ラテン語)下記の[もの](=the following [one])
+seq.	《略》sequel / sequens(ラテン語)下記の[もの](=the following [one])
 seqq.	sequentia(ラテン語)下記の[もの](=the following [ones])
 sequel	(小説・映画などの)続き,続編 / 結果
 sequence	《U》《C》(時間の上の,また因果関係のつながりによる)『連続』,続き / 《C》《a~》(…の)一連のもの《+『of』+『名』》 / 《U》(起こる)『順序』(order),筋道 / 《C》(…に対する)結果《+『to』+『名』》
@@ -1536,7 +1536,7 @@ serrate	(葉の縁が)のこぎり歯状の
 serrated	=serrate
 serried	密集[林立]した(crowded)
 serum	リンパ液 / 血清
-serv.	service
+serv.	《略》service
 servant	(家事をする)『召使』,使用人 / 公務員,官吏,役人 / (…に)仕える者,(…の)下僕(しもべ)《+『of』+『名』》
 serve	〈人が〉〈人〉に『仕える』,の役に立つ;〈社会など〉に尽くす / 〈神・君主など〉に仕える,服従する / (公職・兵役などで)〈ある期間〉を『勤める』,〈判決・刑罰など〉に『服する』 / 〈要求など〉を満たす,〈目的など〉にかなう / 〈物が〉(…として)〈人〉の役に立つ《+『名』〈人〉+『as』(『for』)+『名』》 / 〈食事・飲物など〉を出す,〈人〉に配膳する / (規則的にまたは引き続いて)(…を)…に供給する《+『名』+『with』+『名』》 / (テニス・バレーなどで)〈ボール〉をサーブする / (人に)〈令状など〉を送達する《+『名』+『on』+『名』〈人〉》;(令状などを)〈人〉に送達する《+『名』〈人〉+『with』+『名』》 / (また『service』)〈動物が〉…と交尾する / (…として…のもとで)『仕える』,勤務する《+『under』(『at, on』)+『名』+『as』+『名』》 / 『役立つ』,利用できる / 『給仕をする』,食事をすすめる / 〈天候・時間などが〉都合がよい / (テニスなどで)ボールをサーブする / (テニスなどの)サーブ[の番],サーブの仕方
 server	仕える人,奉仕者;給仕人;(ミサで司祭を助ける)侍者 / (テニスなどの)サーブをする人 / (食事などをのせる)盆
@@ -1636,7 +1636,7 @@ sexy	性に関する;セクシーな,性的魅力のある
 sf,SF	science fiction 空想科学小説
 sforzando	スフォルツァンド,強音 / (音楽で)強音の,力を込めた / 強音に,力を込めて
 sh,shh,ssh	シッ,静かに / =sh
-sh.	Share [of stock] / sheet / shilling[s]
+sh.	《略》Share [of stock] / 《略》sheet / 《略》shilling[s]
 shabbily	みすぼらしく;卑しく
 shabbiness	みすぼらしさ,卑劣さ
 shabby	『古ぼけた』,みすぼらしい / (人が)『みすぼらしい服装の』 / (人・行いが)『恥ずべき』,さもしい
@@ -1833,7 +1833,7 @@ shipper	船荷主
 shipping	船積み,積み出し,発送 / 海運業,運送業 / 《集合的に》(一港・一国・一海運会社などの)船舶;船舶トン数
 shipping agent	(船荷を取り扱う)回漕問屋,船舶業
 shipshape	きちんとした / 整然と
-shipt.	shipment
+shipt.	《略》shipment
 shipwreck	《U》《C》難船,難破 / 難破船[の残がい] / 《U》(計画などの)破滅,破壊《+『of』+『名』》 / 〈船・人〉を難破(船)させる / …を破壊する,破滅させる / 〈船が〉難破(船)する
 shipwrecked	難破した / 打ちくだかれた,破滅した
 shipwright	船大工,造船工,船修理工
@@ -2027,7 +2027,7 @@ shrubbery	《U》《集合的に》低木,かん木 / 《C》低木の植わっ�
 shrug	〈肩〉を『すくめる』 / 『肩をすくめる』 / 肩をすくめること
 shrunk	shrinkの過去・過去分詞
 shrunken	shrinkの過去分詞 / 縮んだ;しぼんだ
-sht.	sheet
+sht.	《略》sheet
 shtick,shtik	お得意の所作,持ち芸,特技
 shuck	(トウモロコシ・クルミ・豆・カキ・ハマグリなどの)殻(から),さや,皮 / …の殻(さや)を取る / 〈衣服など〉を取り去る,脱ぐ
 shucks	(不快・後悔の発声を表して)ばかな,ちぇっ
@@ -2123,7 +2123,7 @@ siesta	(スペイン・ラテンアメリカ諸国での)昼寝,午睡
 sieve	(目の細かい)ふるい,ざる / …をふるう,ふるいにかける(sift) / …をふるい分ける
 sift	〈粉・砂・灰など〉を『ふるいにかける』 / …を入念に調べる / ふるい分けをする / (ふるい,すき間を通して)ぱらぱらと降りかかる / (…を)入念に調べる《+『through』+『名』》
 sifter	調査官 / ふるい,ふりかけ器
-sig.	signal / signature
+sig.	《略》signal / 《略》signature
 sigh	(悲しみ・疲れ・安心などで)『ため息をつく』《+『with』+『名』》;(…を)嘆いてため息をつく《+『over』+『名』》 / 〈風などが〉ため息をつくような音を立てる / 《文》(…を)思って(あこがれて)ため息をつく《+『for(after)』+『名』》 / 『ため息』
 sight	《U》『視力』,視覚(vision) / 《U》《時にa ~》(…を)『見ること』《+『of』+『名』》 / 《U》見える範囲,視野,視界 / 《C》『景色』,『光景』,眺め / 《the sights》『名所』 / 《U》見解 / 《C》《しばしば複数形で》(望遠鏡などの)照準器,照尺,照星 / 《C》《a ~》《話》ひどいもの / 《a ~》多数(の…),多量(の…)《+『of』+『名』》 / 《副詞的に用いて》うんと,ずっと:a sight of money多額の金 / …を見つける,認める / (照準器で)…をねらう, に照準を合わせる
 sighted	(人が)目が見える
@@ -2252,7 +2252,7 @@ sinew	《C》《U》筋(きん),腱(けん) / 《複数形で》筋肉 / 活力,
 sinewy	(肉が)筋の多い / 筋骨たくましい,がんじょうな
 sinful	罪深い / 《話》けしからぬ,罰当たりな
 sing	『歌う』;(…に)歌って聞かせる《+『to』(『for』)+『名』》;(楽器に合わせて)歌う《+『to』+『名』》・〈小鳥・虫などが〉『鳴く』,さえずる / 《文》(…を)詩(歌)にする,(詩(歌)を詠んで)賛美する《+『of』+『名』》 / 〈小川・風・弾丸・湯沸かし・耳などが〉歌うように鳴る / 《米語》自白する;密告する / 〈歌〉を歌う / 《副詞[句]を伴って》歌って…を(…に)する / …を唱える,詠唱する / 《文》…を詩(歌)にする,(詩(歌)に詠んで)賛美する / 合唱の集い
-sing.	singular
+sing.	《略》singular
 singe	…の表面を焼く,焦がす / 〈毛髪・糸など〉の先端を焼く / 焦げあと;焦がすこと,先端を焼くこと
 singer	『歌う人』,(特に本職の)歌手
 singing	《U》歌,歌唱,声楽 / 《U》歌うこと;歌声 / 《U》ヒューヒュー(ブンブンなど)と鳴る音
@@ -2513,7 +2513,7 @@ slavish	奴隷の;奴隷根性の,卑屈な / 独創性のない
 slaw	《おもに米》=coleslaw
 slay	(乱暴な方法で)…を殺す,殺害する(《米》では,特に新聞用語としてkillの代りに普通に用いられる.《英》では《文》または戯言的にのみ用いられる)
 slayer	殺害者(killer)
-sld.	sailed / sealed
+sld.	《略》sailed / 《略》sealed
 sleaziness	(織物が)薄っぺらなこと;浅薄さ,安っぽさ,見かけだおし
 sleazy	(織物が)ぺらぺらな,薄っぺらな / (建物などが)いいかげんな作りの;安っぽい / だらしのない
 sled	(また《英》『sledge』)『小型そり』 / 《米》=sledge1 / …を小型そりで運ぶ / 小型そりに乗る
@@ -2878,7 +2878,7 @@ soberly	酔わず;まじめに
 soberness	酔ってないこと,しらふ / 冷静さ
 sobriety	酔っていない状態,しらふ
 sobriquet	あだ名
-soc.	social / socialist / society
+soc.	《略》social / 《略》socialist / 《略》society
 soccer	『サッカー』
 sociability	社交性,交際じょうず;交友を好むこと
 sociable	(人が)社交的な,交際じょうずな / (集まりなどが)なごやかな,楽しい,親睦(しんぼく)の
@@ -2902,7 +2902,7 @@ socialize,socialise	〈国・制度など〉を社会主義化する / 〈人〉
 socialized medicine	医療社会化制度
 socially	社会的に,社会によって / 社交上;社交的に
 society	《U》《通例冠詞をつけないで》(全体として見た人間の)『社会』,世間[の人々],すべての人々 / 《C》《U》(特定の利害・文化を共にする人間の)『社会』 / 『会』,協会,クラブ / 《U》『上流社会』[『の人々』],社交界 / 《U》交際,つきあい,社交 / 上流社会の,社交界の
-sociol.	sociological / sociology
+sociol.	《略》sociological / 《略》sociology
 sociological	社会学上の,社会学に関する
 sociologist	社会学者
 sociology	社会学
@@ -3199,7 +3199,7 @@ soy	《U》しょうゆ / =soybean
 soy sauce,soya sauce	醤油
 soybean	大豆(だいず)
 sozzled	酔っ払った,酩酊(めいてい)した
-sp.	special / species / specimen / spelling / spirit
+sp.	《略》special / 《略》species / 《略》specimen / 《略》spelling / 《略》spirit
 sp.gr.	specific gravity 比重
 spa	鉱泉,温泉 / 温泉場
 space	《U》『空間』,広がり / 《U》『宇宙』,地球の大気圏外(outer space) / 《C》《U》『間隔』,距離;《しばしば複数形で》空地 / 《C》(特定目的のための)『場所』 / 《U》《しばしばa~》時間 / 《C》《U》スペース,余白,余地 / 《C》線間(譜表において五線の間の部分) / …を間隔をおいて配置する《+『out』+『名,』+『名』+『out』》
@@ -3279,7 +3279,7 @@ spear side	(家系の)父方,父系
 spearhead	やりの穂 / (攻撃の)先頭 / …の先頭に立つ
 spearmint	ミドリハッカ,スペアミント(調味用香料)
 spec	投機
-spec.	special / specifically / specification
+spec.	《略》special / 《略》specifically / 《略》specification
 special	『特別な』,並はずれた,例外的な / (他と異なって)『特殊な』,特別な / (人・物事に)『独特の』,専門の / 特別な物(人) / 《米》《話》…の(値引きした)サービス品,特価[品]《+『on』+『名』》 / (テレビなどの)特別番組;臨時列車
 special delivery	速達
 special student	聴講生(アメリカの大学で学位につながらないコースの学生)
@@ -3292,7 +3292,7 @@ specially	(比較変化なし)『特に』,わざわざ / (普通ではなく)�
 specialty	専門,専攻 / 特色,特性 / 特製品,特別品
 specie	(紙幣に対した)正金,正貨
 species	《C》(生物分類上の)『種』(しゅ),種族(「属」(genus)の下の単位) / 《C》(…の)種類《+『of』+『名』》 / 《the ~》人類(mankind)
-specif.	specific / specifically
+specif.	《略》specific / 《略》specifically
 specific	《名詞の前にのみ用いて》『特定の』,一定の・『明確な』,明白な・(そのものに)『特有の』,独特の《+『to』+『名』》 / 《C》(…の)特効薬《+『for』+『名』》・《複数形で》明細,細部(details)
 specific gravity	比重
 specific heat	比熱
@@ -3658,8 +3658,8 @@ squirt gun	(おもちゃの)水鉄砲
 squirter	(液体の)噴出器,噴霧器
 squish	…を絞る,押しつぶす / (水・ぬかるみの中で)ビチャビチャ音をたてる / ビチャビチャという音
 squishy	ぬれて柔らかい,ぐしょぐしょの
-st.	stone(重量名) / street
-sta.	station / stationary
+st.	stone(重量名) / 《略》street
+sta.	《略》station / 《略》stationary
 stab	(刃物・とがったものなどで)…を『刺す』,突き刺す《+『名』+『with』+『名』〈刃物など〉》 / (…に)〈刃物・とがったものなど〉を突き刺す《+『名』〈刃物など〉+『into』+『名』》stab a fork into meatフォークを肉に突き刺す / (…まで)〈人・心など〉を鋭く傷つける《+『名』〈人・心など〉+『to』+『名』》 / (…に)刃物で突きかかる,(…に)突き刺さる《+『at』+『名』》 / 『突き刺すこと』 / 刺し傷 / 刺すような鋭い痛み / 《話》(…に対する)試み,企て《+『at』+『名』(do『ing』)》
 stabbing	(痛みが)突き刺すような,鋭い / しんらつな,痛烈な
 stabile	スタビル(金属板や木材で作った見る方向によって形が異なる抽象彫刻)
@@ -3805,7 +3805,7 @@ starvation	餓死;飢餓,窮乏
 starve	『餓死する』 / (…を)切望する,(…に)飢える《+『for』+『名』》 / 《話》空腹である,ひもじい / …を飢え死にさせる / 〈人〉を飢えさせる,腹ぺこにさせる / (…を)…に切望させる,(…の)欠乏を感じさせる《+『名』+『for(of)』+『名』》
 starveling	飢えてやせこけた人(動物) / 飢えた,やせこけた
 stash	…を隠してしまっておく,取っておく《+『away』+『名』,+『名』+『away』》 / (秘密の)貯蔵物,蓄え
-stat.	statue / statute
+stat.	《略》statue / 《略》statute
 state	《C》(人・物事の)『状態』,ありさま,様子 / 《C》《a ~》《話》極度の緊張状態,異常な精神状態 / 《U》地位,階級,身分 / 《C》《U》《しばしばS-》『国家』,国,政府 / 《C》《時にS-》(アメリカ・オーストラリアなどの)『州』 / 《the States》《話》『米国』 / 《U》威厳;公式;堂々とした様子 / 国家の,国事に関する / 《しばしばS-》《米》州の,州立の / 公式の,儀式用の / …を『はっきり述べる』,公式に申し立てる / 〈当局が〉…を指定する,決める
 state of the art	特定の分野またはある時点での科学・技術水準 = state-of-the-art
 state's evidence	共犯証言(被告が自分の減刑のため行う他の共犯者に不利な証言)(《英》king's (queen's) evidence)
@@ -3860,7 +3860,7 @@ stay-at-home	自宅(自国)にばかりいる,出無精の / 自宅(自国)に�
 stayer	根気強い人(動物),がん張り屋
 staying power	耐久力,持久力
 staysail	支索帆(両マスト間の三角帆など)
-std.	standard
+std.	《略》standard
 stead	代わり;役だち,助け
 steadfast	『確固とした』,忠実な
 steadily	『着実に』,堅実に,たゆまずに
@@ -3936,7 +3936,7 @@ steppe	《C》(樹木の生えない)大草原 / 《the Steppes》ステップ�
 steppingstone	(川などを渡るための)飛び石,踏み石 / (成功・出世などへの)足がかり,手段,方法《+『to』+『名』》
 stepsister	腹違いの姉妹,父親違いの姉妹
 stepson	(男の)まま子
-ster.	sterling
+ster.	《略》sterling
 stere	ステール,1立方メートル
 stereo	ステロ版,鉛版(stereotype) / 『ステレオ』(立体音響再生装置)(stereo set) / =stereophonic
 stereogram	立体写真、立体画
@@ -3970,7 +3970,7 @@ steward	(大家の)執事,家令 / (組合・団体などの)支配人,取締役
 stewardess	(汽船・旅客機・列車などの)『スチュワーデス』,女給仕 / 女家令
 stewardship	stewardの職(義務) / 管理,運営
 stewed	とろ火で煮込んだ,シチューにした / 《英》(お茶が)出すぎた,苦い / 《補語にのみ用いて》《話》酔っぱらった
-stg.	sterling
+stg.	《略》sterling
 stibium	アンチモン(antimony) / 金属元素;化学記号は『Sb』
 stick	(とがったもので)…を『刺す』,突く《+『名』+『with』+『名』》 / (…に)〈とがったもの〉を『突き刺す』,突き立てる《+『名』+『in』(『into, through』)+『名』》 / (…で…に)…を『刺して留める』,刺す《+『名』+『on』+『名』+『with』+『名』》 / (のりなどで…に)…を『はる』,くっける《+『名』+『on』+『名』+『with』+『名』》 / 《話》(…に)…を置く,すえる(put)《+『名』+『on』(『in』)+『名』》 / 《受動態で》〈人・車など〉を『動けなくする』,〈仕事など〉を行き詰まらせる / 《話》〈人〉を困惑させる;〈人〉をだます,にたかる / (…に)『突き刺さる』,刺さっている《+『in』+『名』》 / 『くっついて離れない』,はりつく / 動かなくなる,立往生する / 『棒』,棒きれ,枝 / (歩行用)『ステッキ』,つえ,警棒 / 棒状(の…)《+『of』+『名』》 / (ホッケーなどで用いる)スティック / (またcontrol stick)(飛行機の)操縦かん / 《話》でくの棒 / 《話》処罰,せっかん / 《複数形で》《the~》《米》《話》都会から離れた所,へき地,田舎 / 厳しい処罰,おきゅう
 stick insect	ナナフシ(細長く木の小枝に似た昆虫)
@@ -4042,7 +4042,7 @@ stirrup	あぶみ
 stirrup cup	(昔,旅に出る前の馬上の人にすすめた)別れの杯;(一般に)別れの杯
 stitch	《C》(縫い物・外科手術などの)『一針』,(編み物の)一編み / 《C》針目,縫い目,編み目 / 《C》縫い方,編み方 / 《U》《しばしばa~》(わき腹・背などの)激痛,差し込み / 《C》《話》ごくわずか(の…)《+『of』+『名』》 / …を縫う,縫い付ける《+『up』+『名』,+『名』+『up』》 / 縫う
 stitchery	針仕事,裁縫
-stk.	stock
+stk.	《略》stock
 stoat	シロテン(特に夏期,毛色がかっ色の間のテンの呼称)
 stock	《C》《U》(…の)『在庫品』,仕入れ品,ストック《+『of』+『名』》 / 《C》《U》(…の)貯蔵,蓄え《+『of』+『名』》 / 《U》《集合的に》『家畜』 / 《U》血統,家系,家柄 / 《U》《C》(動植物の)種属 / 《U》(スープ種・ソース種などに用いる)煮出し汁 / 《U》《C》《おもに米》(株式会社の)株,株式;《C》株券,《英》国債,地方債 / 《U》原料 / 《C》《複数形で》(刑罰用の昔の)さらし台 / 《C》(銃の)台じり / 《C》(接ぎ木の)台木 / 《C》(接ぎ穂をとる)親株 / 《C》(植物の)幹,茎 / 《C》(錨(いかり)のリングの下の)横棒 / 《C》(劇場の)専属劇団[のレパートリー] / 《C》アラセイトウ(春,赤紫色の花を開く) / (商品を)〈店など〉に『仕入れる』,蓄える《+『名』〈店〉+『with』+『名』〈商品〉》 / …を『仕入れている』,貯蔵している / (家畜などを)〈農場など〉に入れる,(…を)〈川・草地など〉に放つ《+『名』〈農場など〉+『with』+『名』》 / (…を)仕入れる,蓄える《+『up with』+『名』》 / 常に仕入れてある,常置の;標準の / ありふれた,陳腐な / 在庫品を扱う
 stock company	株式会社 / 専属劇団(一定のレパートリーを専属の劇場で演じる劇団)
@@ -4346,7 +4346,7 @@ stuck	stick の過去・過去分詞 / 動かない,固定している,粘着し
 stuck-up	つんとしている,思い上がった,うぬぼれた・高慢な
 stud	《おもに米》種馬 / 《集合的に》(一群の)繁殖用動物(種馬,種牛など) / (インテリアなどに用いる)飾りびょう / カフスボタン,カラーボタン / (建物の)間柱 / (…を)…にちりばめる《+名+with+名》 / …に点在(散在)している / …に間柱をつける
 stud farm	種馬飼育場
-stud.	student
+stud.	《略》student
 studbook	(馬の)血統台帳,血統登録帳
 studding	(一つの壁の)間柱 / 間柱用材
 student	学生,生徒 / (…の)『研究者』,学者《+of+名》
@@ -4417,7 +4417,7 @@ sub	=submarine / (おもにスポーツで)=substitute / =subordinate / 《英�
 sub judice	(訴訟事件などが)審理中で,未決で
 sub marginal	限度以下の,最低基準以下の
 sub rosa	秘密に,内密に,こっそりと
-sub.	substitute / subscription / suburban
+sub.	《略》substitute / 《略》subscription / 《略》suburban
 subaltern	《英》准大尉(captain(陸軍大尉)の下) / 下級(下位)の人 / 下級の,下位の
 subatomic	亜原子の(原子より小さい電子・陽子など)
 subatomic particle	=elementary particle
@@ -4438,7 +4438,7 @@ subedit	《動》《英》(原稿などを)校閲・編集する
 subeditor	副主筆,編集次長
 subheading	(新聞などの)小見出し
 subhuman	人間以下の,(人間よりは)動物に近い / 人間に近い,類人の
-subj.	subject / subjective
+subj.	《略》subject / 《略》subjective
 subject	(思考・議論・研究などの)『主題』,問題,議題,話題《+of+名》 / 『科目』,教科,学科 / (文法で)『主語』,主部 / 臣下,家来;(特に君主国の)国民,臣民 / (批判・実験などの)対象となる人(物) / (楽曲,特にフーガの)主題 / 『支配を受ける』,従属する / 《補語にのみ用いて》《be subject to+名》(…を)『受けやすい』,(…に)かかりやすい / 《補語にのみ用いて》《be subject to+名》(…に)『頼っている』,(…を)条件とする / (…に)〈国・人など〉を『従わせる』《+名+to+名》 / 〈人・物など〉に(いやなことなどを)『受けさせる』,経験させる《+名+to+名》
 subject matter	(演説・書物・芸術などの)主題
 subjection	(…を)支配すること,(…の)征服《+of+名》 / 支配されること,服従
@@ -4506,7 +4506,7 @@ subsoil	心土,底土(地表のすぐ下にある地層)
 subsonic	亜音速の,音速以下の
 subspecies	(生物分類学上の)亜種
 subspecific	亜種の
-subst.	substantive / substantively / substitute
+subst.	《略》substantive / 《略》substantively / 《略》substitute
 substance	《U》『物質』,物 / 《U》《the~》(…の)『趣旨』,本音《+of+名》 / 《U》(スープなどの)濃さ,こく,中身[の詰まっていること] / 《U》『実質』,実 / 《U》《古》財産,資産
 substandard	標準以下の,規格はずれの / (言語が)標準語以下の(俗語,卑語などのこと)
 substantial	『かなりの』,相当の,十分満足できる / 『がんじょうな』,じょうぶな,堅い / 資産のある / (架空でなく)『実在する』,実体のある / 『実質上の』,実質的な
@@ -4583,7 +4583,7 @@ suds	(またsoapsuds)石けんの泡;石けん水 / (一般に)泡 / 《米》�
 sue	(…の件で)〈人など〉を告訴する,訴える《+名〈人〉+for+名》 / (…の件で)告訴する,訴える《+for+名》 / (…を)請う,請求する,懇願する《+for+名》
 suede,suède	スエード革(裏をけば立てた柔らかいなめし革) / スエード革まがいの織物
 suet	スエット(牛や羊の腎臓のあたりの脂肪;料理や獣脂製造に用いる)
-suf.,suff.	suffix
+suf.,suff.	《略》suffix
 suffer	(…に)『苦しむ』,悩む,心を痛める《+for+名》,(…で)苦しむ《+from+名》 / 〈物事が〉(…のために)損害を受ける,傷つく《+from+名》 / 《suffer from+名》〈人が〉(一時的な病気に)かかる,わずらわされる / 〈苦痛・悲しみなど〉を『受ける』,〈損害など〉を被る / 《suffer+名+to do》《古》(…することを)〈人〉に許す / 《否定文で》…を『がまんする』
 sufferable	がまんできる,耐えられる / かなりよい,まあまあの
 sufferance	黙認,容認 / 許容,忍耐力
@@ -4762,7 +4762,7 @@ superintendent	(仕事・施設・組織などの)監督者,長官,所長《+of+
 superior	(程度・質が)『普通(平均)以上に優れた』,優秀な / (地位・階級などが)『上位の』,上級の,目上の / (数量的に)勝る,優勢な / (言動が)偉ぶった,高慢な / 《補語にのみ用いて》(…に)屈しない,動じない《+to+名》 / 《名詞の前にのみ用いて》(動・植物の器官や部分が)上位の,上についている / (地位・階級などが)『上位の人』,上役,上司,先輩 / 『いっそう優れた人』 / 《しばしば S-》修道院長
 superiority	『優越』,優位,優勢 / 高慢;超然
 superiority complex	優越複合(精神分析の用語で,無意識に抱く優越感)
-superl.	superlative
+superl.	《略》superlative
 superlative	(程度・質が)最高の,この上ない / (形容詞・副詞の)最上級の / 《C》最高の人(物),典型 / 《U》《the ~》(形容詞・副詞の)最上級
 superlatively	最上に,最高に
 superman	(物語の)超人,スーパーマン / 《話》超人間的な力を持つ人
@@ -4791,7 +4791,7 @@ supervision	(…の)監督,管理,指揮《+of+名》
 supervisor	監督者,管理人
 supervisory	監督[者]の,管理[者]の
 supine	あおむけに寝た / 怠惰な,無精な
-supp.	supplement / supplementary
+supp.	《略》supplement / 《略》supplementary
 supper	『夕食』(一般に一日の最後にとる食事);(夜遅くとる)夜食,軽食 / 夕食のでる社交的集会,夕食会
 supperless	夕食抜きの
 supplant	…に取って代わる,…の地位を奪う
@@ -4833,8 +4833,8 @@ supranational	超国家的な
 supremacist	至上主義者(特定集団の優秀性を信じる人)
 supremacy	最高,至上 / 主権;支配権,覇権
 supreme	『最高位(権威)の』 / (程度・質が)『最高の』,最大の / できる限りの
-supt.	superintendent
-supvr.	supervisor
+supt.	《略》superintendent
+supvr.	《略》supervisor
 surcharge	追加料金,積み増し金 / (荷物などの)積み過ぎ / (郵便物に印刷された切手の)訂正金額 / 〈人〉に(…の)不足額を払わせる《+名〈人〉+on+名》 / 〈荷物〉を積み過ぎる(overload) / …に訂正金額を印刷する
 surcingle	(馬の)上腹帯 / (法衣)帯
 surcoat	(中世騎士のよろいの上に着る)陣羽織
@@ -4889,7 +4889,7 @@ surrounding	『囲む』,周囲の,付近の
 surroundings	(人を取り巻く自然の)『環境』
 surtax	所得税,付加税
 surtout	(フロックコート型の)男子用外とう;婦人用フード付きマント,シュルトウ / 部分的に他の紋章と重なる
-surv.	survey / surveying / surveyor
+surv.	《略》survey / 《略》surveying / 《略》surveyor
 surveillance	(特に容疑者・囚人などの)監視,見張り / 監督,指揮
 survey	(全体的に)〈景色など〉を『見渡す』,〈情勢など〉を『概観する』 / (状態・価値などを確かめるため詳細に)…を『調査する』,検分する / 〈土地〉を『測量する』 / 土地を測量する / 《C》《U》(…の)(詳細な)『調査』,検分《+of+名》 / 《C》(…を)『見渡すこと』,(…の)概観《+of+名》 / 《C》《U》(土地の)測量 / 《C》測量図
 surveying	測量;測量学;測量の職員
@@ -4924,9 +4924,9 @@ suttee	《U》妻の殉死(昔インドで未亡人が夫の火葬の火の上�
 suture	《U》(傷口などの)縫合 / 《C》縫合糸;(傷口などの)縫い目
 suzerain	(封建時代の)領主 / 宗主国(他国の外交に対して支配権を持つが,内政は許す)
 suzerainty	宗主権;領主の地位(権力)
-svc.,svce.	service
+svc.,svce.	《略》service
 svelte	(特に女性が)ほっそりと美しい
-svgs.	savings
+svgs.	《略》savings
 swab	棒ぞうきん,モップ / (治療用・塗布用の)消毒綿;綿棒(耳かきなど) / …をモップで掃除する / (薬などを)…に綿棒で塗る
 swaddle	…を包帯で巻く / (昔の風習で)〈赤ん坊〉を細長い布で包む / 細長い布;包帯
 swaddling clothes	昔,新生児を包んだ細長い布
@@ -5081,7 +5081,7 @@ sybaritic	ぜいたく(快楽)にふける,遊蕩好きの
 sycamore	《C》《英》カエデの一種;《米》アメリカスズカケノキ;(中近東産の)イチジクの一種 / 《U》その木材(固く良質)
 sycophant	おべっかをいう人,へつらう人
 sycophantic	おべっか使いの,ごますりの
-syll.	syllable / syllabus
+syll.	《略》syllable / 《略》syllabus
 syllabary	音節[文字]表(日本語の五十音図など)
 syllabi	syllabus の複数形
 syllabic	音節の(に関する);音節から成る / 音節主音の(母音の助けを借りずに音節を形成する子音) / 音節主音(母音と音節主音の子音)
@@ -5096,7 +5096,7 @@ syllogistic	三段論法の;演繹(えんえき)的な
 sylph	空気の精 / ほっそりした美しい女
 sylphlike	空気の精のような,ほっそりして優美な
 sylvan	(またsilvan)《おもに文》森の,森の中の;森のある
-sym.	symbol / symmetrical / symphony
+sym.	《略》symbol / 《略》symmetrical / 《略》symphony
 symbiosis	共生(2種の異なる生物が相互に利益を得て生活すること)
 symbiotic	(生物が)共生の
 symbol	(…の)『象徴』,シンボル《+of+名》 / (化学・数学・音楽などに用いられる)(…を表す)『記号』,符号《+for+名》
@@ -5119,7 +5119,7 @@ symphony orchestra	交響楽団
 symposium	シンポジウム(ある特定の問題について何人かがいろいろな角度から意見を述べあう討論会) / (ある問題に関する諸家の)評論(論文)集
 symptom	(病気の)徴候,症状《+of+名》 / (一般)に(…の)徴候,きざし,印《+of+名》
 symptomatic	徴候となる;(…の)前兆となる,(…を)示す《+of+名》
-syn.	synonym / synonymous / synonymy
+syn.	《略》synonym / 《略》synonymous / 《略》synonymy
 synagogal	ユダヤ教会堂の;ユダヤ教徒の集会に関する
 synagogue	ユダヤ教の礼拝堂 / 《the ~》ユダヤ教徒の集会
 synapse	シナプス(神経細胞の連接部)
@@ -5133,7 +5133,7 @@ synchrotron	シンクロトロン(電子加速装置)
 syncopate	(音楽で)…に切分音をおく / 〈語中の音〉を消失させて音節を減らす(例えば overをo'erとするなど)
 syncopation	(音楽の)切分音,シンコペーション(普通は弱い拍子にアクセントをつけてリズムを変えること) / (文法で)語の中略
 syncope	語中音消失(never→ne'erのように語中の音が消えて短縮されること) / (脳貧血などによる)失神,気絶 / (音楽で)切分,区分法
-synd.	syndicate / syndicated
+synd.	《略》syndicate / 《略》syndicated
 syndic	(法人・大学などの)理事,評議員 / 地方行政長官 / ケンブリッジ大学の特別評議員
 syndicalism	サンディカリズム(労働組合が生産と分配の手段を握るべきだとする理論)
 syndicalist	サンディカリズム主義者 / サンディカリズム主義の
@@ -5163,7 +5163,7 @@ syringe	注射器 / 洗浄器,かん腸器,スポイト / 〈液〉を注射す�
 syrinx	牧羊神パンの笛 / 鳴管(鳥の発声器官)
 syrup	シロップ(砂糖や果汁を煮詰めて作る甘い汁) / (薬用の)シロップ剤
 syrupy	シロップの;シロップのような / (音楽などが)甘ったるい
-syst.	system
+syst.	《略》system
 system	《C》(関連した部分から成る)『体系』,系統,組織[網],装置 / 《C》(教育・政治などの)『制度』,機構;《the~》体制 / 《C》(思想・学問などの)『体系』,学説 / 《C》(…の)『方法』,方式,やり方《+of doing》 / 《U》正しい方針(筋道,順序) / 《U》《the~》(身体の)組織,系統 / 《U》《the~,one's~》身体,全身
 systematic,systematical	『系統だった』,組織的な;計画的な,故意の / 規則正しい,きちょうめんな
 systematically	系統的に,体系的に,組織的に
