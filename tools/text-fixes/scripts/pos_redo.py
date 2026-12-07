@@ -127,13 +127,9 @@ def load_decisions():
     return result
 
 
-def is_open(decision, answer_time=None):
-    """採否が決まっていない (記録がない、保留、まだ出させ直していない再試行) なら True。"""
-    if decision is None or decision["choice"] == "保留":
-        return True
-    if decision["choice"] == "再試行":
-        return answer_time is None or answer_time <= decision["time"]
-    return False
+def awaiting(decision, answer_time):
+    """再試行にした区分で、その後の答えがまだないなら True。"""
+    return decision["choice"] == "再試行" and (answer_time is None or answer_time <= decision["time"])
 
 
 def normalize_symbol(sym):
@@ -211,7 +207,7 @@ def tag_main(args):
             if d is None:
                 if ans and not args.redo:
                     continue  # 答え済み
-            elif d["choice"] == "再試行" and is_open(d, ans[1] if ans else None):
+            elif awaiting(d, ans[1] if ans else None):
                 retries.setdefault(word, []).append((i, d["value"] or "-", d["reason"]))
             else:
                 continue  # 決まった区分と保留
@@ -266,11 +262,12 @@ def compare_main(args):
                 stats["答えが揃わない"] += 1
                 continue
             d = decisions.get(key)
-            if d and d["choice"] == "再試行" and is_open(d, min(ra[1], rb[1])):
-                stats["再試行の答え待ち"] += 1
-                continue
-            if not is_open(d, max(ra[1], rb[1])) or (d and d["choice"] == "保留"):
-                stats["採否の記録あり"] += 1
+            if d and d["choice"] == "再試行":
+                if awaiting(d, min(ra[1], rb[1])):
+                    stats["再試行の答え待ち"] += 1
+                    continue
+            elif d:
+                stats["採否の記録あり"] += 1  # 決まった区分と保留
                 continue
             same = "同" if ra[0] == rb[0] else "違"
             stats[same] += 1
