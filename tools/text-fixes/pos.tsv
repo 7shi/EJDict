@@ -124,7 +124,7 @@ Albania	名
 Albanian	形	C	U
 Albany	名
 Albion	名
-Aleut	名	名
+Aleut	C	名
 Aleutian	形	-
 Aleutian Islands	名
 Alexander the Great	名
@@ -198,7 +198,7 @@ Anglophilia	名
 Anglophobe	名
 Anglophobia	名
 Angola	名
-Angora	名	名	名	U	名	-
+Angora	C	C	C	U	名	-
 Angus	名
 Ankara	名
 Anne	名
@@ -639,7 +639,7 @@ acorn squash	名
 acoustic	形	形
 acoustics	名	名
 acquaint	他
-acquaintance	C	名
+acquaintance	C	U
 acquaintanceship	-
 acquiesce	自
 acquiescence	名
@@ -846,7 +846,7 @@ advance	他	他	他	他	他	自	自	自	自	自	U,C	U	U,C	U,C	C	名	形	形
 advanced	形	形	形	形
 advancement	U,C	U	U
 advancer	名
-advantage	C	U	名	他
+advantage	C	U	C	他
 advantageous	形
 advantageously	副
 advent	名	名
@@ -1822,7 +1822,7 @@ antisepsis	名
 antiseptic	形	名
 antiserum	名
 antisocial	形	形	形
-antithesis	U	C	名
+antithesis	U	C	U
 antithetic,antithetical	形	形
 antitoxin	C	U
 antitrades	名
@@ -2145,7 +2145,7 @@ arithmetic series	名
 arithmetical	形
 arithmetician	名
 ark	U	名
-arm	名	名	C	C	名	他	他	自	自
+arm	名	名	C	C	C	他	他	自	自
 arm ring	名
 armada	C	名
 armadillo	名
@@ -4083,7 +4083,7 @@ biplane	名
 bipolar	形	形
 biracial	形
 biracialism	名
-birch	C	U	名	他
+birch	C	U	C	他
 bird	名	名	-	名	名	形
 bird of paradise	名
 bird of passage	名
@@ -5425,7 +5425,7 @@ buttercup	名
 butterfat	名
 butterfingers	名	名
 butterfish	名
-butterfly	C	名
+butterfly	C	U
 buttermilk	名
 butternut	名
 butterscotch	名
@@ -5816,7 +5816,7 @@ cabinet	名	名	名	名
 cabinetmaker	名
 cabinetmaking	名	名
 cabinetwork	名	名
-cable	C,U	C,U	名	他	他	他
+cable	C,U	C,U	C	他	他	他
 cable TV	名
 cable car	名
 cable length,cable's length	名
@@ -6029,7 +6029,7 @@ canalization,canalisation	名	名	名
 canalize,canalise	他
 canape,canapé	名
 canard	名
-canary	C	名	名	形
+canary	C	U	U	形
 canary wine	-
 canary yellow	-
 canasta	名
@@ -6243,7 +6243,7 @@ cardamom	名
 cardboard	名
 cardiac	形
 cardigan	名
-cardinal	形	形	C	U	C	名
+cardinal	形	形	C	U	C	C
 cardinal flower	名
 cardinal number	名
 cardinal point	名
@@ -6291,7 +6291,7 @@ carnage	名
 carnal	形
 carnation	C	U	形
 carnelian	名
-carnival	U	C	名
+carnival	U	C	C
 carnivore	C	名
 carnivorous	形
 carny	名	-
@@ -6670,7 +6670,7 @@ cephalic index	名
 ceramic	形
 ceramics	名	名
 ceramist	名
-cereal	C	名	C	形
+cereal	C	U,C	C	形
 cerebellum	名
 cerebral	形	形
 cerebral cortex	名
@@ -6770,7 +6770,7 @@ chambermaid	名
 chambray	名
 chameleon	名	名
 chamfer	他	名
-chamois	C	名
+chamois	C	U,C
 chamomile	-
 champ	他	他	自	自	名
 champagne	名	名
@@ -6834,7 +6834,7 @@ characterless	形
 charactery	名
 charades	名
 charbroil	他	自
-charcoal	U	名
+charcoal	U	C
 charcoal burner	名	名
 chard	C	U
 charge	C	U	C	C	U,C	C	C	他	他	他	他	他	他	自	自	自
@@ -7470,7 +7470,7 @@ clear	形	形	形	形	形	形	形	形	形	形	形	副	副	副	他	他	他	他	�
 clear out	名
 clear-cut	形	形
 clear-sighted	形	形
-clearance	U,C	U,C	名	U,C	U,C	U,C
+clearance	U,C	U,C	C	U,C	U,C	U,C
 clearance sale	-
 clearheaded	形
 clearing	名
@@ -7784,7 +7784,7 @@ coddle	他	他
 code	名	名	名	他
 codeine	名
 codex	名
-codfish	名	U
+codfish	C	U
 codger	名
 codicil	名
 codification	名
@@ -7899,7 +7899,7 @@ coleslaw	名
 coleus	名
 colic	名
 colicky	形
-coliseum	名	-
+coliseum	C	-
 colitis	名
 coll.	-	-	-	-
 collaborate	自	自
@@ -8162,7 +8162,7 @@ communication	U	U,C	C	U,C	U
 communication cord	名
 communication satellite	名
 communicative	形	形
-communion	U	U	C	名
+communion	U	U	C	U
 communique,communiqué	名
 communism	名
 communist	名	名	形
@@ -8276,7 +8276,7 @@ composed	形
 composer	名
 composing stick	名
 composite	形	形	名	名
-composition	U	U	C,U	U	名	U
+composition	U	U	C,U	U	C	U
 compositor	名
 compost	C	名	他	他
 composure	名
@@ -8417,7 +8417,7 @@ condo	-
 condole	自
 condolence	名
 condom	名
-condominium	U,C	名
+condominium	U,C	C
 condone	他
 condor	名
 conduce	自
@@ -8463,7 +8463,7 @@ confidently	副
 confiding	形
 configuration	名
 confine	他	他	他	名
-confinement	U	名
+confinement	U	C,U
 confirm	他	他	他	他	他
 confirmation	名	名
 confirmed	形	形	形
@@ -8957,7 +8957,7 @@ coral	U	C	U	形	形
 coral reef	名
 coral snake	名
 corbel	名	名
-cord	U,C	U,C	C,U	名	C	C	他
+cord	U,C	U,C	C,U	C	C	C	他
 cordage	名	名
 cordial	形	形	C,U	U
 cordiality	U	C
@@ -9261,7 +9261,7 @@ courier	名	名
 course	C	名	C	C	C	C	他	自	自
 courser	C	名
 coursing	名
-court	名	C	C	C,U	C,U	名	U	他	他	他	自
+court	C	C	C	C,U	C,U	名	U	他	他	他	自
 court card	名
 court of chancery	-
 court of inquiry	名
@@ -9500,7 +9500,7 @@ creosote	名
 crepe paper	名
 crepe rubber	名
 crepe suzette	名
-crepe,crêpe	U	名
+crepe,crêpe	U	C,U
 crept	自
 crepuscular	形	形
 cres.	-
@@ -13758,7 +13758,7 @@ even number	名
 even-tempered	形
 evenhanded	形
 evening	名	名	名	形
-evening dress	名	U
+evening dress	C	U
 evening paper	名
 evening prayer	-
 evening primrose	名
@@ -13939,7 +13939,7 @@ exertion	U,C	U,C
 exeunt	自
 exhalation	名	名
 exhale	他	他	自	自
-exhaust	他	他	他	他	他	U	名	名
+exhaust	他	他	他	他	他	U	U	C
 exhausted	形	形
 exhaustion	名	名
 exhaustive	形
@@ -14889,7 +14889,7 @@ fig	名	名
 fig leaf	名	名
 fig tree	名
 fig.	名
-fight	自	他	他	他	他	他	C	C	名	C	C
+fight	自	他	他	他	他	他	C	C	U	C	C
 fighter	名	名	名
 fighter pilot	名
 fighting	名	形	名	形
@@ -16035,7 +16035,7 @@ freeze-dry	他
 freezer	名
 freezing	形	他	形	副
 freezing point	名
-freight	U	U	U	名	他	他
+freight	U	U	U	C	他	他
 freight car	名
 freight train	名
 freighter	名	名
@@ -18162,7 +18162,7 @@ halves	名
 ham	U,C	C	C	C	C	他	自
 ham-fisted	形
 hamadryad	名	名	名
-hamburger	U	名	C
+hamburger	U	C	C
 hamlet	名
 hammer	名	名	名	名	他	他	他	他	自
 hammer and sickle	名
@@ -19712,7 +19712,7 @@ India	名
 India ink	名
 India paper	名
 India rubber	-	C
-Indian	形	形	C	名	U
+Indian	形	形	C	C	U
 Indian Ocean	名
 Indian club	名
 Indian corn	-
@@ -20533,7 +20533,7 @@ induction coil	名
 inductive	形	形
 indue	-
 indulge	他	他	自
-indulgence	U	U,C	C	名
+indulgence	U	U,C	C	U
 indulgent	形
 indurate	他	他	他	自	形
 industrial	形	形	形
@@ -21584,7 +21584,7 @@ jab	他	他	自	名
 jabber	自	他	名
 jabberer	名
 jacaranda	名
-jack	C	C	C	名	名	名	C	C	U	他
+jack	C	C	C	名	C	名	C	C	U	他
 jack-in-the-box	名
 jack-in-the-pulpit	名
 jack-o'-lantern	-	名
@@ -22070,7 +22070,7 @@ kibbutz	名
 kibitzer	名
 kibosh	名
 kick	他	他	自	自	自	自	C	C	U	U,C	C,U	名
-kick-start	U	名
+kick-start	U	C
 kickback	名	名
 kicker	名
 kickoff	名	名
@@ -22341,7 +22341,7 @@ Lansing	名
 Laos	名
 Laotse,Laotsze	名
 Lapland	名
-Lapp	名	名
+Lapp	C	U
 Las Vegas	名
 Last Judgment	名
 Last Supper	名
@@ -22578,7 +22578,7 @@ lampshade	名
 lanai	名
 lance	名	名	名	-	他	他	他
 lance corporal	名	名
-lancer	名	名
+lancer	C	名
 lancet	名
 land	U	U	C	C	名	U,C	自	自	自	自	自	他	他	他	他	他
 land breeze	名
@@ -22866,7 +22866,7 @@ least common denominator	名
 least common multiple	名
 leastways	-
 leastwise	副
-leather	U	名	他
+leather	U	C	他
 leatherette	名
 leathern	形	形
 leatherneck	名
@@ -24322,7 +24322,7 @@ maidenhead	C	名
 maidenhood	名	名
 maidenly	形	形
 maidservant	名
-mail	名	他	U	名	名	他
+mail	名	他	U	名	U	他
 mail order	名
 mail slot	名
 mail-order	形
@@ -24378,7 +24378,7 @@ make-do	-
 make-work	名
 maker	C	名	名
 makeshift	名	形
-makeup,make-up	U,C	C	C	C	名
+makeup,make-up	U,C	C	C	C	C
 making	U	U	名
 malachite	名
 maladapted	形
@@ -24473,7 +24473,7 @@ managing	形
 manana	名
 manatee	名
 mandamus	名
-mandarin	C	U	名
+mandarin	C	U	C
 mandarin duck	名
 mandatary	-	名
 mandate	C	C	名	U	他
@@ -24550,7 +24550,7 @@ mansion	名	名	名
 manslaughter	名	名
 manslayer	名
 mansuetude	名
-manta	名	名
+manta	名	C
 mantel	-
 mantelet	名
 mantelpiece	名
@@ -25503,7 +25503,7 @@ minor planet	-
 minor scale	名
 minor suit	名
 minor third	名
-minority	C	名	U
+minority	C	C	U
 minority government	名
 minority leader	名
 minster	名	名
@@ -26664,7 +26664,7 @@ naturally	副	副	副	副
 nature	U	C,U	C
 naturism	名	名
 naturopathy	名
-naught	U	名
+naught	U	C,U
 naughtily	副
 naughtiness	名
 naughty	形	形
@@ -26887,7 +26887,7 @@ newsgirl	名
 newsletter	名
 newsman	名	名
 newsmonger	名
-newspaper	名	C	U
+newspaper	C	C	U
 newspaperman	名	名
 newspaperwoman	名
 newsprint	名
@@ -27805,7 +27805,7 @@ olfactory	形	名
 oligarchic,oligarchical	形
 oligarchy	U	C	名
 olio	U	C
-olive	C	C	名	形
+olive	C	C	U	形
 olive branch	名	名
 olive crown	名
 olive drab	名	U	名
@@ -28462,7 +28462,7 @@ oxbow	名	名
 oxcart	名
 oxen	名
 oxeye daisy	名
-oxford	名	名
+oxford	C	U
 oxidant	名
 oxidation	名
 oxide	名
@@ -28645,8 +28645,8 @@ Poe	名
 Pol.	-	-
 Polack	名
 Poland	名
-Polaris	名	C
-Polaroid	名	U
+Polaris	U	C
+Polaroid	C	U
 Pole	名
 Polish	形	名
 Politburo,Politbureau	名
@@ -28699,7 +28699,7 @@ Prussian	形	C
 Prussian blue	名
 Ps.,Psa.	-
 Psalms	名
-Psalter	-	名
+Psalter	-	C
 Psyche	名	名
 Pt	名
 Ptolemaic system	名
@@ -28778,7 +28778,7 @@ paddlefish	名
 paddlewheel	名
 paddling pool	名
 paddock	名	名
-paddy	U	名	名
+paddy	U	C	名
 padlock	名	他
 padre	名	名
 paean	名
@@ -28968,7 +28968,7 @@ pappy	-
 paprika	名
 papule	名
 papyrus	C	U,C	名
-par	U	名	U	C	形	形	他
+par	U	U	U	C	形	形	他
 par avion	副
 par excellence	副	形
 par value	名	名
@@ -29360,7 +29360,7 @@ peal	名	名	名	他	自
 peanut	名	名	名
 peanut butter	名
 pear	名
-pearl	C	C	C	-	名	形	形	他
+pearl	C	C	C	-	U	形	形	他
 pearl barley	名
 pearl diver	名
 pearl fishery	名
@@ -30160,7 +30160,7 @@ pinched	形
 pinchers	-
 pinchpenny	-
 pincushion	名
-pine	名	U	自	自
+pine	C	U	自	自
 pine marten	名
 pineal	形
 pineal body	名
@@ -30234,7 +30234,7 @@ pismire	名
 piss	自	他	-
 pissed	形
 pissed off	形
-pistachio	C	名	名	形
+pistachio	C	C	U	形
 pistil	名
 pistol	名
 pistol-whip	他
@@ -30652,7 +30652,7 @@ politics	名	名	名	名
 polity	U	C	U
 polka	名
 polka dot	名	名
-poll	U	名	名	C	名	名	他	他	他	他	他	自
+poll	U	名	名	C	C	名	他	他	他	他	他	自
 poll tax	名
 pollack	名
 pollard	名	名	他	他
@@ -30921,7 +30921,7 @@ postulate	他	名
 posture	U	C	自	自
 postwar	形
 posy	名	名
-pot	C	名	C	C	U	C	U	C	U	-	他	他	他	他
+pot	C	C	C	C	U	C	U	C	U	-	他	他	他	他
 pot cheese	名
 pot roast	名	名
 pot-roast	他
@@ -30934,7 +30934,7 @@ potassium cyanide	名
 potassium hydroxide	名
 potassium nitrate	名
 potation	U	名	C
-potato	C,U	名	C,U
+potato	C,U	C	C,U
 potato beetle	名
 potato chip	名
 potato crisp	-
@@ -32410,7 +32410,7 @@ quorum	名
 quot.	-
 quota	名
 quotable	形
-quotation	U	名	C
+quotation	U	C	C
 quotation mark	名
 quote	他	他	他	他	自	自	名	-	-
 quoth	他
@@ -33119,7 +33119,7 @@ reconsider	他
 reconstitute	他
 reconstruct	他	他
 reconstruction	U	C	名
-record	C	C	C	C	名	形	他	他	他	他
+record	C	C	C	C	C	形	他	他	他	他
 record library	名
 record player	名
 record-breaking	形
@@ -33428,7 +33428,7 @@ rel.	-	-	-	-	-
 relapse	自	自	名	名
 relate	他	他	自	自
 related	形
-relation	名	U	C	名	U
+relation	U	U	C	名	U
 relational	形	形	形
 relationship	-	名
 relative	形	形	形	形	名	名
@@ -34049,7 +34049,7 @@ riff	名
 riffraff	名	名
 rifle	名	名	他	他	他
 rifle range	C
-rifle shot	C	名
+rifle shot	C	U
 rifleman	名
 rifling	名	名
 rift	名	名	自
@@ -34439,7 +34439,7 @@ rpt.	-	-
 rt.	-
 rte	-
 rub	他	他	他	他	他	自	名	名	名
-rubber	名	名	C	C	C	C	形	名	名
+rubber	U	名	C	C	C	C	形	名	名
 rubber band	名
 rubber sheath	名
 rubber tree	名
@@ -34819,7 +34819,7 @@ Spanish American	名	名	形	形
 Spanish American War	名
 Spanish Armada	名
 Spanish Main	名	名
-Spanish fly	名	名
+Spanish fly	C	U
 Spanish moss	名
 Sparta	名
 Spartan	形	形	名	名
@@ -34972,7 +34972,7 @@ safecracker	名
 safeguard	名	他
 safekeeping	名
 safely	副	副
-safety	U	名	C
+safety	U	U	C
 safety belt	-	名
 safety curtain	名
 safety first	名
@@ -35345,7 +35345,7 @@ scatter rug	名
 scatterbrain	名
 scatterbrained	形
 scattered	形
-scattering	U,C	名
+scattering	U,C	C
 scattersite housing	名
 scatty	形
 scavenge	他	他	自	自
@@ -35799,7 +35799,7 @@ seep	自
 seepage	名	名
 seer	名
 seersucker	名
-seesaw	名	U	自
+seesaw	C	U	自
 seethe	自	自
 segment	名	名	他	自
 segmentation	名
@@ -36151,7 +36151,7 @@ setter	名	名
 setting	C	C	C	C	U,C	C	U	C
 settle	他	他	他	他	他	他	他	他	他	自	自	自	自	名
 settled	形	形	形
-settlement	U,C	名	U	C	U	名
+settlement	U,C	名	U	C	U	C
 settler	名
 settlings	名
 setup	名	名
@@ -36617,7 +36617,7 @@ shut	他	他	他	自
 shut-in	形	名
 shutdown	名
 shuteye	名
-shutout	名	C
+shutout	U	C
 shutter	名	名	他	他
 shutterbug	名
 shuttle	名	名	名	他	自
@@ -37868,7 +37868,7 @@ specific	形	C
 specific gravity	名
 specific heat	名
 specifically	副	副	副
-specification	U	U	名
+specification	U	U	C
 specificity	名
 specify	他	他
 specimen	名	名	名
@@ -40277,7 +40277,7 @@ telethon	名
 teletype	名	他
 teletypewriter	名
 televise	他	自
-television	U	名	U
+television	U	C	U
 televisual	形
 telex	U	C	他
 telfer,telpher	-	名
@@ -40827,7 +40827,7 @@ tillage	名	名
 tiller	名	名
 tilt	他	他	自	自	自	自	名	名	名
 tilt-top table	名
-timber	名	U	C	U	他	間
+timber	U	U	C	U	他	間
 timber hitch	名
 timbered	形	形
 timberland	名
@@ -41333,7 +41333,7 @@ trajectory	名
 tram	-	C
 tramline	名	名
 trammel	名	名	他
-tramp	自	自	自	他	他	U	C	C	名	C
+tramp	自	自	自	他	他	U	C	C	C	C
 trample	他	他	名
 trampoline	名
 trance	名	名	名
@@ -41401,7 +41401,7 @@ translucency	-
 translucent	形
 transmigrate	自
 transmigration	名
-transmission	名	C	C
+transmission	U	C	C
 transmit	他	他	他
 transmittal	-
 transmitter	名	名	名
@@ -41927,7 +41927,7 @@ twelve-tone	形
 twelvemonth	名
 twentieth	形	形	名
 twenty	C	U	U	C	名	形	形
-twenty-one	C,U	名
+twenty-one	C,U	U
 twenty-twenty	形
 twerp	名
 twice	副	副
@@ -41973,7 +41973,7 @@ two-way	形	形
 twofaced	形	形
 twofer	名
 twofold	形	副
-twopence	U	名
+twopence	U	C
 twopenny	形	形
 twosome	名	名
 twp.	-
@@ -43015,7 +43015,7 @@ Valhalla	名
 Van Allen belt	名
 Van Gogh	名
 Vancouver	名	名
-Vandyke	名	名
+Vandyke	名	C
 Vaseline	名
 Vatican	名	名
 Vatican City	名
@@ -43153,7 +43153,7 @@ vandalism	名
 vandalize,vandalise	他
 vane	-	名
 vanguard	C	-
-vanilla	C	名	U
+vanilla	C	C	U
 vanish	自	自
 vanishing cream	名
 vanishing point	名	名
@@ -43182,7 +43182,7 @@ varicose	形
 varied	形	形
 variegated	形
 variegation	名
-variety	U	U	C	C	名
+variety	U	U	C	C	U
 variety meat	名
 variety store	名
 variform	形
@@ -43388,7 +43388,7 @@ vetch	名
 veteran	名	名	名	名	形	形	形
 veterinarian	名
 veterinary	形	-
-veto	U	名	C	他	他
+veto	U	U	C	他	他
 vetoer	名
 vex	他
 vexation	U	C
@@ -44672,7 +44672,7 @@ willing	形	形	形
 willingly	副
 willingness	名
 williwaw	名
-willow	名	U	C
+willow	C	U	C
 willow pattern	名
 willowy	形	形
 willpower	名

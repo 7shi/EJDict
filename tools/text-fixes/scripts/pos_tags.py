@@ -10,7 +10,8 @@ pos.py data が書き出した pos.tsv を入力にして、次の順に直す�
      それ以外の値 (名など) はタグの誤りとして値を残し、報告する
   3. 《U》《C》: 区分の先頭に並ぶ《…》の中の《U》《C》で、値が 名 か `-` の区分を U・C にする。
      両方あるものは src/ の順のまま U,C・C,U とし、《C》《C》のような重なりは 1 つにする。
-     値が名詞でない区分はタグの誤りとして値を残し、報告する
+     値が名詞でない区分はタグの誤りとして値を残し、報告する。先頭に《U》《C》がなく、先頭の (…) の
+     直後に《U》《C》がある区分 (「(またAleutian)《C》…」) も同じに扱う (AFTER_PAREN)
   4. 略語: 略語は、意味を示す区分には品詞を付け、元の語を参照させるだけの区分 (英語の展開だけ) には
      付けない (人の方針)。値が 略 の区分のうち、展開が名詞と機械的に分かるもの (ABBR_NOUNS) を 名 にする。
      残りの 略 は LLM で品詞を調べる
@@ -72,6 +73,9 @@ NOTE_ONLY = re.compile(r"(\s*《[^《》]*》)+\s*")
 
 LEAD = re.compile(r"\s*《([^《》]*)》")
 
+# 区分の先頭のタグの並びと (…) の後に続くタグの並びの位置
+AFTER_PAREN = re.compile(r"(\s*《[^《》]*》)*\s*\([^()]*\)")
+
 
 def lead_tags(sense):
     """区分の先頭に並ぶ《…》の中身のリスト。"""
@@ -122,6 +126,8 @@ def update(word, senses, values, stats, report):
             elif value != tag:
                 new = tag
         count = count_value(tags)
+        if not count and (m := AFTER_PAREN.match(sense)):
+            count = count_value(lead_tags(sense[m.end():]))
         if count:
             if new in NOUN_VALUES:
                 new = count
