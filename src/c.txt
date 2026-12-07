@@ -182,7 +182,7 @@ Chinese ink	墨[汁]
 Chinese lantern	ちょうちん
 Chinese mushroom	シイタケ
 Chinese puzzle	中国の難しい判じ物 / (一般に)難しいパズル,難問
-Chink	《軽蔑して》中国人(差別的表現として使われる)
+Chink	《差別表現》《軽蔑して》中国人(差別的表現として使われる)
 Chinook	チヌーク(アメリカ北西海岸に吹く暖かい湿った風;またはロッキー山脈の東側に吹く暖かいそよ風)
 Chippendale	(優雅な)チッペンデール風家具[18世紀英国の家具師の名より] / (家具が)チッペンデール様式の;優雅な
 Chopin	ショパン(『Frederic François~』;1810?‐49;ポーランドの作曲家・ピアニスト)
@@ -3417,7 +3417,7 @@ coolie,cooly	(中国の)苦力(クーリー),最下級労働者
 cooling-off period	(労働争議などの)冷却期間
 coolly	涼しく,冷たく / 冷静に,冷淡に,よそよそしく
 coolness	涼しさ,冷たさ / 冷静,沈着 / 冷淡,よそよそしさ
-coon	《話》アライグマ(raccoon) / 《俗》《軽蔑、侮蔑的》黒人
+coon	《話》アライグマ(raccoon) / 《差別表現》《俗》《軽蔑、侮蔑的》黒人
 coon's age	長い間
 coonhound	クーンハウンド(アライグマ猟用に改良された猟犬)
 coonskin	《U》アライグマの毛皮 / 《C》アライグマの毛皮製品

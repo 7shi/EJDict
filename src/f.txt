@@ -122,7 +122,7 @@ Fris.	Frisian
 Frisbee	フリスビー(プラスチックの軽い円盤を向き合って投げ合うゲーム;その円盤)
 Frisian	フリージアン種の乳牛(《米》Holstein)
 Frisian Islands	フリジア諸島(オランダ・西ドイツ・デンマーク沿岸の列島)
-Frog,Froggy	《C》カエル / 《俗》《軽蔑》フランス人
+Frog,Froggy	《C》カエル / 《差別表現》《俗》《軽蔑》フランス人
 Fuehrer,Fuhrer	=Fuhrer,Fuehrer / 《der~》ナチスドイツの総統(Hitlerの称号) / 指導者
 Furies	(ギリシア神話で)3人姉妹の復しゅうの女神
 f-number	エフナンバー(レンズの直径と焦点距離の比率で数値の小さいほど明るい)

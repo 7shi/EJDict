@@ -1186,7 +1186,7 @@ mental hospital	精神病院
 mental illness	精神病
 mental patient	精神病患者
 mental reservation	心中留保(口に出したりせずに心の中にしまっておくこと)
-mental retardation	(差別的で使用が推奨されない知的障害を指す表現)
+mental retardation	《差別表現》(差別的で使用が推奨されない知的障害を指す表現)
 mentalist	=mind reader
 mentality	《U》精神力,知力 / 《U》思考,考え方;性格
 mentally	精神的に,知能に関して / 頭の中で,頭を使って
