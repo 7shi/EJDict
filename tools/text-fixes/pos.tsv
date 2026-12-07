@@ -1080,7 +1080,7 @@ aileron	名
 ailment	名
 aim	他	他	自	自	U	C,U
 aimless	形
-ain't	縮	縮	縮
+ain't	助	助	助
 air	U	名	C	C	C	名	他	他	他
 air cavalry	名
 air chief marshal	名
@@ -2111,7 +2111,7 @@ are	自	名
 area	U,C	C	C	C
 area code	名
 areaway	名	名
-aren't	縮	縮
+aren't	助	助
 arena	名	名	名
 arena theater	名
 arete,arête	名
@@ -6021,7 +6021,7 @@ campus	名	名
 campy	形
 camshaft	名
 can	助	助	助	助	助	名	名	名	他	他	-	-	-	-
-can't	縮
+can't	助
 canaille	名
 canal	名	名	名
 canal boat	名
@@ -9167,7 +9167,7 @@ cougar	名
 cough	C	名	自	自	他
 cough drop	名
 could	助	-	助	助	-	-	助	助	助
-couldn't	縮
+couldn't	助
 couldst	助
 coulee	名
 coulomb	名
@@ -11189,7 +11189,7 @@ did	助
 didactic	形	形
 didactically	副
 diddle	他
-didn't	縮
+didn't	助
 dido	名
 didst	助
 die	自	自	自	自	名	名	名
@@ -18371,7 +18371,7 @@ hash mark	名
 hash-head	名
 hasheesh	-
 hashish	名
-hasn't	縮
+hasn't	助
 hasp	名	他
 hassle	名	名	自	名	名	自	他
 hassock	名	名
@@ -18420,7 +18420,7 @@ hauteur	名
 have	他	他	他	他	助	助	他	他	他	他	他	他	名	助
 have-not	名
 haven	名	名
-haven't	縮
+haven't	助
 haver	自
 haversack	名
 havoc	名
@@ -21429,7 +21429,7 @@ islander	名
 isle	名
 islet	名
 ism	名
-isn't	縮
+isn't	助
 isobar	名
 isolate	他
 isolated	形
@@ -24846,7 +24846,7 @@ mayday	名
 mayflower	名
 mayfly	名
 mayhem	名	名
-mayn't	縮
+mayn't	助
 mayo	名
 mayonnaise	名
 mayor	名
@@ -25324,7 +25324,7 @@ might	助	-	-	助	助	-	助	助	助	助	助	名	名
 might-have-beens	名
 mightily	副	副
 mightiness	名
-mightn't	縮
+mightn't	助
 mighty	形	形	副
 mignonette	名
 migraine	名
@@ -26302,7 +26302,7 @@ mustard gas	名
 mustard plaster	名
 muster	他	他	自	名	名	名
 mustiness	名	名
-mustn't	縮
+mustn't	助
 musty	形	形
 mutability	名
 mutable	形	形
@@ -27381,7 +27381,7 @@ nymphet	名
 nymphomania	U	名
 nymphomaniac	C	名
 O Level	名
-O'	縮
+O'	前
 O,o	間	間	-	名	名	-	名	名	名
 O.	-	-	-	-	-
 O.D.	名	名
@@ -36263,7 +36263,7 @@ shameless	形
 shammy	名
 shampoo	名	名	他	他	他
 shamrock	名
-shan't	縮
+shan't	助
 shandy	名
 shanghai	他	他
 shank	名	名	名	名
@@ -36536,7 +36536,7 @@ should	助	助
 shoulder	名	名	名	名	他	他	自
 shoulder blade	名
 shoulder strap	名	名
-shouldn't	縮
+shouldn't	助
 shouldst	-
 shout	自	他	名
 shouting	名
@@ -40463,7 +40463,7 @@ thatch	U	C	C	他
 thatched	形
 thatcher	名
 thaw	自	自	自	自	他	名	名	名
-the	冠	-	-	-	-	冠	-	副	-	-	-	形	副	副
+the	冠	冠	冠	冠	冠	冠	冠	副	冠	冠	冠	形	副	副
 the Internal Revenue Service	名
 theat.	-	-
 theater,theatre	C	C	C	-	-
@@ -44345,7 +44345,7 @@ wend	自
 went	自
 wept	自
 were	自	自
-weren't	縮
+weren't	助
 werewolf,werwolf	名
 wert	自
 weskit	名
@@ -45056,7 +45056,7 @@ wot	他
 would	助	助	助	助	助	助	助	-	助	助	助	助	助	助	助	助
 would-be	形
 wouldest	-
-wouldn't	縮
+wouldn't	助
 wouldst	-
 wound	他	名	名	他	他
 wounded	形
