@@ -14,6 +14,7 @@
 | `scripts/pos_redo.py` | `pos_tags.py` の規則で決まらない一部の区分 (略語・注記だけの区分など) の品詞を LLM で付け直す |
 | `scripts/tags_survey.py` | `tags.tsv` の品詞以外のタグが `src/` にどう付いているかを数える (調査だけで、値は変えない) |
 | `scripts/tags_fix.py` | `tags.tsv` の品詞以外のタグを、人の決めた規則で `src/` に入れる (《差別表現》など。何度当てても同じ) |
+| `scripts/tags_scan.py` | `tags.tsv` の品詞以外のタグの付け漏れを、ローカル LLM で `src/` の全体から探す (候補を集めるだけ) |
 | `scripts/common.py` | `check.py` と `pos.py` に共通の定義 (`src/` の読み込み、区分への分割、誤りの種類など) |
 | `scripts/llm.py` | ローカル LLM を呼び出すモジュール |
 | `PROMPT.md` | `check.py`・`pos.py`・`pos_redo.py` が LLM に送るプロンプト (サブコマンドごとの節) |
@@ -168,4 +169,20 @@ python3 tools/text-fixes/scripts/pos_redo.py tag --provider ollama
 python3 tools/text-fixes/scripts/pos_redo.py compare                    # work/redo/compare.tsv
 python3 tools/text-fixes/scripts/pos_redo.py decide < 判定.tsv          # 見出し語<TAB>区分番号<TAB>採用<TAB>理由
 python3 tools/text-fixes/scripts/pos_redo.py apply --write              # pos.tsv に当てる (pos_tags.py の後)
+```
+
+## 品詞以外のタグ
+
+`tags.tsv` の品詞以外のタグ (地域・使用域・注意・専門分野・略) は、品詞とは別の段階で扱う。
+
+- `tags_survey.py` は、タグの使われ方 (位置、旧表記の残り、登録されていないラベル、《略》《U》《C》《差別表現》の付き方) を数える。`-o` で項目ごとの一覧を書き出す。
+- `tags_fix.py` は、人の決めた規則で `src/` にタグを入れる。《差別表現》(人が決めた区分)、組み合わせのラベルの分割 (《米話》→《米》《話》。「おもに」などの付くものは分けない)、《略》(略語の見出しで、訳語が英語の展開だけの区分)。
+- `tags_scan.py` は、機械的な規則で拾えない付け漏れの候補を、2 つのローカル LLM に `src/` の全体から探させる。区分の訳語の文が手がかりを示すものだけを答えさせ、見出し語の知識だけによる判断は求めない。《U》《C》は対象にしない。
+
+```
+python3 tools/text-fixes/scripts/tags_survey.py -o tools/text-fixes/work/tags
+python3 tools/text-fixes/scripts/tags_fix.py --write
+python3 tools/text-fixes/scripts/tags_scan.py tag --provider strata
+python3 tools/text-fixes/scripts/tags_scan.py tag --provider ollama
+python3 tools/text-fixes/scripts/tags_scan.py compare          # work/tagscan/compare.tsv
 ```
