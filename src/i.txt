@@ -104,7 +104,7 @@ Irish potato	ジャガイモ
 Irish stew	アイルランドシチュー(羊肉または牛肉にジャガイモ・玉ねぎを入れた濃厚なシチュー)
 Irishman	アイルランド人
 Irishwoman	アイルランドの女性
-Iron Age	《the~》 / 鉄器時代(Stone Age, Bronze Ageに続く時代) / 《i- a-》(ギリシア神話で)黒鉄時代
+Iron Age	《the~》鉄器時代(Stone Age, Bronze Ageに続く時代) / 《i- a-》(ギリシア神話で)黒鉄時代
 Iroquois	イロコイ同盟(族)の一員(モホーク族・オネイダ族などが組織した北米インディアンの政治同盟)・イロコイ族(の一人) (カナダ Quebec, Ontario両州および米国New York州付近に居住していた先住民); イロコイ語族
 Is.	Isaiah / Island / Isle
 Isa.	Isaiah
@@ -166,7 +166,7 @@ icicle	つらら
 icily	氷のように;冷たく,冷淡に
 icing	(菓子などの)糖衣 / (飛行機の翼などへの)着氷
 icky	不快な,いやな / ねばっこい,べたべたする
-icon,ikon	像,肖像;(ギリシア教会の)聖画像 / =icon
+icon,ikon	像,肖像;(ギリシア教会の)聖画像
 iconoclast	聖像(偶像)破壊者(特に8‐9世紀に聖像礼拝に反対した信者) / 因襲を打破する人
 ictus	(詩の韻律で)強音,揚音
 icy	『氷の』,氷で覆われた / 『氷のように冷たい』 / 冷淡な,よそよそしい
@@ -537,7 +537,7 @@ impute	(…に)…の罪(責任,原因など)を押しつける《『名』~『t
 in extremis	窮極に / 死に臨んで
 in loco parentis	親の立場で,親の代りに
 in memoriam	(碑文などで)…を記念して,追悼して
-in one's good graces	(に)気に入られて・好意を持たれて・= in the good graces of one
+in one's good graces	(に)気に入られて / 好意を持たれて / = in the good graces of one
 in re	…に関して,の件について
 in residence	(学内に)居住の,(官邸・公邸)住まいの
 in situ	もとの場所に,本来の場所に
@@ -567,7 +567,7 @@ inadvertent	不注意の,うっかりした
 inadvisable	勧められない;賢明でない,当を得ない
 inalienable	(権利が)譲渡できない
 inamorata	(女の)愛人,恋人
-inane	ばかばかしくて無意味な・空虚な; 愚かな; (言葉が)全く無意味な・( the ~) 虚空(こくう), 空間
+inane	ばかばかしくて無意味な・空虚な; 愚かな; (言葉が)全く無意味な / ( the ~) 虚空(こくう), 空間
 inanimate	生命のない(lifeless) / 生気のない,退屈な(dull)
 inanity	《U》ばかばかしさ,無意味 / 《C》ばからしい(無意味な)言動
 inapplicable	適用(応用)できない,当てはまらない;(…に)当てはまらない《+『to』(『in』)+『名』》
@@ -1256,7 +1256,7 @@ insolvable	解決できない,不可解な
 insolvency	支払い不能,破産
 insolvent	支払い不能の,破産した
 insomnia	不眠[症]
-insomniac	不眠症患者・不眠症の
+insomniac	不眠症患者 / 不眠症の
 insomuch	…の程度まで, …ほどに (as, that)・ …の故に (as)
 insouciance	のんき,むとんじゃく
 insouciant	のんきな,むとんじゃくな
@@ -1530,7 +1530,7 @@ interurban	都市間の
 interval	(事と事の)間の時間,『合い間』;(物と物の)間の空間,間隔 / 《英》=intermission / 音程
 intervene	(ある事と事,時と時,場所と場所の)『間に起こる』,間に入る《+『between』(『in』)+『名』》 / (相対するものの間に)仲裁に入る,(…に)干渉する《+『in』(『between』)+『名』》 / 〈事が〉じゃまに入る
 intervention	(…が)間に入ること(…の)干渉;調停,仲裁《+『of』+『名』》
-interventionist	(他国への)内政干渉論者; (内政)干渉主義の
+interventionist	(他国への)内政干渉論者 / (内政)干渉主義の
 interview	(就職のためなどの)面接,面会 / (取材のための)(…との)『会見』,インタビュー《+『with』+『名』》 / 訪問記事,インタビュー放送 / (…について)〈人〉に面接する;〈人〉を訪問して対談する,と会見する《+『名』〈人〉+『about』+『名』(do『ing』)》
 interviewer	面接する人,会見者;訪問記者
 intervocalic	(子音が)母音間にある(例loverのv)
