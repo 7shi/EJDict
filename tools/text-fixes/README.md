@@ -12,6 +12,7 @@
 | `scripts/pos.py` | 訳語の区分ごとに品詞を付ける。品詞と同時に区分の誤りと修正案を LLM に出させ、2 つのモデルを突き合わせ、採否を記録し、`fixes-pos.txt` と `pos.tsv` を書き出す |
 | `scripts/pos_tags.py` | `pos.tsv` を今の `src/` のタグ (`tags.tsv` の記法) に合わせて更新する |
 | `scripts/pos_redo.py` | `pos_tags.py` の規則で決まらない一部の区分 (略語・注記だけの区分など) の品詞を LLM で付け直す |
+| `scripts/tags_survey.py` | `tags.tsv` の品詞以外のタグが `src/` にどう付いているかを数える (調査だけで、値は変えない) |
 | `scripts/common.py` | `check.py` と `pos.py` に共通の定義 (`src/` の読み込み、区分への分割、誤りの種類など) |
 | `scripts/llm.py` | ローカル LLM を呼び出すモジュール |
 | `PROMPT.md` | `check.py`・`pos.py`・`pos_redo.py` が LLM に送るプロンプト (サブコマンドごとの節) |
