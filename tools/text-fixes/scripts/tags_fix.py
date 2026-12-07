@@ -5,6 +5,9 @@
 
   1. 《差別表現》: 人が決めた区分 (DISCRIM) の先頭に入れる。差別的と訳語の文で示す区分と、
      民族・人種を指す語に侮蔑のラベル (《禁句》《軽蔑》など) が付いた区分
+  2. 組み合わせのラベル: 登録されたタグを 2 つ以上つないだラベル (《米話》《古・文》など) を、
+     src/ の順のまま登録されたタグに分ける (《米》《話》)。「おもに」「時に」などの付くもの (《おもに英》) は
+     意味が変わるので分けない。《米・英話》は《米》《英》《話》か《米》《英話》か分からないので分けない
 
 リポジトリの最上位で実行する:
   python3 tools/text-fixes/scripts/tags_fix.py           # 変わる区分の一覧と集計だけ
@@ -14,6 +17,7 @@
 import argparse
 import collections
 import os
+import re
 import sys
 
 from common import LETTERS, SEP, SRC, split_senses
@@ -28,11 +32,26 @@ DISCRIM = {
     ("wog", 1), ("wop", 1), ("Frog,Froggy", 2), ("redskin", 1), ("half-breed", 1),
 }
 
+# 組み合わせのラベル: 登録されたタグ (使用域・地域) を 2 つ以上、「・」を挟んでまたは続けて書いたもの
+LABEL = r"(?:米|英|俗|話|文|古|まれ)"
+COMBINED = re.compile(rf"《({LABEL}(?:・?{LABEL})+)》")
+COMBINED_KEEP = {"米・英話"}
+
+
+def split_combined(m):
+    if m[1] in COMBINED_KEEP:
+        return m[0]
+    return "".join(f"《{t}》" for t in re.findall(LABEL, m[1]))
+
 
 def fix_sense(word, i, sense, stats):
     if (word, i) in DISCRIM and "《差別表現》" not in sense:
         stats["差別表現"] += 1
-        return "《差別表現》" + sense
+        sense = "《差別表現》" + sense
+    new = COMBINED.sub(split_combined, sense)
+    if new != sense:
+        stats["組み合わせのラベル"] += 1
+        sense = new
     return sense
 
 
