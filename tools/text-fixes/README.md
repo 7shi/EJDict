@@ -11,9 +11,10 @@
 | `scripts/check.py` | `fixes.txt` を作る。誤りの検出 (機械的な検査と LLM)、LLM の修正案、2 つのモデルの突き合わせ、採否の記録 |
 | `scripts/pos.py` | 訳語の区分ごとに品詞を付ける。品詞と同時に区分の誤りと修正案を LLM に出させ、2 つのモデルを突き合わせ、採否を記録し、`fixes-pos.txt` と `pos.tsv` を書き出す |
 | `scripts/pos_tags.py` | `pos.tsv` を今の `src/` のタグ (`tags.tsv` の記法) に合わせて更新する |
+| `scripts/pos_redo.py` | `pos_tags.py` の規則で決まらない一部の区分 (略語・注記だけの区分など) の品詞を LLM で付け直す |
 | `scripts/common.py` | `check.py` と `pos.py` に共通の定義 (`src/` の読み込み、区分への分割、誤りの種類など) |
 | `scripts/llm.py` | ローカル LLM を呼び出すモジュール |
-| `PROMPT.md` | `check.py`・`pos.py` が LLM に送るプロンプト (サブコマンドごとの節) |
+| `PROMPT.md` | `check.py`・`pos.py`・`pos_redo.py` が LLM に送るプロンプト (サブコマンドごとの節) |
 
 スクリプトはすべて Python の標準ライブラリだけで動く。作業中のデータ (誤りの一覧 `issues.tsv`、採否の記録 `decisions.tsv`、モデルの出力 `work/`) はリポジトリには含めない。
 
@@ -146,4 +147,21 @@ take	他	他	…	自	名	名
 python3 tools/text-fixes/scripts/pos.py data      # pos.tsv を書き出す
 python3 tools/text-fixes/scripts/apply.py --fixes tools/text-fixes/fixes-pos.txt --write
 python3 tools/text-fixes/scripts/pos_tags.py --write   # pos.tsv を今の src/ のタグに合わせる
+```
+
+`pos_redo.py` は、`pos_tags.py` の規則で決まらない区分の品詞を、2 つのローカル LLM に付けさせる。対象は次の区分。
+- 略の区分
+- `-` のうち、訳語が《…》の注記だけの区分
+- `-` のうち、《複合語を作って》などの語の要素の区分
+- `-` のうち、意味を示している区分
+
+`pos.py` と同じく、Claude Opus 5.5 がモデルの答えから選び、どちらも合わなければ理由を添えて出させ直す。採否の記録は `work/redo/` に置き、リポジトリには含めない。
+
+```
+python3 tools/text-fixes/scripts/pos_redo.py list                       # 対象の区分
+python3 tools/text-fixes/scripts/pos_redo.py tag --provider strata
+python3 tools/text-fixes/scripts/pos_redo.py tag --provider ollama
+python3 tools/text-fixes/scripts/pos_redo.py compare                    # work/redo/compare.tsv
+python3 tools/text-fixes/scripts/pos_redo.py decide < 判定.tsv          # 見出し語<TAB>区分番号<TAB>採用<TAB>理由
+python3 tools/text-fixes/scripts/pos_redo.py apply --write              # pos.tsv に当てる
 ```
