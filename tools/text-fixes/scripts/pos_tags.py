@@ -1,0 +1,145 @@
+"""pos.tsv を今の src/ のタグ (tags.tsv の記法) に合わせて更新する (標準ライブラリのみ)。
+
+pos.py data が書き出した pos.tsv を入力にして、次の順に直す。何度当てても結果は変わらない。
+
+  1. 区分の数: タグの記法の統一 (本家の #84) で区分が分かれた見出し (SPLITS) は、
+     今の区分ごとに元の区分の値を写す。それ以外で区分の数が合わない見出しは止める
+  2. 品詞のタグ: 区分の先頭に並ぶ《…》の最初が品詞のタグ (POS_TAGS) なら、その値を採る。
+     《動》は、値が他・自・他,自ならそのまま (src/ に入れるときに《動》を除く)、`-` なら 動。
+     それ以外の値 (名など) はタグの誤りとして値を残し、報告する
+  3. 《U》《C》: 区分の先頭に並ぶ《…》の中の《U》《C》で、値が 名 か `-` の区分を U・C にする。
+     両方あるものは src/ の順のまま U,C・C,U とし、《C》《C》のような重なりは 1 つにする。
+     値が名詞でない区分はタグの誤りとして値を残し、報告する
+
+区分の先頭の《…》だけを見る。区分の途中のタグ (成句の小見出しなど) と《略》は扱わない。
+C,c の「《C》《C》《米》(学校の成績の)C」の 2 つ目は成績の文字 (統一より前は〈C〉《C》) なので、
+重なりとして 1 つになる。
+
+リポジトリの最上位で実行する:
+  python3 tools/text-fixes/scripts/pos_tags.py           # 変わる区分の集計と報告だけ
+  python3 tools/text-fixes/scripts/pos_tags.py --write   # pos.tsv を書き換える
+"""
+
+import argparse
+import collections
+import os
+import re
+import sys
+
+from common import HERE, LETTERS, read_src, split_senses
+
+POS_PATH = os.path.join(HERE, "pos.tsv")
+
+# 品詞のタグ (tags.tsv の「品詞」) と pos.tsv の記号。《接頭》《接尾》は区分の先頭にない
+POS_TAGS = {
+    "名": "名", "代": "代", "動": "動", "自": "自", "他": "他", "形": "形", "副": "副",
+    "前": "前", "接": "接", "間": "間", "助": "助",
+}
+VERBS = {"他", "自", "他,自", "動"}
+NOUN_VALUES = {"名", "-"}
+COUNT_TAGS = ("U", "C")
+
+# 統一で区分が分かれた見出し: 今の区分ごとの、元の区分の番号
+SPLITS = {
+    # 統一の前は「…必然,当然のこと・必要品〈C〉…」が 1 区分だった
+    "necessity": [0, 0, 1],
+}
+
+LEAD = re.compile(r"\s*《([^《》]*)》")
+
+
+def lead_tags(sense):
+    """区分の先頭に並ぶ《…》の中身のリスト。"""
+    tags, i = [], 0
+    while (m := LEAD.match(sense, i)):
+        tags.append(m[1])
+        i = m.end()
+    return tags
+
+
+def count_value(tags):
+    """先頭のタグの《U》《C》を src/ の順に、重なりを除いて「,」でつなぐ。なければ None。"""
+    seen = []
+    for t in tags:
+        if t in COUNT_TAGS and t not in seen:
+            seen.append(t)
+    return ",".join(seen) or None
+
+
+def read_pos(path):
+    rows = []
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            fields = line.rstrip("\n").split("\t")
+            rows.append((fields[0], fields[1:]))
+    return rows
+
+
+def update(word, senses, values, stats, report):
+    if len(senses) != len(values):
+        if word not in SPLITS or len(SPLITS[word]) != len(senses):
+            sys.exit(f"区分の数が合わない: {word} (src/ {len(senses)}、pos.tsv {len(values)})")
+        values = [values[i] for i in SPLITS[word]]
+        stats["区分の数"] += 1
+    result = []
+    for i, (sense, value) in enumerate(zip(senses, values)):
+        tags = lead_tags(sense)
+        new = value
+        if tags and tags[0] in POS_TAGS:
+            tag = POS_TAGS[tags[0]]
+            if tag == "動":
+                if value in VERBS:
+                    pass
+                elif value == "-":
+                    new = "動"
+                else:
+                    report.append((word, i, "《動》", value, sense))
+            elif value != tag:
+                new = tag
+        count = count_value(tags)
+        if count:
+            if new in NOUN_VALUES:
+                new = count
+            elif new not in ("U", "C", "U,C", "C,U"):
+                report.append((word, i, f"《{'》《'.join(t for t in tags if t in COUNT_TAGS)}》", new, sense))
+        if new != value:
+            stats[(value, new)] += 1
+        result.append(new)
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    parser.add_argument("--pos", default=POS_PATH, help="入力の pos.tsv (既定: tools/text-fixes/pos.tsv)")
+    parser.add_argument("-o", "--output", help="書き出すファイル (既定: 入力と同じ)")
+    parser.add_argument("--write", action="store_true", help="書き出す (省略時は集計と報告だけ)")
+    args = parser.parse_args()
+
+    pos = dict(read_pos(args.pos))
+    stats, report, out = collections.Counter(), [], []
+    for letter in LETTERS:
+        for _, word, meaning in read_src(letter):
+            if word not in pos:
+                sys.exit(f"pos.tsv にない見出し: {word}")
+            values = update(word, split_senses(meaning), pos.pop(word), stats, report)
+            out.append("\t".join([word] + values))
+    if pos:
+        sys.exit(f"src/ にない見出し: {', '.join(list(pos)[:10])}")
+
+    print("変わる区分 (前 → 後):")
+    for key, n in sorted(stats.items(), key=lambda kv: (-kv[1], str(kv[0]))):
+        label = key if isinstance(key, str) else f"{key[0]} → {key[1]}"
+        print(f"  {label}\t{n}")
+    print(f"タグと値が合わない区分 (値を残す): {len(report)}")
+    for word, i, tag, value, sense in report:
+        print(f"  {word}\t{i + 1}\t{tag}\t{value}\t{sense}")
+
+    if args.write:
+        path = args.output or args.pos
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("\n".join(out) + "\n")
+        print(f"書き出した: {path}")
+
+
+if __name__ == "__main__":
+    main()
