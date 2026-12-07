@@ -15,6 +15,8 @@ pos.py data が書き出した pos.tsv を入力にして、次の順に直す�
      残りの 略 は LLM で品詞を調べる
   5. 縮と冠 (人の方針): 縮のうち見出しが n't で終わるもの (助動詞・be・do+not) は 助、O' (of の短縮) は 前。
      the の、用法の注記 (《…に付けて》など) だけで `-` の区分は 冠
+  6. `-` の区分: 元素記号 (「…の化学記号」) は 名 (4 の略と同じ)。注記だけの区分で、注記が
+     品詞を示すもの (GRAMMAR_NOTES: 《関係代名詞》など) はその品詞
 
 区分の先頭の《…》だけを見る。区分の途中のタグ (成句の小見出しなど) と《略》は扱わない。
 C,c の「《C》《C》《米》(学校の成績の)C」の 2 つ目は成績の文字 (統一より前は〈C〉《C》) なので、
@@ -52,6 +54,11 @@ SPLITS = {
 
 # 値が 略 の区分で、展開が名詞と分かる形: 元素記号と州名 (「諸州」などに当たらないよう州の前はカタカナ)
 ABBR_NOUNS = re.compile(r"の化学記号|[ァ-ヴー]州")
+
+# 注記だけの区分で品詞を示す注記
+GRAMMAR_NOTES = {
+    "関係代名詞": "代", "疑問代名詞": "代", "関係副詞": "副", "疑問副詞": "副", "関係形容詞": "形",
+}
 
 # 区分の訳語が《…》の注記だけか
 NOTE_ONLY = re.compile(r"(\s*《[^《》]*》)+\s*")
@@ -121,6 +128,12 @@ def update(word, senses, values, stats, report):
             new = "前"
         elif new == "-" and word == "the" and NOTE_ONLY.fullmatch(sense):
             new = "冠"
+        elif new == "-" and "の化学記号" in sense:
+            new = "名"
+        elif new == "-" and NOTE_ONLY.fullmatch(sense):
+            notes = [GRAMMAR_NOTES[t] for t in tags if t in GRAMMAR_NOTES]
+            if len(set(notes)) == 1:
+                new = notes[0]
         if new != value:
             stats[(value, new)] += 1
         result.append(new)

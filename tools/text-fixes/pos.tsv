@@ -269,7 +269,7 @@ Armistice Day	名
 Artemis	名
 Arthur	名
 Aryan	形	名	名	名
-As	-
+As	名
 Ascension Day	名
 Ash Wednesday	名
 Asia	名
@@ -277,7 +277,7 @@ Asia Minor	名
 Asian	形	名
 Asiatic	-
 Assyria	名
-At	-
+At	名
 Atalanta	名
 Athena,Athene	名
 Athenian	形	名
@@ -5523,7 +5523,7 @@ CT,Ct	名
 CWO	名
 CYO	名
 CZ,C.Z.	名
-Ca	-
+Ca	名
 Cadette	名
 Caesar	名	C
 Caesarean section	名
@@ -5772,8 +5772,8 @@ Crimea	名
 Croatia	名
 Cromwell	名
 Crow	C,U	名
-Cs	-
-Cu	-
+Cs	名
+Cu	名
 Cuba	名
 Cuban	形	名
 Cupid	名
@@ -26530,7 +26530,7 @@ Nov.	-
 Nova Scotia	名
 November	名
 Novocaine	名
-Np	-
+Np	名
 Number Ten	名
 Numbers	名
 Nv.	-
@@ -44383,7 +44383,7 @@ wharf	名
 wharfage	名
 wharfinger	名
 wharves	名
-what	-	代	代	間	-	代	副	代	形	形	形	副	間
+what	代	代	代	間	代	代	副	代	形	形	形	副	間
 what's	縮
 whate'er	-
 whatever	代	代	代	形	形	形
@@ -44412,23 +44412,23 @@ wheezy	形
 whelk	名
 whelm	他	他
 whelp	名	名	自
-when	副	-	副	接	接	接	接	接	接	接	代	代	名
-whence	副	-	副	副	副	代	代
+when	副	副	副	接	接	接	接	接	接	接	代	代	名
+whence	副	副	副	副	副	代	代
 whene'er	-
 whenever	接	接	副
 whensoever	-
-where	副	-	副	接	名	接	接	接	代	代	名
+where	副	副	副	接	名	接	接	接	代	代	名
 where'er	-
 where's	縮
 whereabouts	副	名
 whereas	接	接
-whereat	副	-	副	副
+whereat	副	副	副	副
 whereby	前	副
-wherefore	副	-	副	副	名
+wherefore	副	副	副	副	名
 wherefrom	副
-wherein	副	-	副	副
+wherein	副	副	副	副
 whereof	副	副
-whereon	副	-	副	-
+whereon	副	副	副	-
 wheresoe'er	-
 wheresoever	接
 whereto	副	副
@@ -44441,7 +44441,7 @@ whether	接	接	副
 whetstone	名
 whew	-
 whey	名
-which	代	-	代	代	代	形	形	-	形	形
+which	代	代	代	代	代	形	形	形	形	形
 whichever	代	代	代	形	形
 whichsoever	-
 whiff	U	C	C	他	自
@@ -44579,7 +44579,7 @@ wholesaler	名
 wholesome	形	形
 wholesomeness	名
 wholly	副
-whom	代	-	代	代
+whom	代	代	代	代
 whomever	代	代
 whomsoever	代
 whoop	自	自	自	他	他	名	名	名
@@ -44596,13 +44596,13 @@ whorehouse	名
 whoremonger	名	名
 whorl	名	名	名
 whortleberry	-
-whose	-	形	代	-	形	形
+whose	代	形	代	代	形	形
 whosever	代	代	形
 whoso	-
 whosoever	代
 whse.,whs.	-
 whsle.	-
-why	-	副	副	名	間	間	間	接	間
+why	副	副	副	名	間	間	間	接	間
 wick	名
 wicked	形	形	形	形
 wickedly	副
@@ -45147,7 +45147,7 @@ X-ray technician	名
 XL	-
 Xanthippe	名	C
 Xavier	名
-Xe	-
+Xe	名
 Xenophon	名
 Xerox,zerox	名	他
 Xmas	名
