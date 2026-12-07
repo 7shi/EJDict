@@ -153,7 +153,7 @@ ice-cream soda	クリームソーダ
 ice-skate	アイススケートをする
 iceberg	氷山 / 《話》冷淡な人
 icebound	(船などが)氷に閉ざされた,(川・港などが)氷の張り詰めた
-icebox	(氷を使用する)冷蔵庫 / 《米話》電気冷蔵庫(refrigerator)
+icebox	(氷を使用する)冷蔵庫 / 《米》《話》電気冷蔵庫(refrigerator)
 icebreaker	砕氷船
 icecap	(高山・極地などの)万年雪
 icefall	凍った滝
@@ -949,7 +949,7 @@ inextricably	解けないほど,解決できないほど
 inf.	infantry / inferior / infinitive
 infallibility	絶対に誤りがないこと,確実なこと
 infallible	(人・判断・言行などが)決して誤らない / 絶対に確実な,信頼のおける
-infallibly	絶対確実に,全然誤りなく / 《英話》いつも,きっと
+infallibly	絶対確実に,全然誤りなく / 《英》《話》いつも,きっと
 infamous	不名誉な,恥ずべき / 評判の悪い,悪名の高い
 infamy	《U》悪名 / 《U》不名誉,汚名 / 《C》破廉恥な行為
 infancy	(人の)『幼年時代』,乳幼時
@@ -976,7 +976,7 @@ inferentially	推理して,推論によって
 inferior	(階級・親分・質・程度などが)『下の』,『劣る』 / (位置が)低い,下方の / 目下の者;劣った人
 inferiority	『劣っていること』,劣等,粗悪;下級,下位
 inferiority complex	劣等感
-infernal	地獄の / 悪魔のような,極悪非道な / 《名詞の前にのみ用いて》《古話》ひどい,たまらない
+infernal	地獄の / 悪魔のような,極悪非道な / 《名詞の前にのみ用いて》《古》《話》ひどい,たまらない
 inferno	《U》地獄(hell) / 《C》地獄のような所
 infertile	(土地が)肥えてない,不毛の(barren)
 infertility	生殖力のないこと / (土地の)不毛

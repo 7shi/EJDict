@@ -865,7 +865,7 @@ adversity	《U》逆境,不幸 / 《しばしば複数形で》不幸(不運)な
 advert	《英》広告,宣伝(advertisementの略)
 advertent	《まれ》注意深い,用心深い
 advertise	…を『広告する』,宣伝する;…を言いふらす / 宣伝する / (…を求めて)広告を出す《+『for』+『名』》
-advertisement	(印刷物・放送などによる)(…の)『広告』,宣伝《+『for』+『名』》(《略》ad.,adv.,advt.;また《英話》『advert』)
+advertisement	(印刷物・放送などによる)(…の)『広告』,宣伝《+『for』+『名』》(《略》ad.,adv.,advt.;また《英》《話》『advert』)
 advertiser	広告者,広告主
 advertising	《集合的に》広告;広告業 / 広告の
 advertize	《米》=advertise
@@ -980,7 +980,7 @@ aftermath	(事件・災害などの)余波,結果
 aftermost	(船の)最後部の / 最後の
 afternoon	『午後』(正午から日没まで) / 午後の
 afternoons	《米》午後,昼下がり(の時間)
-afters	《英話》食後のデザート(菓子など)
+afters	《英》《話》食後のデザート(菓子など)
 aftershave	ひげ剃り後につける化粧水(ローション)
 aftertaste	(口に残る)あと口,あと味 / (特に不快な経験・でき事などの)あと味
 afterthought	後から思いついた考え,付け足しの考え,補足
@@ -2018,7 +2018,7 @@ apron strings	エプロンのひも
 apropos	適切な / 適切に,好都合に
 après-ski	スキーをした後のくつろぎの時間 / スキー後のくつろぎの時にふさわしい
 apse	後陣(教会堂の東端に張り出した半円形または多角形の部分)
-apt	《補語にのみ用いて》《『be apt to』 do》(望ましくないことについて)…『しがちである』(be liable to do) / 《補語にのみ用いて》《『be apt to』 do》《米話》…しそうである(be likely to do) / 『適した』,『ふさわしい』,適切な / 利発な,物覚えが早い
+apt	《補語にのみ用いて》《『be apt to』 do》(望ましくないことについて)…『しがちである』(be liable to do) / 《補語にのみ用いて》《『be apt to』 do》《米》《話》…しそうである(be likely to do) / 『適した』,『ふさわしい』,適切な / 利発な,物覚えが早い
 apt.	apartment
 aptitude	(…に対する)(生まれつきの)素質,才能,適性《+『for』+『名』(do『ing』)》 / 傾向
 aptitude test	適性検査
@@ -2126,7 +2126,7 @@ argue	(人と…について)『議論する』,論争する,言い争う《+『
 argument	《U》《C》《議論》,論争,口論 / 《C》論拠,理由(reason) / 《C》《文》(本・詩などの)要旨,概要
 argumentation	議論,討論 / 立論,論証
 argumentative	議論好きの,理屈っぽい
-argy-bargy	《英話》口やかましいけんか
+argy-bargy	《英》《話》口やかましいけんか
 argyle	(対照的な色を用いた)ひし形編み模様 / ひし形模様編みの短靴下
 aria	(オペラにおける)アリア,詠唱
 arid	(土地などが)乾燥した,不毛の / (本・話などが)つまらない,無味乾燥な
@@ -2311,7 +2311,7 @@ aspirate	帯気音(破裂音や破擦音の発音で,口腔を閉鎖して呼気
 aspiration	大望,熱望 / 呼気,呼吸 / 気音を伴って発音すること(例:penの[p],killの[k])
 aspire	『大望を抱く』,あこがれる,切望する
 aspirin	《U》アスピリン(鎮痛・解熱剤) / 《C》アスピリン錠
-ass	ロバ / ばか者 / 《米俗》しり,けつ(《英俗》arse)
+ass	ロバ / ばか者 / 《米》《俗》しり,けつ(《英》《俗》arse)
 assail	(暴力・武力などで)〈人・物〉を激しく攻撃する《+『名』+『with』+『名』》 / 〈仕事・むずかしい事〉に敢然として取り組む
 assailant	攻撃者
 assassin	暗殺者,刺客(金で雇われたり,狂信的な理由で殺人をする者)
@@ -2601,7 +2601,7 @@ authorized	権限を与えられた / 正式に認可された,認められた
 authorship	著述業 / 原著者,原作者;出所
 autism	(特に児童の)自閉性(症)
 autistic	自閉性(症)の
-auto	《米話》=automobile
+auto	《米》《話》=automobile
 auto-changer	オートチェンジ(レコードの自動交換演奏装置)
 autobahn	ドイツの高速道路
 autobiographer	自叙伝作者
