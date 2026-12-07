@@ -8,6 +8,9 @@
   2. 組み合わせのラベル: 登録されたタグを 2 つ以上つないだラベル (《米話》《古・文》など) を、
      src/ の順のまま登録されたタグに分ける (《米》《話》)。「おもに」「時に」などの付くもの (《おもに英》) は
      意味が変わるので分けない。《米・英話》は《米》《英》《話》か《米》《英話》か分からないので分けない
+  3. 《略》: 見出し語が略語らしく (ABBR_WORD: 末尾がピリオド、または大文字 2 字以上だけ)、訳語が英語の
+     展開だけ (日本語を含まず、「=」で始まらない) の区分の先頭に入れる。「=」で始まるもの (=AA など、
+     ほかの略形への参照を含む) と、日本語を含む区分、略語らしくない見出し語は扱わない
 
 リポジトリの最上位で実行する:
   python3 tools/text-fixes/scripts/tags_fix.py           # 変わる区分の一覧と集計だけ
@@ -21,6 +24,7 @@ import re
 import sys
 
 from common import LETTERS, SEP, SRC, split_senses
+from tags_survey import ABBR_WORD
 
 # 《差別表現》を入れる区分 (見出し語, 1 から数えた区分の番号)。人の判断 (2026-12-07)
 DISCRIM = {
@@ -37,6 +41,13 @@ LABEL = r"(?:米|英|俗|話|文|古|まれ)"
 COMBINED = re.compile(rf"《({LABEL}(?:・?{LABEL})+)》")
 COMBINED_KEEP = {"米・英話"}
 
+# 日本語の文字
+JAPANESE = re.compile(r"[ぁ-んァ-ヴ一-龥]")
+
+
+def is_abbr_word(word):
+    return all(ABBR_WORD.match(w.strip()) for w in word.split(","))
+
 
 def split_combined(m):
     if m[1] in COMBINED_KEEP:
@@ -52,6 +63,10 @@ def fix_sense(word, i, sense, stats):
     if new != sense:
         stats["組み合わせのラベル"] += 1
         sense = new
+    if (is_abbr_word(word) and not JAPANESE.search(sense) and not sense.lstrip().startswith("=")
+            and "《略》" not in sense):
+        stats["略"] += 1
+        sense = "《略》" + sense.lstrip()
     return sense
 
 
