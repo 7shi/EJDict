@@ -10,7 +10,7 @@ tags_survey.py・tags_fix.py の機械的な規則では拾えない漏れの候
            答えの記録がある見出し (訳語が同じもの) は送らない
   compare  2 つのモデルの答えを突き合わせ、work/tagscan/compare.tsv に書き出す
            (見出し語, 区分番号, タグ, 一致, A の根拠, B の根拠, 区分の訳語)。
-           すでにそのタグがある区分の答えは除く
+           すでにそのタグがある区分 (src/ か tag.tsv) の答えは除く
 
 LLM のプロンプトは PROMPT.md の「## tagscan」の節。
 """
@@ -26,6 +26,7 @@ import sys
 from common import (DEFAULT_NAMES, LETTERS, WORK, CallError, load_prompt, parse_letters, read_src,
                     read_words, split_senses)
 from llm import PROVIDERS, chat, content_of
+from tags_fix import read_tag
 
 SCAN = os.path.join(WORK, "tagscan")
 
@@ -184,6 +185,7 @@ def compare_main(args):
     a, b = args.names
     ans_a, ans_b = load_answers(a), load_answers(b)
     rows, stats = [], collections.Counter()
+    recorded = read_tag()
     for word, meaning, senses in load_items(LETTERS, None):
         ra, rb = ans_a.get((word, meaning)), ans_b.get((word, meaning))
         if ra is None or rb is None:
@@ -195,7 +197,7 @@ def compare_main(args):
                 found[(num, tag)].setdefault(name, evidence)
         for (num, tag), ev in sorted(found.items()):
             sense = senses[num - 1]
-            if has_tag(sense, tag):
+            if has_tag(sense, tag) or tag in recorded.get(word, [[]] * num)[num - 1]:
                 stats["タグがすでにある"] += 1
                 continue
             same = "同" if len(ev) == 2 else (a if a in ev else b)
