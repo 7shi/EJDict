@@ -1,6 +1,6 @@
 O Level	普通課程(中等学校終了資格試験(G.C.E.)の15‐16歳の課程)
 O'	ofの短縮形
-O,o	《呼び掛けの名前の前につけて》『おお』,あ / (驚き・恐れ・喜び・苦痛などを表して)『おお』,ああ,まあ / 《肯定・否定を強めて》 / oxygenの化学記号 / ohmオーム / Old / アルファベット第15字 / O字形[のもの] / (数学で)ゼロ(zero)
+O,o	《呼び掛けの名前の前につけて》『おお』,あ / (驚き・恐れ・喜び・苦痛などを表して)『おお』,ああ,まあ / 《肯定・否定を強めて》 / oxygenの化学記号 / ohmオーム / 《略》Old / アルファベット第15字 / O字形[のもの] / (数学で)ゼロ(zero)
 O.	《略》Ocean / 《略》October / 《略》Ohio / 《略》order / 《略》Oregon
 O.D.	Doctor of Optometry 検眼医 / oculus dexter(ラテン語)右目
 O.P.	observation post [弾着]監視所・Order of Preachersドミニコ修道会・(またo.p.)out of print絶版になって・opposite prompt(舞台の)上手(かみて)
@@ -1101,7 +1101,7 @@ oyster bed	カキ養殖床
 oyster cracker	(カキのスープに添える)塩味のクラッカー
 oystercatcher	ミヤコドリ(カキなどを食べる水鳥)
 oysterman	カキ採取(養殖)人,カキ売り
-oz	ounce
+oz	《略》ounce
 ozone	オゾン / 《話》(海岸などの)新鮮な空気
 ozonic	オゾンの;オゾンを含む
 ozs.	《略》ounces

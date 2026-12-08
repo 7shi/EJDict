@@ -4,7 +4,7 @@ K.	《略》King[s] / 《略》Knight
 K.C.	《略》Kansas City / 《略》King's Counsel / 《略》Knights of Columbus
 K.J.V.	King James Version欽定訳聖書
 K.K.K.,KKK	《略》Ku Klux Klan
-K.P.H.,KPH,k.p.h.,kph	kilometers per hour
+K.P.H.,KPH,k.p.h.,kph	《略》kilometers per hour
 KD	knockdown 底値の
 KGB	Komitat Gosudarstvennoy Bezopasnosti旧ソ連国家保安委員会
 KIA	killed in action戦死
@@ -44,10 +44,10 @@ King's Counsel	(英国の)王室弁護士,勅選弁護士(《略》『K.C.』)
 King's English	(英国の)標準英語
 Kings	列王紀(旧約聖書の一書)
 Kitty	《話》(ある目的のための)共同積立金 / (カードゲームで)総賭け金,積み金
-Kl.,Kl	kiloliter[s]
+Kl.,Kl	《略》kiloliter[s]
 Klan	=Ku Klux Klan / 《C》その支部
 Kleenex	クリネックス(tissue paperの一種の商標名)
-Kn	knots
+Kn	《略》knots
 Knickerbockers	オランダ系ニューヨーク人 / ニューヨークの住人
 Knt.	《略》Knight
 Knuckleduster	=brass knuckles
@@ -92,8 +92,8 @@ katydid	キリギリス科の昆虫の一種(米国産)
 kayak	カヤック(エスキモー人の用いる皮張りのカヌー;これに似たスポーツ用の小舟)
 kayo	ノックアウト(knockout) / (ボクシングで)…をノックアウトする
 kazoo	カズー笛(薄い膜の振動で音が出るおもちゃの笛)
-kc	kilocycle[s]
-kc/s	kilocycles per second
+kc	《略》kilocycle[s]
+kc/s	《略》kilocycles per second
 kebab,kebob	ケバブ(野菜と共に串ざしにした焼き肉)
 kedge	〈船〉を錨(いかり)綱をたぐって動かす / 〈船が〉錨綱のたぐりで動く / (船を移動させる)小錨
 keel	(船などの)竜骨,キール
@@ -144,7 +144,7 @@ keypunch	キーパンチ(コンピューターに入れるカードに穴をあ�
 keypuncher	キーパンチャー
 keystone	(アーチの頂上の)かなめ石,くさび石 / (…の)かなめ,根本原理《+『of』+『名』》
 keyword	キーワード(意味の解釈,暗号文の解明などの際にかぎとなる主要な語)
-kg.,kg	kilogram[s]
+kg.,kg	《略》kilogram[s]
 khaki	カーキ色の / 《U》カーキ色 / 《U》カーキ色の服地;《複数扱い》カーキ色の軍服
 khalif	=caliph
 khalifate	=califate
@@ -361,7 +361,7 @@ kosher	(食物,特に肉がユダヤ人のおきてに従って)適法な,清浄
 kotow	=kowtow
 kowtow	叩頭(こうとう)(昔の中国の礼;ひれ伏して額を地面につける) / (…に)叩頭の礼をする《+『to』+『名』》 / (…に)ぺこぺこする《+『to』+『名』》
 kraal	(垣を巡らした)南アフリカ原住民の村 / (南アフリカで,牛・羊などを飼うために)囲ってある場所
-kraut	=sauerkraut / (軽蔑して)ドイツ人
+kraut	=sauerkraut / 《差別表現》(軽蔑して)ドイツ人
 kris	クリース(刃身が波形の短剣でマレー人などが武器として用いる)
 krishna	クリシュナ神(ヒンズー教の神;Vishnu神の化身)
 krona	(複‐nor)クローナ(スウェーデンの貨幣単位) / (複‐nur)クローナ(アイスランドの貨幣単位)
@@ -377,8 +377,8 @@ kumquat	キンカン[の実]
 kung-fu	古代中国の護身術としての拳法(けんぽう)
 kurus	クルシュ(トルコ貨幣;liraの1/100)
 kvass	クワス(東欧・ロシア産のライ麦ビール)
-kw,KW	kilowatt
+kw,KW	《略》kilowatt
 kwacha	クワーチャー(ザンビアの貨幣単位)
 kwela	クェイラ(南アフリカ黒人の踊りの音楽)
-kwh,kwhr,KWh,K.W.H.	kilowatt-hour
+kwh,kwhr,KWh,K.W.H.	《略》kilowatt-hour
 kyrie eleison	《U》キリスト教の礼拝文句の一部(カトリックや正教会、聖公会などの典礼で使われる)キリエ・エレイソン(ギリシャ語で「主よ、憐れみたまえ」の意味)

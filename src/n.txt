@@ -111,7 +111,7 @@ Newf.	《略》Newfoundland
 Newfoundland	ニューファンドランド島(カナダ東部の大きな島;カナダ領) / 《C》ニューファンドランド犬(Newfoundland原産;水泳の巧みなスパニエル種の大型犬) / ニューファンドランド 《カナダ東端の島または同島および Labrador 地方を含む州;略 N.F., NFD, Nfd., Nfld., Newf.》
 Newton	ニュートン(『Sir Isaac ~』;1642‐1727;英国の物理学者)
 Newtonian	ニュートン学説信奉者
-Nfld,Nfd.	Newfoundland
+Nfld,Nfd.	《略》Newfoundland
 Ni	nickelの化学記号
 Niagara Falls	ナイアガラの滝(米国とカナダの国境を流れ,Niagara川にかかる大滝)
 Nicaragua	ニカラグア(中米の共和国;首都はManagua)
@@ -279,7 +279,7 @@ native	《名詞の前にのみ用いて》『出生地の』,母国の / 『生
 nativism	原住民保護主義(政策)
 nativity	《U》《C》出生(birth) / 《the N-》キリストの降誕;キリスト降誕の図;キリスト降誕祭,クリスマス(Christmas)
 nativity play	キリストの降誕劇
-natl	national
+natl	《略》national
 natter	(…について)おしゃべりする《+『away on』(『about』)+『名』》 / たわいないおしゃべり,むだ話 / 不平を言う
 nattily	こぎれいに,きちんとして
 nattiness	きちんとしていること

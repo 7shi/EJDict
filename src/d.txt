@@ -1,8 +1,8 @@
-D,d	deuterium(重水素)の化学記号 / 〈文字〉アルファベットの4番目の文字 D / 〈略〉日(day) / 銅(chemical symbol: Cu の誤用として稀に) / 駆動(drive) / 〈記号〉音階の「レ」
+D,d	deuterium(重水素)の化学記号 / 〈文字〉アルファベットの4番目の文字 D / 《略》日(day) / 銅(chemical symbol: Cu の誤用として稀に) / 駆動(drive) / 〈記号〉音階の「レ」
 D-day	欧州大陸進撃の日(第二次大戦で連合軍がNormandyに上陸した1944年6月6日) / 《C》攻撃開始予定日
 D.	December(12月) / Democrat(民主主義者) / Dutch(オランダ人)
 D.A.	District Attorney (米国の)地方検事 / Department of Agriculture農務省 / 《略》doesn't answer; don't answer
-D.C.,DC,d.c.,dc	da capo / ワシントンD.C. (=District of Columbia;コロンビア特別区) / direct current 直流
+D.C.,DC,d.c.,dc	《略》da capo / ワシントンD.C. (=District of Columbia;コロンビア特別区) / direct current 直流
 D.F.C.	Distinguished Flying Cross(米・英軍)空軍殊勲十字章
 D.F.M.	Distinguished Flying Medal(英軍)殊勲章
 D.G.	《略》by the grace of God / 《略》Director General
@@ -33,7 +33,7 @@ DNA	deoxyribonucleic acidディオキシリボ核酸
 DOD	Department of Defense米国防省
 DOE	Department of Energyエネルギー省
 DOT	Department of Transportation(米国の)運輸省
-DPhil	Doctor of Philosophy
+DPhil	《略》Doctor of Philosophy
 DST	《略》daylight-saving time
 DU shell	劣化ウラン弾:DU shell〔DU=depleted uranium〕:depleted uranium bomb / depleted uranium shells [munitions] / uranium-tipped ammunition :depleted uranium ordnance
 DX	(無線で)distance / (また)distant
@@ -198,7 +198,7 @@ damnable	地獄に落ちるべき / 《話》ひどい,憎むべき,いまいま
 damnation	地獄に落ちる(落とす)こと / 罵倒(ばとう),のろい / しまった,ちくしょう
 damned	のろわれた,地獄に落とされた / (また《俗》damn)いまわしい,ひどい / はなはだしく,いやに
 damned well	非常に、とても、確実に
-damnedest	《形》最大限の / とてつもない《略式》 / 《U》できる限りの努力《略式》 / do one's damnedest(全力を尽くす)
+damnedest	《形》最大限の / とてつもない《話》 / 《U》できる限りの努力《話》 / do one's damnedest(全力を尽くす)
 damning	罪を免れない,(証拠などが)のっぴきならない
 damp	《U》湿気, しめり (moisture) / 《C》もや, 霧 (mist) / 《U》(鉱山の) 有毒ガス / 《a ~》 気持ちをめいらせるもの / 『湿っぽい』, 湿気のある / …を湿らせる / …の勢いを弱める (そぐ) 《+『down』+『名,』+『名』+『down』》 / 〈ピアノ・弦楽器の弦〉の振動を弱める (抑える) 《+『down』+『名,』+『名』+『down』》
 damp course	(壁に入れる)防湿層
@@ -311,7 +311,7 @@ daze	(打撃・衝撃などで)…をぼう然とさせる / ぼうっとした�
 dazedly	目がくらんで,ぼうっとして
 dazzle	〈強烈な光が〉…を『目をくらませる』 / 〈美しさ・壮観な見ものが〉…を眩惑(げんわく)する / 目をくらませる輝き / 目をくらませるもの
 dazzling	まばゆい,目もくらむばかりの
-db,dB	decibel / decibels
+db,dB	《略》decibel / 《略》decibels
 de Gaulle	ドゴール(『Charles de Gaulle』;1890‐1970;フランスの将軍・政治家;大統領1959‐1969)
 de facto	事実上[の]
 de jure	正当に(な);法律上[の]
@@ -619,7 +619,7 @@ defray	〈費用など〉を支払う
 defrock	=unfrock
 defrost	〈冷蔵庫など〉の霜(氷)を取る / 〈食品など〉を冷凍を戻す / 〈冷蔵庫などが〉霜が取れる
 defroster	(冷蔵庫の)霜取り装置;(自動車・飛行機の前面ガラスに取りつける)防氷装置
-defs	definitions
+defs	《略》definitions
 deft	器用な,巧みな,じょうずな
 defunct	現存しない,廃用になった
 defuse,defuze	〈爆弾など〉の信管を取り除く
@@ -1185,7 +1185,7 @@ dick	《米》《俗》デカ,刑事 / 《卑》陰茎
 dickens	悪魔
 dicker	小取引をする / 掛け合う,値段の交渉をする / 小取引
 dickey	ディッキー(カラーと前身頃(まえみごろ)だけの胸当てふうの衣料でえり元にのぞかせて着用する) / (ワイシャツの)カラー / (子供の)前掛け,よだれ掛け / (また《英》dickybird)小鳥 / 《おもに英》=rumble 《名》2
-dicky	《形》調子が悪い / 壊れかけの / 体調が優れない《英略式》 / 《C》胸当てシャツ / 小型の補助座席
+dicky	《形》調子が悪い / 壊れかけの / 体調が優れない《英》《話》 / 《C》胸当てシャツ / 小型の補助座席
 dickybird	=dickey4
 dicotyledon	双子葉植物
 dict.	《略》dictation / 《略》dictator / 《略》dictionary
@@ -1268,7 +1268,7 @@ dilettante	芸術愛好家,好事家(こうずか)(趣味や道楽で芸術を�
 diligence	『勤勉』,不断の努力
 diligent	『勤勉な』 / 念入りの,苦心した
 dill	イノンド(セリ科の植物で,種子は薬品やピクルスの香料に用いる)
-dilly	《C》すばらしいもの / とびきりの人・物《略式・米》
+dilly	《C》すばらしいもの / とびきりの人・物《話》《米》
 dillydally	時間をむだにする,ぐずぐずする
 diluent	(液体を)薄める,希薄用の / 希釈剤
 dilute	(…で)〈液体〉を薄める《+『名』+『with』+『名』》 / 〈力・効力など〉を弱める / (液体などが)薄い
@@ -1618,7 +1618,7 @@ disobey	〈人・命令・規則など〉に『服従しない』,違反する /
 disoblige	…の意に添わない,便宜を図ってやらない
 disorder	《U》『無秩序』,混乱,乱雑(confusion) / 《しばしば複数形で》(社会的・政治的な)紛争,騒動 / 《C》(肉体的・精神的な)不調,異常,障害 / …の秩序を乱す / 〈心身〉に異常を起こさせる
 disorderly	秩序のない,混乱した / (群衆などが)乱暴な;風紀を乱す
-disorderly house	(法律用語で)売春宿
+disorderly house	《法》売春宿
 disorganization,disorganisation	(組織の)分裂,解体 / 混乱,無秩序
 disorganize,disorganise	…の組織(配列)を乱す,を混乱させる
 disorient	〈人〉の方向感覚を失わせる
@@ -1653,7 +1653,7 @@ display	〈物〉を『展示する』,陳列する(exhibit) / 〈感情など�
 displease	〈人〉に『いやな思いをさせる』,を不愉快にさせる
 displeasing	〈物事が〉不愉快な;(…の)気にさわる《+『to』+『名』》
 displeasure	不満,不きげん,腹立たしさ
-disport	《動》 楽しむ・ふざける・はしゃぐ(古風・文語) / 《C》気晴らし・娯楽《文》
+disport	《動》 楽しむ・ふざける・はしゃぐ《古》《文》 / 《C》気晴らし・娯楽《文》
 disposable	使い捨てにできる / (税金などを差し引かれた後)自由に使える
 disposal	配置,配列 / (事件・業務などの)『処置』,処理;処分 / (物の)譲渡;売却
 dispose	(…に備えて)…を『配置する』,整える(arrange)《+『名』+『for』+『名』(do『ing』)》 / 《『dispose』+『名』+『to』 do》〈人〉を(…する)『気にさせる』 / (…に)〈人〉が影響されやすいようにする,(…の影響を)〈人〉が受けやすいようにする《+『名』〈人〉+『to』+『名』》
@@ -1838,7 +1838,7 @@ dizziness	目まい
 dizzy	(人が)めまいがする,ふらふらする / 《名詞の前にのみ用いて》(場所・状況などが)めまいを起こさせる,目をくらませるような / 《補語にのみ用いて》(…で)浮き浮きした《+with+名》 / 愚かな,ばかな / …にめまいを起こさせる,をふらつかせる / …をまごつかせる,の心を混乱させる
 djinn	=genie
 dk.	《略》deck / 《略》dock
-dl	deciliter[s]
+dl	《略》deciliter[s]
 dlr.	《略》dealer
 dlvy.	《略》delivery
 dm	decimeter(デシメートル)
@@ -1878,7 +1878,7 @@ doddle	容易に(簡単に)できること
 dodge	すばやく身をかわす,さっと動く / …をすばやく身をかわして避ける / 《話》〈義務・責任など〉からうまく逃れる;〈質問など〉を巧みにはぐらかす / すばやく避ける(身をかわす)こと / 《話》(逃れたりはぐらかすための)妙計,策略
 dodgems	ダッジム(遊園地などで小型電気自動車を囲いの中で相手にぶつける遊び)
 dodger	《話》責任逃れをする人,ずるい人 / 《おもに米》(とうもろこしの粉で作った)堅焼きパン,揚げケーキ / 《おもに米》ちらし,広告ビラ
-dodgy	《形》怪しい / 信用できない / 危なっかしい《英略式》
+dodgy	《形》怪しい / 信用できない / 危なっかしい《英》《話》
 dodo	ドードー(絶滅した大きな飛べない鳥)
 doe	(シカ・カモシカ・ヤギ・ウサギなどの)雌
 doer	(思索型の人に対して)実行家,行動家
@@ -2058,8 +2058,8 @@ double-crosser	裏切り者
 double-dealer	表裏のある人,二心ある人
 double-dealing	言行不一致,詐欺 / 言行不一致の
 double-decker	二階つきバス(電車);二重甲板の船 / 二段重ねの(3枚のパンに挾んだ)サンドイッチ
-double-dipper	《C》二重取りをする人 / (ソースなどに食物を)二度づけする人《略式》
-double-dutch	《U》ちんぷんかんぷん / 意味不明な言葉《略式》 / 《C》二重跳び(縄跳び) / 《U》ダブルダッチ(2本のロープを使って複数人で跳ぶ縄跳び)
+double-dipper	《C》二重取りをする人 / (ソースなどに食物を)二度づけする人《話》
+double-dutch	《U》ちんぷんかんぷん / 意味不明な言葉《話》 / 《C》二重跳び(縄跳び) / 《U》ダブルダッチ(2本のロープを使って複数人で跳ぶ縄跳び)
 double-dyed	(人が)たちの悪い
 double-edged	両刃の / 相反する目的を持つ,賛否両方にとれる
 double-faced	両面のある / 二心のある,不誠実な
@@ -2142,7 +2142,7 @@ doze	うたた寝をする,居眠りをする《+『off』》 / 〈時〉をう�
 dozen	『ダース』,12個の組(《略》『doz.,dz.』)
 dozenth	12番目の(twelfth)
 dozy	眠そうな;眠気を催させる / 《英》《話》(人が)愚かな
-dpt	department / deponent
+dpt	《略》department / 《略》deponent
 dr.	《略》debit / 《略》debtor / 《略》drachma / 《略》dram[s] / 《略》drawer / 《略》drum
 drab	単調な,退屈な,おもしろくない / くすんだ茶色の / くすんだ茶色,灰色がかったかっ色,土(つち)色
 drabs	=dribs
@@ -2452,7 +2452,7 @@ durability	永続性,耐久性
 durable	耐久力のある,もちのよい / 永く続く
 durable press	=permanent press
 durably	長持ちして / 永続的に
-durance	《U》拘束 / 拘留 / 監禁《文・古風》
+durance	《U》拘束 / 拘留 / 監禁《文》《古》
 duration	(時間の)持続,存続,継続 / 存続期間,持続時間
 durbar	(インド土侯・旧インド総督の)公式会見,謁見
 duress	強迫,強制

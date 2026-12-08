@@ -60,10 +60,10 @@ Fl.	《略》Flanders / 《略》Flemish
 Fla.	《略》Florida
 Flanders	フランダース,フランドル(中世紀にヨーロッパ西部にあった国;ベルギー・オランダの南部およびフランスの北部を含む;ルネサンス期の音楽・美術の一中心地)
 Fleet Street	フリート街(Londonの新聞社街) / 英国の新聞界,新聞人
-Flem,Flem.	Flemish
+Flem,Flem.	《略》Flemish
 Fleming	フランダース人,フラマン人;フランダース(フラマン)語を話すベルギー人
 Flemish	《the Flemish》《複数扱い》フランダース(ベルギー・オランダの南部とフランスの北部を含む地方)人 / 《U》フランダース(フラマン)語(ベルギーの公用語の一つ) / フランダースの;フランダース人の;フランダース語の
-Flor	Florida
+Flor	《略》Florida
 Florence	フローレンス,フィレンツェ(イタリア中部の都市)
 Florentine	フローレンスの / フローレンス人
 Florida	フロリダ州(米国南東端の州;州都はTallahassee;《略》『Fla.,Flor.,FL』)
@@ -167,7 +167,7 @@ facilitation	(…を)容易にすること,促進させること《+『of』+『
 facility	《U》『容易さ』,便利さ / 《C》《U》(…の)能力,(…する)才能《+『in』(『for』)+『名』(do『ing』),『with』+『名』》 / 《C》便,便宜;《複数形で》(…のための)施設,設備《+for+名》
 facing	《U》(壁などの)表面仕上げ,化粧張り / 《U》(衣服の)へり取り,へり飾り / 《複数形で》(軍服のえりやそで口につけ,兵種・職種を示す)縫い取り,定色
 facsimile	(筆跡・絵画などの)正確な複写,模写
-fact	《C》『事実』,実際にある(あった)事 / 《U》真相,真実(truth) / 《the~》(法律用語で)犯行
+fact	《C》『事実』,実際にある(あった)事 / 《U》真相,真実(truth) / 《the~》《法》犯行
 fact finder	(事件・もめ事の)実情調査員
 fact of life	現実にある事,きびしい実情
 faction	《C》派閥,徒党 / 《U》派閥争い,内紛
@@ -602,7 +602,7 @@ feverish	熱っぽい / 発熱による,熱病の / 熱病の起こりやすい(
 few	《aをつけて肯定的に》『少しはある』,多少の,いくつかの / 《aをつけないで否定的に》『ほとんどない』,少数(少し)しかない / 《aをつけて肯定的に》(…の)『少数の人』(『物』)《+『of』+『名』〈複数〉》 / 《aをつけないで否定的に》(…の)少数の人(物)[しかない]《+『of』+『名』〈複数形〉》 / 《the~》少数の人たち,選ばれた人たち
 fey	《軽べつして》(人やふるまいが)気のきかない,役立たずの / 《おもにスコットランド》呪文にかかったような,のろわれた / 超自然的な / 死の迫った
 fez	トルコ帽(頂上に黒ふさのついた赤色のフェルト帽)
-ff	fortissimo
+ff	《略》fortissimo
 ff.	《略》and the following [pages,verses,etc.] / 《略》folios
 fiance	(女性からみた)婚約者,いいなずけの男
 fiancee	(男性からみた)婚約者,いいなずけの女
@@ -635,7 +635,7 @@ fiddle	《話》バイオリン(violin) / 《俗》詐欺行為・ぺてん / �
 fiddle-faddle	くだらない事,つまらない事,ささいな事
 fiddler	《話》バイオリンひき(violinist) / 《俗》詐欺師,ぺてん師
 fiddler crab	シオマネキ(スナガニの一種で雄は左右いずれかのハサミが大きい)
-fiddlestick	《C》バイオリンの弓(本来の意味) / 《話》《古風》《軽蔑》くだらないもの,ばかばかしいもの
+fiddlestick	《C》バイオリンの弓(本来の意味) / 《話》《古》《軽蔑》くだらないもの,ばかばかしいもの
 fiddlesticks	くだらない,ばかばかしい
 fiddling	くだらない,ささいな
 fidelity	(…に対する)忠実,誠実,忠節,貞節《+『to』+『名』》 / (事実に対しての)正確さ,厳密さ / (ラジオの音などの)忠実度
@@ -892,7 +892,7 @@ first-rate	一流の,第一級の,最上の / 《話》すばらしい / すば�
 first-string	一級の,最上の;正選手の,レギュラーの
 firstborn	最初に生まれた / 長子
 firsthand	直接の,じかに得た / 直接に,じかに
-firstling	《C》最初に生まれた子 / 初穂 / 最初の捧げ物 / 最初の成果《文・古風》
+firstling	《C》最初に生まれた子 / 初穂 / 最初の捧げ物 / 最初の成果《文》《古》
 firstly	(事柄を列挙して)第一に,まず第一に
 firth	(陸地に細長く入り込んだ)河口,入り江
 fiscal	国庫の / 財務の,会計の
@@ -1298,7 +1298,7 @@ flyweight	(ボクシング・レスリングの)フライ級の選手(112ポン�
 flywheel	(回転を助ける)はずみ車
 flywhisk	はえ払い(馬の毛で作り,しばしば権威の象徴)
 fm.	《略》fathom / 《略》from
-fn	footnote
+fn	《略》footnote
 fo'c's'le,fo'c'sle	=forecastle
 fo.	《略》folio
 foal	ウマ科の動物(馬・ロバ・シマウマなど)の子;(特に)ウマ科の動物の1歳未満の子 / 〈雌馬が〉子馬を生む / 〈雌馬が〉〈子馬〉を生む
@@ -1712,8 +1712,8 @@ foxtrot	フォックストロット(4/4拍子の軽快なダンス;その曲)
 foxy	悪賢い,ずるい
 foyer	(劇場・ホテルなどの)休憩室,ロビー(lobby) / 《米》玄関の広間
 fp.	《略》foolscap / 《略》foot-pound / 《略》freezing point
-fpm	feet per minute
-fps	feet per second
+fpm	《略》feet per minute
+fps	《略》feet per second
 fr.	《略》franc / 《略》from / 《略》fragment
 fracas	(通例多人数の)けんか騒ぎ;騒々しい口論
 fraction	『破片』,断片;(…の)一部,わずか《+『of』+『名』》 / 『分数』
@@ -1881,7 +1881,7 @@ fright	《U》《C》(突然の激しい)恐怖,驚き / 《C》《話》ぞっ�
 frighten	(突然)…をひどく驚かせる,おびえさせる / ひどく怖がる,おびえる
 frightening	ぎょっとさせる,恐ろしい
 frightful	ぎょっとするような,恐ろしい / 《英》《話》不愉快な,いやな / 《話》非常な,ひどい
-frightfully	ぎょっとするほど,恐ろしく / (英話)ひどく,非常に
+frightfully	ぎょっとするほど,恐ろしく / 《英》《話》ひどく,非常に
 frightfulness	ぎょっとするようなこと,恐ろしさ
 frigid	寒さの厳しい,極寒の / 冷淡な;形式的な(formal) / (女性が)性的不感症の
 frigidity	厳寒 / 冷淡
@@ -1984,7 +1984,7 @@ frwy.	《略》freeway
 fry	…を『油で揚げる』,油でいためる / 揚げ物になる,揚がる / 《話》(日光浴などして)焼く,日焼けする / (野外で行う)揚げ物の会食 / 幼魚,稚魚
 fry-up	《U》(食物を)揚げること,いためること / 《C》フライ,いため物
 frying pan	フライパン
-ft-lb	foot-pound, foot-pounds
+ft-lb	《略》foot-pound, foot-pounds
 ft.	《略》foot / 《略》feet
 fuchsia	フクシャ(釣り鐘状の桃色,赤,紫の花を咲かせる観賞植物) / 赤紫色の
 fuck	性交する / [男性が]…と性交する / 性交 / 性交するためだけの女 / いらいらする時などに発する強勢語

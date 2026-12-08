@@ -299,7 +299,7 @@ venture	《C》《U》(生命や金をかける)『危険な企て,冒険』,(�
 venturer	冒険者;投機家
 venturesome	(また venturous)(人が)大胆な,向こう見ずな(daring) / (行為が)冒険的な,危険な(risky)
 venturous	=venturesome
-venue	行為地(犯罪・不法行為などの発生地) ・現場 / 裁判地(裁判の行われる場所) / 会合場所; 開催地,予定地; (仕事などの)場所 〈米〉立場、意見 「a change of venue」で「会合場所の変更・裁判地の変更」
+venue	行為地(犯罪・不法行為などの発生地) ・現場 / 裁判地(裁判の行われる場所) / 会合場所; 開催地,予定地; (仕事などの)場所 《米》立場、意見 「a change of venue」で「会合場所の変更・裁判地の変更」
 ver.	《略》version
 veracious	(人が)真実を語る,正直な / (話などが)正確な,ほんとうの
 veracity	真実を語ること,正直さ / (事実・陳述の)真実性,正確さ
@@ -404,7 +404,7 @@ vex	〈人〉を『いらいらさせる』,怒らせる;悩ませる
 vexation	《U》いらだたしさ,腹立ち,悩み / 《C》《しばしば複数形で》悩みの種,しゃくの種
 vexatious	いらだたしい,腹立たしい,じれったい,わずらわしい
 vexed question	議論の多い(やっかいな)問題,難問
-vhf,VHF	very high frequency
+vhf,VHF	《略》very high frequency
 via	『…経由で』,を経て / …によって
 viability	生活力,生育力
 viable	生存できる,生活できる,生育できる / 実行できる
@@ -625,8 +625,8 @@ vixen	雌ギツネ / がみがみ女
 viz.	すなわち
 vizier,vizir	(イスラム教国の)高官,大臣
 vizor	=visor
-vl	Vulgar
-vlf,VLF	very low frequency
+vl	《略》Vulgar
+vlf,VLF	《略》very low frequency
 vocab.	《略》vocabulary
 vocable	音語(意味に関係なく音と文字からみた語),単語,母音 / 発声できる
 vocabulary	《C》(特定の人・グループ・分野で用いられるすべての)『語彙』,用語 / 《C》(アルファベット順に並べて語義や訳を付けた)語彙集,単語表(集) / 《U》(一言語の)全語彙

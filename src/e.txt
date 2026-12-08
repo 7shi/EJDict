@@ -2,7 +2,7 @@ E pluribus unum	多から一を(諸州の合一を目ざす米国の標語;米�
 E,E.,e,e.	east / eastern / 《C》英語アルファベットの第5字 / 《U》《E》(音階の)ホ音;ホ調 / 《C》《E》《米》(学校の成績の)E(5段階評価の第5位) / 《C》靴の幅広さを表す単位
 E.C.M.	European Common Market欧州経済共同体(公式名はEEC)
 E.E.	Electrical Engineer 電気技師
-E.T.	〈略〉地球外生命体(extraterrestrial) / 映画『E.T.』(1982年) / Eastern Time 米国の東部標準時
+E.T.	《略》地球外生命体(extraterrestrial) / 映画『E.T.』(1982年) / Eastern Time 米国の東部標準時
 EC	European Community欧州共同体
 ECG	《略》electrocardiogram
 EDP	《略》electronic data processing
@@ -92,7 +92,7 @@ Erasmus	エラスムス(『Desiderius ~』; 1466?‐1536;オランダの人文�
 Erie	エリー湖(北米五大湖の一つ)
 Erin	アイルランド(Ireland)
 Eros	エロス(古代ギリシアの愛の神;ローマ神話のCupidに当たる)
-Erse	《U》アイルランド語 / スコットランド・ゲール語《古風》
+Erse	《U》アイルランド語 / スコットランド・ゲール語《古》
 Es	einsteiniumの化学記号
 Esk.	《略》Eskimo
 Eskimo	エスキモー人 / エスキモー語 / エスキモー人(語)の
@@ -1149,7 +1149,7 @@ estrangement	(…との,…間の)仲たがい《+『with』(『between』)+『�
 estrogen	エストロゲン(動物の雌を発情させる卵胞ホルモン)(《英》oestrogen)
 estrous cycle	(雌の)発情期(《英》oestrus cycle)
 estuary	(潮のさす大きな川の)河口
-et al	〈略〉他(およびその他) / その他の人々 (ラテン語et aliiの略)
+et al	《略》他(およびその他) / その他の人々 (ラテン語et aliiの略)
 et seq.	and the following…以下参照
 eta	エータ(ギリシア語アルファベットの第7字Η,η;英語のE,eに相当)
 etc.	…『など』,その他…(ラテン語et cetera=and other thingsの略)
@@ -1573,7 +1573,7 @@ expulsion order	(外国人に対する)強制送還命令,強制出国命令
 expunge	(本などから)〈言葉など〉を削除する《+『名』+『from』+『名』》
 expurgate	〈書物など〉の不穏当な箇所を削除する
 expurgation	不穏当な部分の削除
-expwy	expressway
+expwy	《略》expressway
 exquisite	『絶妙な』,精巧な / (苦痛・快感などが)強烈な / (感受性が)鋭敏で洗練された
 ext.	《略》extension / 《略》exterior / 《略》external / 《略》extinct / 《略》extra / 《略》extract
 extant	(文書・建物・習慣などが)現存している

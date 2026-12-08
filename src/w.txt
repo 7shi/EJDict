@@ -1,9 +1,9 @@
-W,w	Watt / West; Western / wolfram(=tungsten,タングステン)の元素記号 / 英語アルファベットの第23文字 / W字形のもの / week / width / weight
+W,w	《略》Watt / 《略》West; Western / wolfram(=tungsten,タングステン)の元素記号 / 英語アルファベットの第23文字 / W字形のもの / 《略》week / 《略》width / 《略》weight
 W.A.	《略》Western Australia
 W.B.C.	white blood cell 白血球
 W.I.	《略》West Indies / 《略》West Indian
-W.W.I	World War I
-W.W.II	World War II
+W.W.I	《略》World War I
+W.W.II	《略》World War II
 W/B,W.B.	waybill(貨物運送状)
 WA	《略》Washington
 WAC	Women's Army Corps 陸軍婦人部隊
@@ -111,8 +111,8 @@ Wuhan	ウーハン,武漢(中国東部の省都)
 Wy.,WY,Wyo.	《略》Wyoming
 Wyoming	ワイオミング州(米国北西部の州;州都は Cheyenne;《略》Wy.,WY,Wyo.)
 w.b.	water ballast 水脚荷(みずあしに)
-w/	with
-w/o	without
+w/	《略》with
+w/o	《略》without
 wabble	=wobble(揺れる,グラグラする)
 wack	おい,君
 wackiness	《米》《俗》気違いじみていること,とっぴなこと
@@ -659,7 +659,7 @@ whacked	疲れ果てた
 whacker	とてつもなく大きいもの / 大うそ,大ぼら
 whacking	ピシャッと打つこと / たいへんな,すごい
 whacky	=wacky
-whale	鯨: 捕鯨に従事する 〔話〕 非常に大きい[すごい]もの (a ~ at [for, on] …の得意[熱心]な人) / (棒・むち・手などで)…を打つ,打ちのめす,ひどく打つ / …を打ち負かす
+whale	鯨: 捕鯨に従事する 《話》 非常に大きい[すごい]もの (a ~ at [for, on] …の得意[熱心]な人) / (棒・むち・手などで)…を打つ,打ちのめす,ひどく打つ / …を打ち負かす
 whaleboat	(オールでこぐ)海難救助船[もと捕鯨船だった]
 whalebone	鯨のひげ
 whaler	捕鯨船;捕鯨者
@@ -1351,7 +1351,7 @@ wove	weave の過去
 woven	weave の過去分詞
 wow	(賞賛・驚き・喜びなどを表して)まあ,わあ,あら / 大成功,大当り / ワウ(録音テープ再生時のモーター回転数の違いで生じる異常高(低)音)
 wpm	words per minute 1分間当たりのタイプ打字数
-wpn	weapon
+wpn	《略》weapon
 wrack	《U》破壊 / 難破 / 海藻(特に海岸に打ち上げられたもの)《文》《古》
 wraith	生霊(臨終前後に現れるという人の霊) / やせ衰えた人
 wrangle	口論,言い争い / (人と…について)口論する,言い争う《+with+『名』〈人〉+about(over)+『名』》 / …を口論して得る,説き伏せる / 《米西部》〈馬など〉の番(世話)をする,を駆り集める
@@ -1391,7 +1391,7 @@ wristband	(シャツなどの)そで口,カフス / (腕時計などの)バン�
 wristlet	(装飾用)腕輪
 wristwatch	腕時計
 wristy	(スポーツで)手首(リスト)の強い
-writ	《C》令状 / 《the Holy Writ》聖書 / 《法》令状; 書き物 / 〔古〕 writeの過去(分詞)
+writ	《C》令状 / 《the Holy Writ》聖書 / 《法》令状; 書き物 / 《古》 writeの過去(分詞)
 write	〈文字・文章・書物など〉を『書く』,記す;〈事〉を『書く』,手紙に書く / 〈手紙〉を『書く』 / 《話》〈人〉に『手紙を書く』 / 《通例受動態で》(書いたように)…をはっきりと示す,明記する,刻みつける / 字(文章など)『を書く』 / 『手紙を書く』,便りをする / 〈ペンなどが〉書ける
 write-in	候補者名簿にない人への投票;その投票された人
 write-off	(出納簿での)帳消し;帳消し額 / 全く価値のないもの

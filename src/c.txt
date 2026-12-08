@@ -76,7 +76,7 @@ Camelot	カメロット(アーサー王(King Arthur)の宮廷があったとい�
 Camembert	カマンベールチーズ(柔らかな味のフランス製チーズ)
 Cameroon,Cameroun	カメルーン(中央アフリカの西海岸にある共和国)
 Campfire Girls	キャンプファイアーガールズ(7‐18歳の少女を対象とした健全な心身を養うための米国の団体)
-Can	Canada; Canadian
+Can	《略》Canada; Canadian
 Canaan	カナンの地(Palestineの聖書名) / 《C》聖約の地,理想の地
 Canada	『カナダ』(北米大陸の北部,英連邦独立国;首都は Ottawa)
 Canadian	『カナダの;カナダ人の』 / 『カナダ人』
@@ -324,7 +324,7 @@ c.s.	《略》capital stock / 《略》civil service
 c.w.o.	cash with order 現金払い注文
 c/f	carried forward(簿記で)繰越し
 c/o,c.o.	[in] care of …『気付』,…方
-ca	circa
+ca	《略》circa
 ca.	《略》circa
 cab	《おもに米》タクシー(=taxicab) / 昔のつじ馬車 / (トラック・機関車などの)運転台,運転室
 cab rank	《おもに米》タクシー乗り場(《英》taxi rank)
@@ -1215,7 +1215,7 @@ ceremony	《C》《しばしば複数形で》『儀式』 / 《U》『礼儀』
 cereus	ハシラサボテン(熱帯アメリカ及び米国西部産) / サクランボ色の,淡紅色の
 cerise	サクランボ色,淡紅色
 cerium	セリウム(金属元素;化学記号はCe)
-cert	確実[なこと] / certificate / certification / certified / certify
+cert	確実[なこと] / 《略》certificate / 《略》certification / 《略》certified / 《略》certify
 certain	《補語にのみ用いて》(主語となる人が)『確信している』,信じて疑わない / (事が)『確かな』,疑いのない(sure) / 《名詞の前にのみ用いて》ある一定の / 《名詞の前にのみ用いて》(ある程度わかっているがそれ以上ははっきりしない)『ある』…,例の… / 《名詞の前にのみ用いて》いくぶんかの,多少の,ある程度の / (…のうちの)ある人々(もの),いくつか《+『of』+『名』》
 certainly	『確かに』,確実;きっと,まちがいなく / 《問いに応えて》『承知しました』,いいですとも,もちろん
 certainty	《U》確実性,必然性;確信 / 《C》確実なもの(こと),確かな見込み
@@ -1245,7 +1245,7 @@ cetacean	(クジラ・イルカなど)水棲(すいせい)哺乳類の
 cf.	《略》参照せよ(compareを意味するラテン語conferの略)
 cg.	《略》centigram[s]
 cgm.	《略》centigram; centigrams
-cgs,c.g.s.,CGS	centimeter-gram-second
+cgs,c.g.s.,CGS	《略》centimeter-gram-second
 cha-cha	チャチャチャ(ラテンアメリカの早い動きのダンス)
 chaconne	シャコンヌ(静かで穏やかな感じのスペインのダンス);その曲
 chafe	…をこすって暖める / …をこすってすりむく / …をいらだたせる,じらす / (…で)すりむける,すり切れる;すりむいて痛む《+『from』+『名』》 / すり傷
@@ -1336,7 +1336,7 @@ chanty	=chantey
 chaos	《U》(天地創造以前の)混とん / 《U》(一般に)『混乱状態』,無秩序;《C》混乱したもの
 chaotic	混とんとした,無秩序の
 chaotically	混とんとして,無秩序に
-chap	《C》『やつ』(=fellow)《英略式》 / 《名》(皮膚の)ひび,あかぎれ
+chap	《C》『やつ』(=fellow)《英》《話》 / 《名》(皮膚の)ひび,あかぎれ
 chaparral	低木の茂み
 chapbook	呼び売り本(昔,行商人が売った通俗読み物の小冊子)
 chapeau	帽子(hat)
@@ -1643,7 +1643,7 @@ chlorite	緑泥石
 chloroform	クロロホルム(麻酔薬として用いる) / …にクロロホルムで麻酔する
 chloromycetin	クロロマイセチン(抗生物質の一種;商標名)
 chlorophyll,chlorophyl	葉緑素
-chm	chairman
+chm	《略》chairman
 choc-ice	チョコアイス(チョコレートでくるんでアイスクリーム)
 chock	(たる・車輪などの下にはさむ)止め木,くさび / (ボートを止める)止めくさび,;(甲板上にボートを載せる)敷き台,まくら木 / …をくさび(止め木)で止める
 chockablock	(…で)ぎっしり詰まった《+『with』+『名』》
@@ -1712,7 +1712,7 @@ chrome yellow	クロム黄(クロム化合物から作られる黄色顔料)
 chromic	クロムの,クロム(特に3価のクロム)を含む
 chromic acid	クロム酸
 chromium	クロム,クロミウム(金属元素;化学記号は『Cr』)
-chromo	《C》カラー印刷物 / 多色刷りの版画《略式・古》
+chromo	《C》カラー印刷物 / 多色刷りの版画《話》《古》
 chromosome	染色体
 chromosphere	彩層(太陽の周辺を取り巻いている白熱ガスの層) / 恒星を取り巻くガス層
 chron.	《略》chronicle / 《略》chronological / 《略》chronology
@@ -1896,7 +1896,7 @@ civilly	礼儀正しく,ていねいに / 民法に従って
 civvies	(軍服に対して)平服,背広
 civvy street	《俗》《まれ》(軍隊生活に対して)市民生活
 ck.	《略》cash / 《略》check / 《略》cook
-cl	centiliter[s]
+cl	《略》centiliter[s]
 cl.	《略》centiliter[s] / 《略》class / 《略》classification / 《略》clause / 《略》clearance / 《略》clerk
 clabber	濃くてすっぱい牛乳・(凝固した)牛乳・酸敗凝固した牛乳 / 〈牛乳が〉濃く固まる・凝固する、酸っぱくなる、酸敗して固まる / 固まらせる
 clack	(堅いものを打ち合わせるような)カタッ(パチッ)という音 / カタッ(パチッ)と音がする / …にカタッ(パチッ)と音を立てさせる
@@ -2202,10 +2202,10 @@ cluster	(花・果実などの)『ふさ』《+『of』+『名』》 / (密集�
 cluster bomb	クラスター(集束)爆弾
 clutch	…を『ぐいとつかむ』,しっかり握る / (…を)『つかもうとする』,握ろうとする《+『at』+『名』》 / (…を)『ぐいとつかむこと』,しっかり握ること《+『at』+『名』》 / 《複数形で》(…の)『手中』,把握力,支配力《+『of』+『名』》 / (自動車などの)クラッチ / 《米》《話》《単数形で》重大な局面,危機 / (卵の)一かえり,一腹のひな(卵)
 clutter	(…で)〈場所など〉を取り散らかす《+『up』+『名』(+『名』+『up』)+『with』+『名』》 / 《U》《C》混乱,散乱 / 《C》散乱した物,がらくた
-cm,cm.	centimeter[s]
+cm,cm.	《略》centimeter[s]
 cml.	《略》commercial
 co-opt	(現在の会員が投票して)(…に)〈会員〉を選出する《+『名』+『into』(『onto』)+『名』》 / (…に)〈相手〉を引き入れる《+『名』+『into』+『名』(do『ing』)》
-coach	(箱形・屋根付き)『大型四輪馬車』;(鉄道以前の)駅馬車 / (sleeping car, parlor carと区別して)普通客車 / 《米》大型バス;《英》長距離バス / (また『coacher』)(競技車・チームなどの)『コーチ』,監督;(野球で)(1塁・3塁の)走塁コーチ;(歌手・俳優などの)指導者;(受験指導の)家庭教師 / 〈米〉(飛行機・列車・バスなどの)普通席 / 〈チーム・学生など〉を『指導する』;…に(…の)指導をする《+『名』+『for』+『名』,+『名』+『in』+『名』(do『ing』)》 / 指導をする,コーチをする
+coach	(箱形・屋根付き)『大型四輪馬車』;(鉄道以前の)駅馬車 / (sleeping car, parlor carと区別して)普通客車 / 《米》大型バス;《英》長距離バス / (また『coacher』)(競技車・チームなどの)『コーチ』,監督;(野球で)(1塁・3塁の)走塁コーチ;(歌手・俳優などの)指導者;(受験指導の)家庭教師 / 《米》(飛行機・列車・バスなどの)普通席 / 〈チーム・学生など〉を『指導する』;…に(…の)指導をする《+『名』+『for』+『名』,+『名』+『in』+『名』(do『ing』)》 / 指導をする,コーチをする
 coach park	長距離バス駐車場
 coachbuilder	バスやトレーラーのデザイン・製造を行う専門家
 coacher	=coach4
@@ -2720,7 +2720,7 @@ companionway	(船の)甲板昇降口の階段
 company	《U》『来客』,客 / 《C》『会社』(《略》(単数)『co.』,(複数)『cos.』;会社名の時は『Co.』) / 《U》交際,付き合い / 《U》『仲間』,友だち / 《C》《集合的に》(…の)『団体』,一行,一座,劇団《+『of』+『名』》 / 《C》(陸軍の)歩兵中隊 / 《C》《集合的に》(船の)全乗組員
 company manners	よそ行きの態度(行儀)
 company union	《C》企業別労働組合 / 企業内組合
-compar	comparative
+compar	《略》comparative
 comparable	比較できる,類似点がある;(…と)比較できる《+『with』(『to』)+『名』》 / 匹敵する,肩を並べられる;(…に)匹敵する《+『with』(『to』)+『名』》
 comparably	比較できるほどに,同等に
 comparative	『比較の』,比較による / 比較的,かなりの / 比較級の / 比較級
@@ -3305,7 +3305,7 @@ contrail	飛行機雲
 contraindicate	〈薬・療法〉に禁忌を指示する
 contraindication	(薬・療法の)禁忌症状
 contralto	《U》コントラルト(tenorとsopranoとの間で女性最低音) / 《C》コントラルト歌手 / コントラルトの
-contraption	複雑な装置; 奇想天外な機械 / 仕掛け《略式》
+contraption	複雑な装置; 奇想天外な機械 / 仕掛け《話》
 contrapuntal	(作曲法で)対位法の,対位法による
 contrarily	これに反して,逆に / 《話》意地悪く,へそ曲がりに
 contrariwise	これに反して / (順序・方向などが)反対に,逆に / 《話》ひねくれて,意地悪く
@@ -3619,7 +3619,7 @@ coruscation	輝き,きらめき / (知性の)きらめき
 corvee	(領主・政府への納税の代わりの)無報酬労働,徴用
 corvet,corvette	コルベット艦(対空対潜装置をもつ輸送船護送艦) / (昔の)小型戦艦
 coryza	鼻カタル,鼻かぜ
-cos	cosine / =because
+cos	《略》cosine / =because
 cosh	(武器として用いる金属・石などを詰めた)こん棒
 cosignatory	連判人,連署人(国)
 cosigner	(手形などの)連帯保証人 / =cosignatory
@@ -3873,7 +3873,7 @@ cozen	〈人〉をだます
 cp.	《略》compare
 cpd.	《略》compound
 cpl.	《略》corporal
-cps	cycles per second・= c.p.s.
+cps	《略》cycles per second・= c.p.s.
 cr.	《略》credit / 《略》creditor / 《略》crown
 crab	《C》カニ;《U》カニの肉 / 《C》《話》気むずかし屋 / ぶつぶつ不平を言う / …をふくれさせる / = crab louse(毛ジラミ)
 crab louse	毛ジラミ(人間の性器やわきの下の毛につくシラミ)
@@ -4256,7 +4256,7 @@ crystallization	結晶作用;《C》結晶体
 crystallize,crystallise	…を結晶化させる / 〈思想など〉を具体化させる / 〈果物〉を溶かした砂糖でおおう / 結晶する / 〈思想などが〉(…に)具体化する《+『into』+『名』》
 crystallography	結晶学
 crème	濃厚なリキュール酒
-cs	case[s]
+cs	《略》case[s]
 ct.	《略》carat / 《略》cent / 《略》country / 《略》court
 ctf.	《略》certificate
 ctg.,ctge.	《略》cartage
@@ -4465,7 +4465,7 @@ cutting room	映画フイルムなどの編集室
 cuttlefish	コウイカ(甲いか);(一般に)イカ
 cutup	目立ちたがる人,(人の注意を引くために)いたずらをする人
 cutworm	ネキリムシ(根切り虫)(植物の根を食い切る害虫の総称)
-cw	clockwise
+cw	《略》clockwise
 cwm	(ウェールズ語)圏谷(けんこく)(氷河の浸食によって山頂などにできた円形のくぼ地)
 cwt.	《略》hundredweight
 cyan	青緑色,シアン

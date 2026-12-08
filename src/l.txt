@@ -1,4 +1,4 @@
-L,l	lira(イタリアの貨幣単位リラ) / pound(英国の貨幣単位ポンド;ラテン語libraの略) / 《C》英語アルファベットの第『12』字 / 《C》『L』字形[のもの] / 《U》(ローマ数字の)『50』 / liter[s]
+L,l	lira(イタリアの貨幣単位リラ) / pound(英国の貨幣単位ポンド;ラテン語libraの略) / 《C》英語アルファベットの第『12』字 / 《C》『L』字形[のもの] / 《U》(ローマ数字の)『50』 / 《略》liter[s]
 L-driver	運転教習生
 L-plate	仮免許プレート(運転者が教習生であることを示す)
 L.	《略》Latin / 《略》Licentiate / 《略》Linnaean / 《略》Lake / 《略》latitude / 《英》learner(自動車の運転の仮免許マーク)
@@ -79,7 +79,7 @@ Levite	レビ(レビ族の祖;旧約聖書「創世記」) / レビ族の人,レ
 Leviticus	レビ記(旧約聖書中の一書)
 Lexington	レキシントン(米国Massachusetts州東部の町;米国独立戦争の最初の戦いが行われた場所)
 Li	lithiumの化学記号
-Lib	Liberal Party
+Lib	《略》Liberal Party
 Liberal Party	自由党
 Liberia	リベリア(アフリカ西海岸の共和国;首都はMonrovia)
 Libra	(星座の)天秤(てんびん)座 / (占星術で)天秤宮
@@ -1047,7 +1047,7 @@ listener	耳を傾ける人,聞き手;(ラジオ)聴取者
 listing	《U》(名簿などの)表の作成 / 《C》表の記載事項
 listless	気乗りしない,無関心な
 lists	(中世の)闘技場
-lit	lightの過去・過去分詞 / literature / literally / liter
+lit	lightの過去・過去分詞 / 《略》literature / 《略》literally / 《略》liter
 litany	(キリスト教会の)連祷(れんとう)(司祭語句に会衆が唱和する祈りの形式) / 《the L-》英国国教会祈祷書(the Book of Common Prayer)中の連祷・嘆願 / 反復する詠唱 / 延々と続くもの[リスト], 長談議, 退屈な説明
 litchi	レイシ(中国産の常緑小高木) / レイシの実(薄皮の白い実で甘い)
 litchi nut	レイシの実
@@ -1198,7 +1198,7 @@ locomotive	『機関車』 / 運動の,移動する,移動力のある
 locomotor	運動の,移動の / 運動力のあるもの(人)
 locoweed	ロコ草(米国産の有毒なマメ科植物で家畜の脳を冒す)
 locum	(医師・牧師などの)代行,代理
-locus	(法律用語で)場所,位置 / (数学で,点が描く)軌跡
+locus	《法》場所,位置 / (数学で,点が描く)軌跡
 locus classicus	標準的典拠,標準句(ある語の説明などのためによく引用される句)
 locus sigilli	(ラテン語)(文書などの)捺印(なついん)箇所
 locust	イナゴ,バッタ;《米》セミ / ハリエンジュ,ニセアカシア(堅い木材)

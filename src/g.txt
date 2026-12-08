@@ -75,7 +75,7 @@ Giza	ギザ(エジプトCairo付近の町;近くにthe Great Pyramidとthe Great
 Gladstone bag	まん中で二つに開く小型の旅行かばん
 Glasgow	グラスゴー(Scotland南西部の港市)
 Glorious Revolution	名誉革命(1688‐89)
-Gmc,Gmc.	Germanic
+Gmc,Gmc.	《略》Germanic
 Gobi	(モンゴル地方の)ゴビ砂漠
 God Save the Queen	英国国歌(Kingの統治の場合God Save the King)
 God-fearing	神を恐れる;信仰深い
@@ -128,7 +128,7 @@ Grub Street	(金のために書く)三文文士たち;三文文士の生き方
 Grundyism	(特に男女間の交際で)因襲にこだわること,世間体を気にすること
 Gruyere	グリュイエールチーズ(小穴のあいたスイスのチーズ)
 Gt.Br.,Gt.Brit.	《略》Great Britain
-Gu	Guam
+Gu	《略》Guam
 Guam	グアム島(太平洋マリアナ群島の主島で,アメリカ合衆国の自治領)
 Guangzhou	広州(中国南東部の海港)
 Guatemala	グアテマラ(中米の共和国;その首都)
@@ -1121,7 +1121,7 @@ grease	グリース(機械の潤滑油) / …にグリースを塗る;…を油�
 grease gun	(強力な)グリース注入器
 greasepaint	(俳優のメーキャップに用いる)どうらん
 greaseproof	(紙が)防油脂性の
-greaser	(機械に)油を差す人 / 《俗》《軽べつして》ラテンアメリカ人,(特に)メキシコ人
+greaser	(機械に)油を差す人 / 《差別表現》《俗》《軽べつして》ラテンアメリカ人,(特に)メキシコ人
 greasily	油染みて / 脂っこく / すべすべして
 greasiness	油染みていること / 脂っこさ / すべすべしていること
 greasy	油だらけの;油を塗った / 脂っこい,脂ぎった / つるつるした,すべすべした
