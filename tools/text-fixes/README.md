@@ -14,12 +14,13 @@
 | `scripts/pos.py` | 訳語の区分ごとに品詞を付ける。品詞と同時に区分の誤りと修正案を LLM に出させ、2 つのモデルを突き合わせ、採否を記録し、`fixes-pos.txt` と `pos.tsv` を書き出す |
 | `scripts/pos_tags.py` | `pos.tsv` を今の `src/` のタグ (`tags.tsv` の記法) に合わせて更新する |
 | `scripts/pos_redo.py` | `pos_tags.py` の規則で決まらない一部の区分 (略語・注記だけの区分など) の品詞を LLM で付け直す |
+| `scripts/uc_scan.py` | 《U》《C》の付いていない名詞の区分の可算・不可算を、ローカル LLM で調べる (候補を集めるだけ) |
 | `scripts/tags_survey.py` | `tags.tsv` の品詞以外のタグが `src/` にどう付いているかを数える (調査だけで、値は変えない) |
 | `scripts/tags_fix.py` | 品詞以外のタグを機械的な規則と `tag.tsv` で `src/` に入れて整える (作者の承認の後) |
 | `scripts/tags_scan.py` | `tags.tsv` の品詞以外のタグの付け漏れを、ローカル LLM で `src/` の全体から探す (候補を集めるだけ) |
 | `scripts/common.py` | `check.py` と `pos.py` に共通の定義 (`src/` の読み込み、区分への分割、誤りの種類など) |
 | `scripts/llm.py` | ローカル LLM を呼び出すモジュール |
-| `PROMPT.md` | `check.py`・`pos.py`・`pos_redo.py` が LLM に送るプロンプト (サブコマンドごとの節) |
+| `PROMPT.md` | `check.py`・`pos.py`・`pos_redo.py`・`tags_scan.py`・`uc_scan.py` が LLM に送るプロンプト (サブコマンドごとの節) |
 
 スクリプトはすべて Python の標準ライブラリだけで動く。作業中のデータ (誤りの一覧 `issues.tsv`、採否の記録 `decisions.tsv`、モデルの出力 `work/`) はリポジトリには含めない。
 
@@ -171,6 +172,14 @@ python3 tools/text-fixes/scripts/pos_redo.py tag --provider ollama
 python3 tools/text-fixes/scripts/pos_redo.py compare                    # work/redo/compare.tsv
 python3 tools/text-fixes/scripts/pos_redo.py decide < 判定.tsv          # 見出し語<TAB>区分番号<TAB>採用<TAB>理由
 python3 tools/text-fixes/scripts/pos_redo.py apply --write              # pos.tsv に当てる (pos_tags.py の後)
+```
+
+`uc_scan.py` は、`pos.tsv` の値が 名 の区分 (《U》《C》の付いていない名詞の区分、約 38,000) について、2 つのローカル LLM に U・C・U,C・C,U・`-` (固有名詞など付けないもの) のどれかを答えさせる。可算・不可算は訳語の文には書かれていないので、見出し語のその意味での英語の使い方で判定させる。見出しごとにすべての区分を見せ、「対象:」の行で判定する区分を示す。`compare` は答えの一致 (同・順が違う・一部が同じ・片方が -・違う) を出す。`pos.tsv` は書き換えない (候補から何を採るかは人が決める)。
+
+```
+python3 tools/text-fixes/scripts/uc_scan.py tag --provider strata
+python3 tools/text-fixes/scripts/uc_scan.py tag --provider ollama
+python3 tools/text-fixes/scripts/uc_scan.py compare                     # work/ucscan/compare.tsv
 ```
 
 ## 品詞以外のタグ
