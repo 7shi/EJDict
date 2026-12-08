@@ -1,7 +1,9 @@
-"""tags.tsv の品詞以外のタグを、人の決めた規則で src/ に入れる (標準ライブラリのみ)。
+"""tags.tsv の品詞以外のタグを、人の決めた規則で直す修正を fixes-tag.txt に書き出す (標準ライブラリのみ)。
 
-規則ごとに変わる区分を数え、--write で src/ を書き換える。何度当てても結果は変わらない
-(すでに当たっている区分は変えない)。区分の数と、訳語の文は変えない。
+src/ の書き換えには作者の承認が要るので、src/ は直接変えない。規則ごとに変わる区分を数え、--write で
+修正を fixes-tag.txt (形式は fixes.txt と同じ) に書き出す。承認を得てから apply.py --fixes で src/ に
+当てる。当てた後の src/ に実行しても変わる区分はない (すでに当たっている区分は変えない)。
+区分の数と、訳語の文は変えない。1 行に複数の規則が当たるものは、最初の規則の節に置く。
 
   1. 《差別表現》: 人が決めた区分 (DISCRIM) の先頭に入れる。差別的と訳語の文で示す区分と、
      民族・人種を指す語に侮蔑のラベル (《禁句》《軽蔑》など) が付いた区分
@@ -19,7 +21,8 @@
 
 リポジトリの最上位で実行する:
   python3 tools/text-fixes/scripts/tags_fix.py           # 変わる区分の一覧と集計だけ
-  python3 tools/text-fixes/scripts/tags_fix.py --write   # src/ を書き換える
+  python3 tools/text-fixes/scripts/tags_fix.py --write   # fixes-tag.txt に書き出す
+  python3 tools/text-fixes/scripts/apply.py --fixes tools/text-fixes/fixes-tag.txt --write   # 承認の後
 """
 
 import argparse
@@ -28,7 +31,7 @@ import os
 import re
 import sys
 
-from common import LETTERS, SEP, SRC, split_senses
+from common import HERE, LETTERS, SEP, SRC, split_senses
 from tags_survey import ABBR_WORD
 
 # 《差別表現》を入れる区分 (見出し語, 1 から数えた区分の番号)。人の判断 (2026-12-07)
@@ -83,6 +86,11 @@ LABEL = r"(?:米|英|俗|話|文|古|まれ)"
 COMBINED = re.compile(rf"《({LABEL}(?:・?{LABEL})+)》")
 COMBINED_KEEP = {"米・英話"}
 
+FIXES_TAG = os.path.join(HERE, "fixes-tag.txt")
+FIXES_TAG_HEADER = "# 品詞以外のタグの修正。tags_fix.py --write が書き出す。作者の承認の後に apply.py --fixes で当てる。形式は README.md を参照"
+# 節の順 (規則の番号の順)
+RULES = ("差別表現", "組み合わせのラベル", "略", "別の書き方", "法")
+
 # 日本語の文字
 JAPANESE = re.compile(r"[ぁ-んァ-ヴ一-龥]")
 
@@ -118,40 +126,47 @@ def fix_sense(word, i, sense, stats):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("--write", action="store_true", help="src/ を書き換える (省略時は一覧と集計だけ)")
+    parser.add_argument("--write", action="store_true", help="fixes-tag.txt に書き出す (省略時は一覧と集計だけ)")
     args = parser.parse_args()
 
     stats = collections.Counter()
     seen = set()
+    entries = collections.defaultdict(list)  # 節 → [(修正前, 修正後)]
     for letter in LETTERS:
         path = os.path.join(SRC, f"{letter}.txt")
         with open(path, encoding="utf-8") as f:
             lines = f.read().split("\n")
-        changed = False
-        for k, line in enumerate(lines):
+        for line in lines:
             if "\t" not in line:
                 continue
             word, meaning = line.split("\t", 1)
             senses = split_senses(meaning)
             if SEP.join(senses) != meaning:
                 sys.exit(f"区分に分けて戻すと元に戻らない: {word}")
+            before = collections.Counter(stats)
             new = [fix_sense(word, i, s, stats) for i, s in enumerate(senses, 1)]
             for i in range(1, len(senses) + 1):
                 if (word, i) in DISCRIM or i in ABBR_EXTRA.get(word, ()):
                     seen.add((word, i))
             if new != senses:
-                lines[k] = f"{word}\t{SEP.join(new)}"
-                changed = True
-                print(f"- {line}\n+ {lines[k]}\n")
-        if changed and args.write:
-            with open(path, "w", encoding="utf-8") as f:
-                f.write("\n".join(lines))
+                after = f"{word}\t{SEP.join(new)}"
+                rule = next(r for r in RULES if stats[r] > before[r])
+                entries[rule].append((line, after))
+                print(f"- {line}\n+ {after}\n")
     missing = (DISCRIM | {(w, i) for w, v in ABBR_EXTRA.items() for i in v}) - seen
     if missing:
         sys.exit(f"src/ にない区分: {sorted(missing)}")
     print("変わる区分:", dict(stats) or "なし")
     if args.write:
-        print("src/ を書き換えた")
+        out = [FIXES_TAG_HEADER]
+        for rule in RULES:
+            if entries[rule]:
+                out += ["", f"## {rule}"]
+                for a, b in entries[rule]:
+                    out += ["", f"- {a}", f"+ {b}"]
+        with open(FIXES_TAG, "w", encoding="utf-8") as f:
+            f.write("\n".join(out) + "\n")
+        print(f"書き出した: {FIXES_TAG} ({sum(map(len, entries.values()))} 行)")
 
 
 if __name__ == "__main__":
