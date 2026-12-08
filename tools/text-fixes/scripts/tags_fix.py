@@ -6,12 +6,14 @@ src/ の書き換えには作者の承認が要るので、src/ は直接変え�
                  「,」でつないで (なければ `-`) タブで区切って並べる。どの区分にどのタグを付けるかは
                  このファイルに記録し、スクリプトには持たない。
   fixes-tag.txt  タグの文面の修正 (形式は fixes.txt と同じ)。タグを足す修正は含まない。
+  tag-combined.tsv  組み合わせのラベルと分けた形。元のラベルと、分けたタグを「,」でつないだものを
+                 タブで区切る (「米・英話<TAB>米,英,話」)。置き換えの記録として作者に確かめる。
 
 文面の修正 (fixes-tag.txt) の規則。区分の数は変えない。1 行に複数の規則が当たるものは、最初の規則の節に置く。
 
-  1. 組み合わせのラベル: 登録されたタグを 2 つ以上つないだラベル (《米話》《古・文》など) を、
-     src/ の順のまま登録されたタグに分ける (《米》《話》)。「おもに」「時に」などの付くもの (《おもに英》) は
-     意味が変わるので分けない。《米・英話》は《米》《英》《話》か《米》《英話》か分からないので分けない
+  1. 組み合わせのラベル: タグを 2 つ以上つないだラベル (《米話》《古・文》など) を、tag-combined.tsv の
+     組み合わせのとおり書いてある位置のまま分ける (《米》《話》)。「おもに」「時に」などの付くもの (《おもに英》) は
+     意味が変わるので載せない
   2. 別の書き方: tags.tsv の旧表記にない書き方 (〔俗〕〈米〉(英話)《英語》《略式》(古風) など、VARIANTS) を、
      書いてある位置のまま登録されたタグに直す。《略式》は《話》、古風・古語は《古》 (人の判断 2026-12-08)
   3. 《法》: 「(法律用語で)」「(法律用語)」を、書いてある位置のまま《法》に直す
@@ -35,7 +37,6 @@ src/ の書き換えには作者の承認が要るので、src/ は直接変え�
 import argparse
 import collections
 import os
-import re
 import sys
 
 from common import HERE, LETTERS, SEP, SRC, split_senses
@@ -48,10 +49,7 @@ FIXES_TAG_HEADER = ("# 品詞以外のタグの文面の修正。tags_fix.py fix
 # 節の順 (規則の番号の順)
 RULES = ("組み合わせのラベル", "別の書き方", "法", "後ろのタグ")
 
-# 組み合わせのラベル: 登録されたタグ (使用域・地域) を 2 つ以上、「・」を挟んでまたは続けて書いたもの
-LABEL = r"(?:米|英|俗|話|文|古|まれ)"
-COMBINED = re.compile(rf"《({LABEL}(?:・?{LABEL})+)》")
-COMBINED_KEEP = {"米・英話"}
+COMBINED_PATH = os.path.join(HERE, "tag-combined.tsv")
 
 # 別の書き方のラベル → 登録されたタグ (書いてある位置のまま直す)
 VARIANTS = {
@@ -70,18 +68,25 @@ NOUN_VALUES = {"名", "U", "C", "U,C", "C,U"}
 LAW = {"(法律用語で)": "《法》", "(法律用語)": "《法》"}
 
 
-def split_combined(m):
-    if m[1] in COMBINED_KEEP:
-        return m[0]
-    return "".join(f"《{t}》" for t in re.findall(LABEL, m[1]))
+def read_combined(path=COMBINED_PATH):
+    """tag-combined.tsv を {《元のラベル》: 分けた形} で返す。"""
+    table = {}
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            label, tags = line.rstrip("\n").split("\t")
+            table[f"《{label}》"] = "".join(f"《{t}》" for t in tags.split(","))
+    return table
+
+
+COMBINED = read_combined()
 
 
 def fix_sense(sense, value, stats):
     """文面の修正を当てた区分と、末尾から消したタグのリストを返す。stats に規則ごとの数を足す。"""
-    new = COMBINED.sub(split_combined, sense)
-    if new != sense:
-        stats["組み合わせのラベル"] += 1
-        sense = new
+    for old, tags in COMBINED.items():
+        if old in sense:
+            stats["組み合わせのラベル"] += 1
+            sense = sense.replace(old, tags)
     for rule, table in (("別の書き方", VARIANTS), ("法", LAW)):
         for old, tag in table.items():
             if old in sense:
