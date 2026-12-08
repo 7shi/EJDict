@@ -1,22 +1,22 @@
 U,u	uraniumの化学記号 / 上流の,上流階級にふさわしい / (映画が)児童観覧用の / 英語アルファベットの第21字 / U字形[のもの];a U-tube U字管
 U-boat	ドイツの潜水艦(第一次および第二次世界大戦中に活躍した)
 U-turn	自動車の U ターン / 《俗》(方針などの)180度転換;(急激な)方向転換,逆行
-U.	《略》union / 《略》unit / 《略》university / 《略》upper
-U.S.,US	United States 合衆国 / 《略》unserviceable
-U.S.S.	《略》United States Senate(Senator) / United States Ship 米国船
+U.	union / unit / university / upper
+U.S.,US	United States 合衆国 / unserviceable
+U.S.S.	United States Senate(Senator) / United States Ship 米国船
 U.S.S.R.,USSR	the Union of Soviet Socialist Republics(ソビエト社会主義共和国連邦,ロシア語ではСССРと略す)
-U/W,u/w	《略》underwriter
-UAR,U.A.R.	《略》United Arab Republic
+U/W,u/w	underwriter
+UAR,U.A.R.	United Arab Republic
 UFO,U.F.O.	Unidentified Flying Object 未確認飛行物体,空飛ぶ円盤
-UK,U.K.	《略》United Kingdom
+UK,U.K.	United Kingdom
 UMT	universal military training 一般人軍事教練
-UN,U.N.	《略》United Nations
+UN,U.N.	United Nations
 UNCTAD	United Nations Conference of Trade and Development 国連貿易開発会議
 UNESCO	ユネスコ,国際連合教育・科学・文化機構
 UNICEF	ユニセフ,国際連合国際児童緊急基金(United Nations International Children's Emergency Fund)
 UNO	United Nations Organization 国際連合[機構]
 UNRWA	United Nations Relief and Works Agency 国連難民救済事業機関
-UPC	《略》universal product code
+UPC	universal product code
 UPI	United Press International UPI 通信社
 URL	URL(インターネット上の情報の場所を示すアドレス;uniform resource locator)
 USA,U.S.A.	《通例 the~》United States of America アメリカ合衆国 / United States Army 米国[常備]陸軍
@@ -28,8 +28,8 @@ USIA	United States Information Agency 米国情報局
 USM	United States Mail 米国郵便[制度]
 USMC	United States Marine Corps 米国海兵隊
 USN	United States Navy 米国海軍
-UT,Ut.	《略》Utah
-UV	《略》ultraviolet
+UT,Ut.	Utah
+UV	ultraviolet
 Uganda	ウガンダ(アフリカ東部の独立国;首都 Kampala)
 Ukraine	ウクライナ(旧ソ連南西部の共和国;豊かな農産地で首都は Kiev)
 Ukrainian	《C》ウクライナ人 / 《U》ウクライナ語 / ウクライナの,ウクライナ人(語)の
@@ -44,7 +44,7 @@ United Arab Republic	アラブ連合共和国(現在のエジプトアラブ共�
 United Kingdom	『イギリス連合王国』(英本国のこと;大ブリテンと北アイルランドとの連合王国;公式名は the United Kingdom of Great Britain and Northern Ireland;《略》UK)
 United Nations	『国際連合』(1945年 San Francisco において世界50か国の共同署名により発足した国際的連盟で,かつての国際連盟(the League of Nations)に代わる新たな機関;本部は New York 市にある;《略》UN,U.N.)
 United States,United States of America	『アメリカ合衆国』,米国
-Univ.	《略》University
+Univ.	University
 Upper House	上院(《英》the House of Lords,《米》the Senate の別名)
 Upper Volta	オートボルタ (アフリカ西部の共和国Burkina Fasoの旧名)
 Ural Mountains	ウラル山脈(ヨーロッパとアジアの自然境界をなす)
@@ -79,7 +79,7 @@ ulcerous	潰瘍性の / 潰瘍になった(ulcerated)
 ullage	(たる・びんなどで液体の蒸発・漏出などによる)不足量,目減り量
 ulna	(人の腕,動物の前肢の)尺骨
 ulster	アルスターコート(ベルト付きのゆったりした防寒用長コート)
-ult	《略》ultimate / 《略》ultimately / (また ulto)ultimo
+ult	ultimate / ultimately / (また ulto)ultimo
 ulterior	《話》(動機・目的などが)表面に出ない,隠れた(hidden) / 向こうの,かなたの
 ultimata	ultimatumの複数形
 ultimate	『最後の』,最後の,究極の / 『最大限の』,極限の / 根本的な / 最も遠い / 最終(究極,最高)のもの
@@ -554,7 +554,7 @@ unite	…を『結合させる』,一つにする / (結婚によって)…を�
 united	一致協力した,協調の / 共同した,提携した,団結した / 連合した,合併した
 unitize,unitise	…を一つ[の単位]にまとめる,単一体(統一体)にする
 unity	《U》『単一性,統一性』;《C》単一体,統一体 / 《C》《U》(古典劇構成での)一致 / 《U》(…との)『協調』,調和《+with+名》
-univ.	《略》universal / 《略》university
+univ.	universal / university
 univalent	(化学で)一価の
 univalve	単殻軟体動物(カタツムリなど) / 単殻の
 universal	『すべての人々の』,万人共通の;全世界の / 普遍的な,一般的な,全般的な
@@ -943,7 +943,7 @@ useless	『無益な』,むだな / 『役に立たない』,使いものにな�
 user	使用者,消費者 / 財産権[の使用]
 usher	(教会・劇場などの)『案内人』;《おもに英》(法廷などの)門衛 / 《米》(結婚式の)先導役 / (…へ)…を案内する《+名+to(into, in)+名》
 usherette	(教会・劇場などの)女子案内係(役)
-usu.	《略》usual / 《略》usually
+usu.	usual / usually
 usual	『いつもの』,通例の,おきまりの
 usually	『普通は』,通例,通常,いつもは
 usurer	高利貸し

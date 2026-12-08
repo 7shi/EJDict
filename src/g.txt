@@ -1,31 +1,31 @@
 G clef	(音楽の)ト音記号
-G,g	《C》英語アルファベットの第7字 / 《U》(音階の)ト音,ト調 / 《U》重力の加速度 / 《U》《G-》《米》《俗》1,000ドル
+G,g	《C》英語アルファベットの第7字 / 《U》(音階の)ト音,ト調 / 《U》重力の加速度 / 《U》《G-》《米俗》1,000ドル
 G-Spot	Gスポット(ドイツの医師Grafenbergが女性の膣内に発見した性感スポット)
 G-man	連邦検察局(FBI)の刑事,秘密警察員,ジーメン[Government man]
 G-rated	(映画など)一般向けの
 G-suit	重力服(加速度の影響を防ぐ服)
-G.	《略》German / 《略》Gulf
+G.	German / Gulf
 G.A.	General Assembly 国連総会 / general average(海上保険の)共同海損
 G.A.W.	guaranteed annual wage 年間保証賃金
-G.B.,GB	《略》Great Britain
-G.C.T.	《略》Greenwich Civil Time
-G.M.	《略》General Manager / 《略》guided missile
+G.B.,GB	Great Britain
+G.C.T.	Greenwich Civil Time
+G.M.	General Manager / guided missile
 G.O.P.,GOP	Grand Old Party米国共和党
 G.T.	gross ton総トン,英トン
-GA,Ga.	《略》General Admiral / (またGa)Georgia / 《略》Georgia
+GA,Ga.	General Admiral / (またGa)Georgia / Georgia
 GATT	General Agreement on Tariffs and Tradeガット(関税ならびに貿易に関する一般協定;1947年Genevaで調印1948年発効)
 GCA	ground-controlled approach地上からの誘導着陸[装置]
 GCE	General Certificate of Education《英》中等学校終了資格試験
 GDP	Gross Domestic Product国内総生産
 GHQ	General Headquarters 総司令部
 GI	アメリカ兵[Government Issue(政府支給)の略] / 官給の,軍隊式の
-GK.	《略》Greek
+GK.	Greek
 GLC	Greater London Council 大ロンドン市会
 GMT,G.M.T.	Greenwich Mean Time グリニッジ標準時
 GNP	Gross National Product国民総生産
 GP	general practitioner一般開業医
 GPO	general post office《米》郵便本局
-GSA	《略》Girl Scouts of America / General Services Administration総合調達局
+GSA	Girl Scouts of America / General Services Administration総合調達局
 Ga	galliumの化学記号
 Gabon	ガボン(アフリカ南西部の共和国;旧フランス領赤道アフリカ)
 Gabriel	天使ガブリエル(処女マリアにキリストの降誕を予告した)
@@ -47,7 +47,7 @@ Gaul	《U》ガリア(古代ローマ時代の地域名。現在のフランス�
 Ge	germaniumの化学記号
 Geiger counter	ガイガー計数管,放射能測定器
 Gemini	(星座の)双子座
-Gen.	《略》General / 《略》Genesis
+Gen.	General / Genesis
 General Assembly	国連総会 / (米国の)州議会(《略》G.A.)
 Geneva	ジュネーブ(スイスの都市)
 Genghis Khan	ジンギスカン(1162?‐1227;モンゴル帝国の創設者)
@@ -57,7 +57,7 @@ Gents	男性用公衆便所(《米》men's room)
 George	聖ジョージ(Saint(St.)~;英国の伝説的英雄;Englandの守護聖者) / 6人の英国王の名(George1世からGeorge6世まで)
 Georgia	ジョージア州(米国南東部の州;州都はAtlanta;《略》Ga.,GA)
 Georgian	(英国の)George王朝時代の(George1世から4世(1714‐1830)またはGeorge5世(1910‐1936),George6世(1936‐1952)の時代) / (米国の)Georgia州の / ジョージ王朝時代の人(特に作家) / (米国の)Georgia州の人
-Ger.	《略》German / 《略》Germany
+Ger.	German / Germany
 German	『ドイツの』;『ドイツ人の』;ドイツ語の / 《C》『ドイツ人』 / 《U》《無冠詞で》『ドイツ語』
 German measles	風疹(ふうしん)
 German shepherd	ドイツシェパード犬(警察犬に使う)(《英》Alsatian)
@@ -75,7 +75,7 @@ Giza	ギザ(エジプトCairo付近の町;近くにthe Great Pyramidとthe Great
 Gladstone bag	まん中で二つに開く小型の旅行かばん
 Glasgow	グラスゴー(Scotland南西部の港市)
 Glorious Revolution	名誉革命(1688‐89)
-Gmc,Gmc.	《略》Germanic
+Gmc,Gmc.	Germanic
 Gobi	(モンゴル地方の)ゴビ砂漠
 God Save the Queen	英国国歌(Kingの統治の場合God Save the King)
 God-fearing	神を恐れる;信仰深い
@@ -96,7 +96,7 @@ Gorgonzola	ゴルゴンゾラチーズ(イタリアの強い臭いの青カビ�
 Goth	ゴート人
 Gothic	ゴート族の;ゴート語の;ゴート文化の / (建築が)ゴシック式の / (文学が)ゴシック派の(グロテスク・怪奇などを特徴とする) / ゴシック字体の / ゴート語
 Gouda	ゴーダチーズ(赤色の表を被せたオランダ産のチーズ)
-Gr.	《略》Greek / 《略》Grecian / 《略》Greece
+Gr.	Greek / Grecian / Greece
 Gr.Br.,Gr Brit	Great Britain
 Grail	聖杯(キリストが最後の晩餐に用い,のちキリストが十字架にかかったときその血を受けたといわれる)
 Grand Canyon	グランドキャニオン(米国Arizona州のColorado川に沿う大峡谷で国立公園)
@@ -127,8 +127,8 @@ Grimm	グリム(『Jakob~』;弟の『Wilhelm~』(1786‐1859)とともに童話
 Grub Street	(金のために書く)三文文士たち;三文文士の生き方
 Grundyism	(特に男女間の交際で)因襲にこだわること,世間体を気にすること
 Gruyere	グリュイエールチーズ(小穴のあいたスイスのチーズ)
-Gt.Br.,Gt.Brit.	《略》Great Britain
-Gu	《略》Guam
+Gt.Br.,Gt.Brit.	Great Britain
+Gu	Guam
 Guam	グアム島(太平洋マリアナ群島の主島で,アメリカ合衆国の自治領)
 Guangzhou	広州(中国南東部の海港)
 Guatemala	グアテマラ(中米の共和国;その首都)
@@ -139,8 +139,8 @@ Gulf Stream	メキシコ湾流
 Gulliver's Travels	ガリバー旅行記(英国の作家J.Swiftの風刺小説;1726)
 Guy Fawkes Night	11月5日(Guy Fawkesの人形を焼き花火をあげる祭)
 Guyana	ガイアナ(南米北東岸の共和国)
-GySgt.	《略》Gunnery Sergeant
-g.	gram(《英》gramme) / 《略》guinea / 《略》gauge / 《略》genitive / 《略》gender
+GySgt.	Gunnery Sergeant
+g.	gram(《英》gramme) / guinea / gauge / genitive / gender
 gab	むだ話,おしゃべり(chatter) / (…について)むだ話をする《+『about』+『名』》;(…と)おしゃべりする《+『with』+『名』》
 gabardine,gaberdine	ギャバジン(目のつんだあや織りの布) / 《C》(中世に特にユダヤ人が着用した)ゆるやかな長い男物の上着 / =gabardine
 gabble	訳の分からないことを早口にしゃべる《+『away』(『on』)》 / 〈言い訳など〉を訳が分からないほど早口で言う《+『out』+『名,』+『名』+『out』》 / 早口で訳の分からないおしゃべり
@@ -155,7 +155,7 @@ gadget	(機械の)ちょっとした仕掛け,(道具の)部品,付属品・(家
 gadgetry	(台所・木工などの)小道具類
 gaff	(魚を陸に引き上げる)魚かぎ / (帆柱に斜めにつけられた)けた / 〈魚〉を魚かぎで引っ掛ける(引き上げる)
 gaffe	失策,へま
-gaffer	(特に,いなかの)老人,年寄り / 《英》《俗》(仕事の)親方
+gaffer	(特に,いなかの)老人,年寄り / 《英俗》(仕事の)親方
 gag	さるぐつわ;(歯科医の)開口器 / 人を黙らせるもの,言論を抑圧するもの / (…を)〈人〉の口に詰める,(…で)〈人〉にさるぐつわをはめる《+『名』+『with』+『名』》 / 〈人・権力などが〉…の言論の自由を抑圧する / (飲みこめないで)吐き気を催す / ギャグ(だじゃれ)を言う / ギャグ,だじゃれ
 gaga	(年とって)気が弱くなった,ぼけた
 gage	担保物[件];《U》担保 / =gauge
@@ -169,7 +169,7 @@ gainsay	〈人・人の意見など〉に反ばくする,を否定する
 gait	歩きぶり,足どり
 gaiter	ゲートル / 側面が伸縮性のくるぶしまでの高さの深靴 / 甲が布地のオーバーシューズ
 gal	女の子,少女(girl)
-gal.	《略》gallon[s]
+gal.	gallon[s]
 gala	祭り,祭礼,祝祭 / 祭りの;祭りにふさわしい
 gala night	(芝居などの)上演の夕べ
 galactic	銀河の
@@ -178,7 +178,7 @@ galantine	ガランティーヌ(鶏肉・魚肉などの挽肉料理の一種)
 galaxy	星雲;《the G-》銀河,天の川 / 《a ~》(人・物の)華やかな大集団《+『of』+『名』》
 gale	『強風』 / 《しばしば複数形で》(笑いなどの)爆発《+『of』+『名』(do『ing』)》
 galena	方鉛鉱(鉛の主鉱石)
-gall	《古》(特に牛の)胆汁(たんじゅう) / (経験などの)苦さ,苦々しい思い《+『of』+『名』》 / 《英》《話》(…する)厚かましさ,ずうずうしさ《+『to』 do》 / (皮膚の)すり傷;(特に馬具による馬の)くらずれ / …の皮膚(皮)をすりむく / 〈人〉をいらだたせる / すれてひりひりする,すりむける / 虫こぶ(昆虫の働きによって樹木,特にカシの木の葉などにできる)
+gall	《古》(特に牛の)胆汁(たんじゅう) / (経験などの)苦さ,苦々しい思い《+『of』+『名』》 / 《英話》(…する)厚かましさ,ずうずうしさ《+『to』 do》 / (皮膚の)すり傷;(特に馬具による馬の)くらずれ / …の皮膚(皮)をすりむく / 〈人〉をいらだたせる / すれてひりひりする,すりむける / 虫こぶ(昆虫の働きによって樹木,特にカシの木の葉などにできる)
 gallant	(人・行為などが)勇敢な,勇ましい,雄々しい / (物事が)堂々とした,壮麗な(grand) / 《文》(男性が昔の騎士のように女性に)丁重で親切な;(…に)丁重で礼儀正しい《+『to』+『名』》 / 雄々しい(りりしい)男 / しゃれ男;だて男 / 女性に丁重な男
 gallantly	勇敢に,雄々しく / 堂々と,壮麗に / (女性に)優しく親切に
 gallantry	《U》さっそうとした勇気 / 《U》婦人に対する丁重さ;《C》《しばしば複数形で》丁重な行為(言葉)
@@ -203,7 +203,7 @@ gallstone	胆石
 galluses	ズボンつり(suspenders)
 galore	豊富に,どっさりと
 galosh	ガロッシュ(《米》くるぶしの上までくるゴム製の雨天用オーバーシューズ;《英》雨天用の低いオーバーシューズ)
-gals.	《略》gallons
+gals.	gallons
 galumph	意気揚々と(どしんどしんとぎごちなく)歩く,(どすんどすんと)喜び飛びまわる
 galvanic	(化学反応によって生じた)直流電気の / (笑い・動作などが)ひきつった,どきっとさせる
 galvanism	(化学反応によって生じる)直流電気 / 電気療法
@@ -218,7 +218,7 @@ gambling den	とばく場
 gamboge	黄橙色 / 雌黄(しおう)樹の樹脂(黄橙色の絵の具の原料となる), ガンボジ
 gambol	(子ヤギ・子供などの)跳び回り,はね回り / 跳び回る,はね回る
 gambrel roof	駒形切妻屋根(途中までゆるい傾斜の切妻屋根)・腰折れ屋根
-game	《C》『遊び』,遊戯 / 《C》『競技』,試合;《複数形で》競技[大]会 / 《C》(1試合の一部をなす)1ゲーム,1勝負 / 《C》《U》試合ぶり,ゲーム運び / 《U》(試合途中の)得点 / 《C》ゲーム用品,遊び道具 / 《C》(商売などの)競争 / 《C》計略,策略 / 《U》《C》冗談,たわむれ,いたずら / 《U》《集合的に》猟の獲物;獲物の肉 / 《U》《米》《話》職業,仕事,商売 / 闘志のある,勇気のある / 《補語にのみ用いて》《話》元気(気力)がある / かけ事(とばく)をする(gamble) / (手や足が)かたわの,不具の
+game	《C》『遊び』,遊戯 / 《C》『競技』,試合;《複数形で》競技[大]会 / 《C》(1試合の一部をなす)1ゲーム,1勝負 / 《C》《U》試合ぶり,ゲーム運び / 《U》(試合途中の)得点 / 《C》ゲーム用品,遊び道具 / 《C》(商売などの)競争 / 《C》計略,策略 / 《U》《C》冗談,たわむれ,いたずら / 《U》《集合的に》猟の獲物;獲物の肉 / 《U》《米話》職業,仕事,商売 / 闘志のある,勇気のある / 《補語にのみ用いて》《話》元気(気力)がある / かけ事(とばく)をする(gamble) / (手や足が)かたわの,不具の
 game point	(テニスなどで)勝負を決める得点
 gamecock	闘鶏
 gamekeeper	(密猟防止・鳥獣保護・飼育などのための)猟場管理人
@@ -236,7 +236,7 @@ gamma globulin	ガンマグロブリン(血漿(けっしょう)の蛋白(たん�
 gamma ray	ガンマ線
 gammer	老婆
 gammon	豚のわき腹肉または後脚肉 / くん製ハム / でたらめ,ぺてん,たわごと
-gammy	《形》《英》《話》不自由な / 痛む / 役に立たない / 壊れて使い物にならない
+gammy	《形》《英話》不自由な / 痛む / 役に立たない / 壊れて使い物にならない
 gamp	ばかでかい雨がさ
 gamut	《しばしばthe ~》あらゆる種類(の…),(…の)全領域《+『of』+『名』》 / 全音階,全音域
 gamy,gamey	(肉が)猟獣(猟鳥)のにおいがする,(特に)生のままで少しいたみかけたにおいがする
@@ -298,7 +298,7 @@ garrulity	おしゃべり,多弁
 garrulous	おしゃべりの
 garter	《C》靴下留め,ガーター / 《the G-》ガーター勲章(英国最高の勲章;この所有者がa Knight of the Garter) / 〈靴下〉をガーターで留める
 garter snake	ガーターヘビ(中・南米に多い無毒のヘビ)
-gas	《U》《C》『気体』,『ガス』 / 《U》(灯用・燃料用)ガス / 《U》《米》《話》=gasoline / 《U》(麻酔用の)亜酸化窒素,笑気(laughing gas);毒ガス(mustard gas, tear gasなど) / 《U》《話》むだ話,ばか話 / 《C》《単数形で》とても楽しいこと / 〈敵など〉を毒ガスで攻撃する / 《米》《話》〈車〉にガソリンを入れる《+『up』+『名,』+『名』+『up』》 / 長々とむだ話をする
+gas	《U》《C》『気体』,『ガス』 / 《U》(灯用・燃料用)ガス / 《U》《米話》=gasoline / 《U》(麻酔用の)亜酸化窒素,笑気(laughing gas);毒ガス(mustard gas, tear gasなど) / 《U》《話》むだ話,ばか話 / 《C》《単数形で》とても楽しいこと / 〈敵など〉を毒ガスで攻撃する / 《米話》〈車〉にガソリンを入れる《+『up』+『名,』+『名』+『up』》 / 長々とむだ話をする
 gas bracket	(壁・天井などの)ガス燈受け(腕木)
 gas burner	ガスバーナー(ガスこんろなどの火口(ほくち))
 gas chamber	ガス処刑室
@@ -368,15 +368,15 @@ gawk	(…を)ぽかんと見つめる《+『at』+『名』》
 gawky	ぶざまな
 gawp	(口を開けて)(…を)ぽかんと見詰める《+『at』+『名』》
 gay	『陽気な』,愉快な,うきうきした / はでな色の,華やかな / 放蕩な,不身持ちの / 《話》同性愛の,ホモの
-gaz.	《略》gazette / 《略》gazetteer
+gaz.	gazette / gazetteer
 gaze	(…を)『じっと見つめる』,凝視する《+『at』(『into,on,upon』)+『名』》 / 『じっと見詰めること』,凝視
 gazebo	見晴らし台,あずまや
 gazelle	ガゼル(アフリカ・西アジア産の小型のカモシカ)
 gazer	見詰める(凝視する)人
 gazette	新聞・官報・《G-》《英》官報 / …を官報に載せる
 gazetteer	地名辞典,(地図帳などの巻末につける)地名リスト
-gd.	《略》good / 《略》guard
-gds.	《略》goods
+gd.	good / guard
+gds.	goods
 gear	《C》(動力を伝動する)『歯車』,ギヤ / 《U》歯車装置,伝動装置,ギヤ / 《U》(特定の機能を果たす)装置 / 《U》(ある仕事・活動のための)道具一式 / …にギヤ(伝動装置)を取り付ける / (…に)…をかみ合わせる,連係させる《+『名』+『to』+『名』》 / (…に)ギヤがかみ合う《+『into』+『名』》
 gearbox	(自動車の)変速装置
 gearshift	(特に自動車の)ギヤ転換装置
@@ -399,7 +399,7 @@ geminate	…を二重にする,対(つい)にする / 二重になる,対にな�
 gemology,gemmology	宝石学
 gemstone	宝石の原石
 gemutlich	意にかなった;気持ちのよい(ドイツ語)
-gen.	《略》gender / 《略》general / 《略》genitive / 《略》genus
+gen.	gender / general / genitive / genus
 gendarme	(フランスの)憲兵,警官
 gendarmerie,gendarmery	(フランスの)武装警官隊
 gender	(名詞・代名詞の)性
@@ -442,7 +442,7 @@ genial	『温情ある』,親切で愛想のよい / (気候などが)『温和�
 geniality	温情,親切で愛想のよいこと
 genie	(イスラム神話の)魔神,妖精(魔術を持ち,人または動物に変身できる)
 genii	genius, genieの複数形
-genit.	《略》genitive
+genit.	genitive
 genital	生殖の,生殖器の
 genitalia	=genitals
 genitals	生殖器;(特に)外部生殖器
@@ -484,15 +484,15 @@ geodesic	測地線 / 測地線の
 geodesic dome	ジオデシックドーム(軽量建築構造の一つ)
 geodesy	測地学
 geodetic	測地学の;測地線の
-geog.	《略》geographer / 《略》geographic[al] / 《略》geography
+geog.	geographer / geographic[al] / geography
 geographer	地理学者
 geographic,geographical	地理の,地理学[上]の
 geography	《U》『地理』,『地理学』 / 《C》『地勢』,地形 / 《C》地理学書
-geol.	《略》geologic[al] / 《略》geologist / 《略》geology
+geol.	geologic[al] / geologist / geology
 geologic,geological	地質学上の
 geologist	地質学者
 geology	《U》地質学 / 《C》地質学書
-geom.	《略》geometric[al] / 《略》geometry
+geom.	geometric[al] / geometry
 geomagnetic	地磁気の
 geometric progression	等比数列
 geometric,geometrical	幾何学の / (図案などが)幾何学的な
@@ -507,7 +507,7 @@ georgette	ジョーゼット(薄地の絹の婦人服地)
 geoscientist	地球学者
 geostationary	(衛星が)静止軌道に乗っている
 geothermal	地熱の
-ger.	《略》gerund
+ger.	gerund
 geranium	テンジクアオイ,ゼラニウム(園芸植物;赤・桃色・白の花を咲かせる) / ゼラニウム(鮮紅)色
 gerbera	ガーベラ(キク科の多年草)
 gerbil	アレチネズミ(穴に住む齧歯(げっし)類の動物)
@@ -558,7 +558,7 @@ ghostwriter	(文学作品などの)代作者
 ghoul	イスラム諸国の伝説で墓に埋められた死人の肉を食うという悪霊 / (一般に)墓場荒らし / 残虐な行為(ぞっとするようなこと)を楽しむ人
 ghoulish	身の毛のよだつ,むかつくような;墓場荒らしの
 ghyll	小峡谷(gorge)
-gi.	《略》gill / 《略》gills
+gi.	gill / gills
 giant	『大男』;(物語・伝説の)『巨人』 / 『大人物』,偉人 / 『巨大な物』 / 巨大な,ものすごく大きい
 giant panda	=panda
 giantess	大女,女巨人
@@ -641,7 +641,7 @@ given name	名(first name, Christian name;「姓」(surname, family name, last n
 giver	与える人,寄贈者
 gizmo	仕掛け;妙案,工夫
 gizzard	(鳥の)砂のう / 《話》胃腸
-gl.	《略》glass / 《略》gloss
+gl.	glass / gloss
 glabrous	(動植物が)無毛の
 glace	(果物など)砂糖をかけた / (布・皮などが)なめらかで光沢のある
 glacial	氷の;氷河の / 氷河時代の / 氷のような,厳寒の / 《話》(態度などが)冷淡な
@@ -671,7 +671,7 @@ glandular	腺(せん)の;腺を冒す / 腺のある,腺から成る
 glans	陰茎(陰核)亀頭(きとう)
 glare	〈太陽などが〉『ぎらぎら光る』,まぶしく輝く / (…を)『にらみつける』《+『at(on, upon)』+『名』》 / 〈敵意など〉をにらみつけて表す / 『ぎらぎらする光』,まぶしい光 / 『にらみつけ』 / 非常に目立つこと,けばけばしさ,どぎつさ
 glaring	(光などが)ぎらぎら輝く / (欠点などが)目立つ,明白な,甚だしい / (目が)にらみつける / (色などが)けばけばしい
-glass	《U》『ガラス』 / 《C》(ガラス製の)『コップ』,グラス / 《C》(…の)『コップ(グラス)1杯[の量]』(glassful)《+『of』+『名』》 / 《U》《集合的に》『ガラス製品』,ガラス器(glassware) / 《C》《英》《話》『鏡』(looking glass) / 《C》レンズ;望遠鏡;顕微鏡 / 《複数形で》『眼鏡』(eyeglasses, spectacles) / 《C》晴雨計(barometer) / 《C》《英》砂時計(sandglass) / …にガラスをはめる,をガラスでおおう
+glass	《U》『ガラス』 / 《C》(ガラス製の)『コップ』,グラス / 《C》(…の)『コップ(グラス)1杯[の量]』(glassful)《+『of』+『名』》 / 《U》《集合的に》『ガラス製品』,ガラス器(glassware) / 《C》《英話》『鏡』(looking glass) / 《C》レンズ;望遠鏡;顕微鏡 / 《複数形で》『眼鏡』(eyeglasses, spectacles) / 《C》晴雨計(barometer) / 《C》《英》砂時計(sandglass) / …にガラスをはめる,をガラスでおおう
 glass culture	温室栽培
 glass paper	(ガラス粉を塗った)紙やすり
 glass wool	ガラス綿
@@ -733,7 +733,7 @@ glop	(ごた混ぜの)どろりとしたもの
 gloria	(神をたたえる)栄光の賛歌,グロリア曲
 glorification	神の栄光の賛美 / (…を)ほめたたえること,(…の)賛美《+『of』+『名』》
 glorify	〈神〉を『ほめたたえる』,あがめる / …に栄光を与える / …を美化する,飾り立てる
-glorious	『栄光ある』,名誉ある / 『壮麗な』,荘厳な / 《話》『とても楽しい』;(天気などが)大変すばらしい / 《英》《話》ひどい
+glorious	『栄光ある』,名誉ある / 『壮麗な』,荘厳な / 《話》『とても楽しい』;(天気などが)大変すばらしい / 《英話》ひどい
 glory	《U》『栄光』,名誉 / 《U》『壮観』,荘厳,美観 / 《U》(神の)『賛美』 / 《U》『繁栄』,全盛,絶頂;大得意 / 《C》《しばしば複数形で》誇りとなるもの,みごとなもの / 《U》天国 / 《『glory in』+『名』(do『ing』)》(…を)喜ぶ;(…を)誇りとする,得意がる
 glory hole	不用品を入れる戸棚(引き出し,部屋),がらくた箱(部屋)
 gloss	《U》光沢,つや;《C》光沢のある表面 / 《U》《単数形で》見せかけ,虚飾 / …の光沢(つや)を出す / (行間・ページの下段・巻末に付けられた)注釈,解説 / (巻末などに付けた)語い集,用語解説 / …に注釈を付ける,を注解する
@@ -767,7 +767,7 @@ gluttonous	食いしんぼうの,大食の / (…に)どん欲な《+『of』+�
 gluttony	大食,暴飲暴食
 glycerin,glycerine	グリセリン(油脂類を鹸(けん)化する際に脂肪酸塩とともに得られる)
 glycogen	グリコーゲン,糖原
-gm.	《略》gram[s]
+gm.	gram[s]
 gnarl	(木の)節(ふし),こぶ
 gnarled	(木が)節(ふし)だらけの,こぶだらけの / (手が)節くれ立った,ごつごつした / (人が)しわだらけの
 gnash	(特に怒りや苦痛のために)〈歯〉をきしませる / 〈人が〉歯ぎしりをする;〈歯が〉きしる
@@ -792,11 +792,11 @@ goalie	=goalkeeper
 goalkeeper	(ホッケー・サッカーなどの)ゴールキーパー
 goalmouth	(サッカーの)ゴールマウス(goal postで囲われた部分)
 goalpost	(フットボール)ゴールポスト
-goat	『ヤギ』 / 《米》《話》=scapegoat / 《俗》好色家
+goat	『ヤギ』 / 《米話》=scapegoat / 《俗》好色家
 goatee	(下あごの)ヤギひげ,あごひげ
 goatherd	ヤギ飼い
 goatskin	《C》ヤギの皮 / 《U》《C》なめしたヤギの革 / 《C》(酒を入れる)ヤギ革の袋
-gob	(米国の)水兵 / 《C》《俗》(粘土などの)塊 / 《複数形で》《米》《俗》たくさん / 口(mouth)
+gob	(米国の)水兵 / 《C》《俗》(粘土などの)塊 / 《複数形で》《米俗》たくさん / 口(mouth)
 gobbet	(食物の)一切れ,一塊
 gobble	〈食物〉をがつがつ(ぺろっと)食う《+『up』+『名,』+『名』+『up』》 / 《話》…につかみ掛かる,飛び付く《+『名』+『up,』+『up』+『名』》 / 〈七面鳥が〉ゴロゴロのどを鳴らして鳴く / 七面鳥の鳴き声
 gobbledygook,gobbledegook	(公文書のような)ややこしいが大して意味のない表現
@@ -907,7 +907,7 @@ goodwill	善意,親切;親善,友好 / (商店などの)信用,のれん,のれ�
 goody	《話》《おもに複数形で》(キャンディーやクッキーなどの)菓子 / =goody-goody / すてきだ,すごい
 goody-goody	道徳家ぶった人,善人ぶった人 / 善人ぶった,殊勝らしい
 gooey	(あめなどが)ねばつく,べたつく / 感傷的な,甘ったるい
-goof	《俗》ばか,まぬけ / 《米》《俗》へま,どじ,チョンボ / へまをする,どじを踏む / …をだめにしてしまう,にどじを踏む《+『up』+『名』》
+goof	《俗》ばか,まぬけ / 《米俗》へま,どじ,チョンボ / へまをする,どじを踏む / …をだめにしてしまう,にどじを踏む《+『up』+『名』》
 goofball	睡眠薬,精神安定剤 / きわめて風変わりな人
 goofy	ばかな,ばかげた
 gook	汚物,べとつく物,粘液
@@ -937,7 +937,7 @@ got	getの過去・過去分詞
 gotta	have(has) got toの縮約形
 gotten	getの過去分詞
 gouache	《U》(ゴム樹液の)水彩絵の具 / 《U》グァッシュ画法(アラビアゴムや樹液で溶いた不透明な水彩絵の具で描く画法) / 《C》グァッシュ画
-gouge	丸のみ / 丸のみで彫った穴 / 《米》《話》詐欺[師] / …を丸のみで彫る / …をえぐり出す《+『out』+『名』,+『名』+『out』》 / 《米》《話》…をだます
+gouge	丸のみ / 丸のみで彫った穴 / 《米話》詐欺[師] / …を丸のみで彫る / …をえぐり出す《+『out』+『名』,+『名』+『out』》 / 《米話》…をだます
 goulash	グーラシュ(ハンガリー風の濃厚なシチュー)
 gourd	ヒョウタン,フクベなどウリ科の植物 / ヒョウタンの実
 gourde	グールド(Haitiの貨幣単位)
@@ -952,13 +952,13 @@ governing	統治する,管理する;支配の
 government	《C》《集合的に》《しばしば『Government』》(国家・都市・その他の政体を支配する)『政府』,行政府,内閣 / 《U》『政体』,政治体制 / 《U》(…の)『統治』,政治,行政《+『of』+『名』》 / 《U》(…の)管理,運営《+『of』+『名』》 / 《C》(各種機関の)理事会,執行部
 government issue	政府支給の,官給の
 governmental	政治の,政府の
-governor	(米国の州の)『知事』 / (植民地・属領などの)『総督』 / (協会・銀行などの)総裁,理事;(公共施設・病院などの)長,管理者 / (燃料の供給を加減してエンジンの速度を調節する)調速機 / 《英》《話》部(課)長,上役(boss);おやじ
+governor	(米国の州の)『知事』 / (植民地・属領などの)『総督』 / (協会・銀行などの)総裁,理事;(公共施設・病院などの)長,管理者 / (燃料の供給を加減してエンジンの速度を調節する)調速機 / 《英話》部(課)長,上役(boss);おやじ
 governor-general	(植民地などの)総督
 governorship	governorの職(地位・任期)
-govt.,Govt.	《略》government
+govt.,Govt.	government
 gown	『ガウン』(特に夜会・公式の席などで着用する婦人用の長いドレス) / (裁判官・教授などの職業・身分などを表す)正服 / ガウン,室内着(nightgown, dressing gownなどの総称)
-gp.	《略》group
-gr.	《略》gram[s] / 《略》grain[s] / 《略》gross
+gp.	group
+gr.	gram[s] / grain[s] / gross
 grab	…を『ぎゅっとつかむ』,ひったくる / (…を)ひっつかむ《+『at』+『名』》 / (…に)さっと手を伸ばす《+『for』+『名』》 / 不意(ふい)につかむ・取り込む・横取りする・逮捕(たいほ)する・(人の心)をとらえる・〈人に〉強い印象を与える・を軽く飲み[食い]する・〈…を〉大急ぎで取る[利用する] / ひっつかみ・ひったくり
 grabber	ひったくる人
 graben	(地質で)地溝
@@ -995,7 +995,7 @@ grammatical	《名詞の前にのみ用いて》文法上の / 文法にかな�
 gramophone	=record player
 grampus	ハナゴンドウ(暖かい海にいるイルカ科の動物)
 granary	穀倉 / 穀倉地帯
-grand	『壮大な』;豪壮な / 《名詞の前にのみ用いて》『威厳のある』,気高い / (順位などが)最高の / 重大な,重要な / 《名詞の前にのみ用いて》全体の,全部を合わせた(complete) / 《話》すてきな,すばらしい / 尊大な,うぬぼれた / =grand piano / 《米》《俗》1,000ドル
+grand	『壮大な』;豪壮な / 《名詞の前にのみ用いて》『威厳のある』,気高い / (順位などが)最高の / 重大な,重要な / 《名詞の前にのみ用いて》全体の,全部を合わせた(complete) / 《話》すてきな,すばらしい / 尊大な,うぬぼれた / =grand piano / 《米俗》1,000ドル
 grand duchess	大公妃 / (大公国を統治する)女大公 / (帝政ロシアの)皇女
 grand duchy	大公国
 grand duke	大公 / (帝政ロシアの)皇子
@@ -1068,7 +1068,7 @@ grappling hook	=grapnel
 grappling iron	=grapnel
 grasp	…を『しっかり握る』,『ぎゅっとつかむ』 / …を『理解する』,把握する / (…を)捕まえ(捕らえ)ようとする《+『at』(『for』)+『名』》 / 《通例a~》(手などでしっかり)『捕まえること』,『つかむこと』 / 『理解』[『力』],知的把握[力]
 grasping	欲深い(greedy) / しっかりつかむ,ぎゅっと握る
-grass	《U》《集合的に》『草』;牧草;イネ科の植物 / 《U》『草地』;牧草地,芝生 / 《U》《俗》マリファナ(marijuana) / 《C》《英》《俗》密告者 / 〈人が〉仕事を離れて休養する / 〈人〉を休ませる,に暇を出す
+grass	《U》《集合的に》『草』;牧草;イネ科の植物 / 《U》『草地』;牧草地,芝生 / 《U》《俗》マリファナ(marijuana) / 《C》《英俗》密告者 / 〈人が〉仕事を離れて休養する / 〈人〉を休ませる,に暇を出す
 grass widow	夫と別居中の妻,離婚女性
 grasshopper	バッタ・キリギリス・イナゴの類の総称
 grassland	《U》牧草地 / 《複数形で》草原地帯
@@ -1121,7 +1121,7 @@ grease	グリース(機械の潤滑油) / …にグリースを塗る;…を油�
 grease gun	(強力な)グリース注入器
 greasepaint	(俳優のメーキャップに用いる)どうらん
 greaseproof	(紙が)防油脂性の
-greaser	(機械に)油を差す人 / 《差別表現》《俗》《軽べつして》ラテンアメリカ人,(特に)メキシコ人
+greaser	(機械に)油を差す人 / 《俗》《軽べつして》ラテンアメリカ人,(特に)メキシコ人
 greasily	油染みて / 脂っこく / すべすべして
 greasiness	油染みていること / 脂っこさ / すべすべしていること
 greasy	油だらけの;油を塗った / 脂っこい,脂ぎった / つるつるした,すべすべした
@@ -1196,7 +1196,7 @@ grimace	しかめつら / (…に)しかめつらをする《+『at』+『名』
 grime	(表面にこびりついた黒っぽい)汚れ,あか,すす / (あかなどで)…を汚す《+『名』+『with』+『名』》
 grimy	汚れた,あかじみた,すすけた
 grin	(軽べつ・満足・興味などの気持ちで)(…に)『歯を見せて[にやりと]笑う』《+『at』+『名』》 / (苦痛・敵意・怒りなどで)(…に)歯をむき出す《+『at』+『名』》 / 歯をむき出した笑い
-grind	(粉などに)〈穀物など〉を『ひく』,細かく砕く《+『名』+『into(to)』+『名』》 / (…から)〈粉など〉を『ひいて作る』《+『名』+『from』+『名』》 / 〈ナイフなど〉を研ぐ;〈レンズなど〉を磨く / …を『きしらせる』;(…に)…をこすりつける《+『名』+『into』(『under』)+『名』》 / 〈人・圧制・貧困などが〉〈人・心など〉を苦しめる,圧迫する《+『名』+『down,』+『down』+『名』》 / 〈回転式器具〉のハンドルを回す / 《話》(人の頭などに)〈学科など〉をたたき込む,詰め込む《+『名』〈学科〉+『into』+『名』》(学科などで)〈人〉に骨折って教え込む《+『名』〈人〉+『in』+『名』》 / 〈穀物などが〉(よく,細かく)ひける,粉になる / ギーギーすれ合う,きしる / 《米》《話》(…を)こつこつ勉強する(働く)《+『away at』(『for』)+『名』》 / 《U》粉にひくこと;研ぐこと / 《U》(コーヒーなどの)ひいた粒の大きさ / 《C》《話》つらくて退屈な勉強(仕事) / 《C》《米》《話》がり勉屋,がりがり仕事をする人
+grind	(粉などに)〈穀物など〉を『ひく』,細かく砕く《+『名』+『into(to)』+『名』》 / (…から)〈粉など〉を『ひいて作る』《+『名』+『from』+『名』》 / 〈ナイフなど〉を研ぐ;〈レンズなど〉を磨く / …を『きしらせる』;(…に)…をこすりつける《+『名』+『into』(『under』)+『名』》 / 〈人・圧制・貧困などが〉〈人・心など〉を苦しめる,圧迫する《+『名』+『down,』+『down』+『名』》 / 〈回転式器具〉のハンドルを回す / 《話》(人の頭などに)〈学科など〉をたたき込む,詰め込む《+『名』〈学科〉+『into』+『名』》(学科などで)〈人〉に骨折って教え込む《+『名』〈人〉+『in』+『名』》 / 〈穀物などが〉(よく,細かく)ひける,粉になる / ギーギーすれ合う,きしる / 《米話》(…を)こつこつ勉強する(働く)《+『away at』(『for』)+『名』》 / 《U》粉にひくこと;研ぐこと / 《U》(コーヒーなどの)ひいた粒の大きさ / 《C》《話》つらくて退屈な勉強(仕事) / 《C》《米話》がり勉屋,がりがり仕事をする人
 grinder	ひく人;研ぐ人,研ぎ屋 / 粉ひき機,粉砕機;砥(と)石 / 臼歯(きゅうし)
 grindstone	丸砥(と)石,回転砥石
 gringo	(中南米にいる)外国人,(特に)英米人
@@ -1211,7 +1211,7 @@ gristly	軟骨の;軟骨のような
 gristmill	粉ひき場,製粉所
 grit	(機械・食物に混じる)小砂 / 《話》根性,勇気 / …をきしらせる
 grits	外皮をとってあらくひいた小麦(エンバクなどの穀物) / 《米》グリッツ(オートミールに似た穀物食の一種で,かゆ状にした白いあらびきとうもろこし)
-gritty	小砂混じりの;砂だらけの / 《米》《話》意志の強固な
+gritty	小砂混じりの;砂だらけの / 《米話》意志の強固な
 grizzle	〈特に小さな子供が〉しくしく泣く / (…のことで,…だと)だだをこねる,不平を言う《+『about』+『名』,+『that節』》
 grizzled	灰色の(gray),灰色がかった(grayish) / しらが混じりの
 grizzly	灰色の / しらが混じりの / =grizzly bear
@@ -1313,7 +1313,7 @@ grunge	不潔なもの,汚いもの / (ファッションの)グランジ / グ�
 grunion	イワシ科の食用魚
 grunt	〈豚が〉ブーブー鳴く / 〈人が〉ブーブー言う / …をぶつぶつ言う,不平がましく言う / ブーブー言う声
 gryphon	=griffin
-gt.	《略》great
+gt.	great
 guacamole	ガカモーリ(アボカド・コショウのきいたメキシコのソース)
 guano	グアノ(海鳥のふんのたい積したもので,肥料になる)
 guarani	グアラニー(パラグアイの貨幣単位)
@@ -1444,7 +1444,7 @@ guttural	のどの / (音声が)のどから出る / 喉音,軟口蓋(がい)音
 gutty	=gutsy
 guv	おやじ,親方,だんな
 guvnor,guv'nor	=guv
-guy	控え綱,支え綱(テント・棒などを倒れないように張る綱) / …に控え綱を張る(で締める) / 《米》《話》《a+形容詞+guyの形で》男,やつ,人(fellow, chap) / 《英》ガイフォークスの人形(1605年にGuy Fawkes の火薬陰謀事件があり,彼の逮捕された記念日に町中を引き回して焼き捨てられる人形) / 《英》変てこな服装の人 / 〈人〉をからかう,笑いものにする
+guy	控え綱,支え綱(テント・棒などを倒れないように張る綱) / …に控え綱を張る(で締める) / 《米話》《a+形容詞+guyの形で》男,やつ,人(fellow, chap) / 《英》ガイフォークスの人形(1605年にGuy Fawkes の火薬陰謀事件があり,彼の逮捕された記念日に町中を引き回して焼き捨てられる人形) / 《英》変てこな服装の人 / 〈人〉をからかう,笑いものにする
 guzzle	〈酒など〉をがぶがぶ飲む,〈食物〉をがつがつ食べる
 guzzler	大酒飲み,大食漢
 gym	《C》=gymnasium 1 / 《U》(学科目の)体操(gymnastics)
@@ -1456,11 +1456,11 @@ gymnastic	『体操の』,体育の
 gymnastically	体操上,体育上
 gymnastics	『体操』 / 体育学[科]
 gymnosperm	裸子植物
-gyn.	《略》gynecology
+gyn.	gynecology
 gynecological	婦人科(病)の
 gynecologist	婦人科医
 gynecology	婦人科[医]学
-gyp	…をだます,欺く(語源はGypsyです) / だまし,ぺてん / ぺてん師,詐欺師 / 《英》《話》(Cambridge大学の)男性用務員,校僕
+gyp	…をだます,欺く(語源はGypsyです) / だまし,ぺてん / ぺてん師,詐欺師 / 《英話》(Cambridge大学の)男性用務員,校僕
 gypsum	ギプス,石こう
 gypsy	《C》《しばしば『G-』》ジプシー(ヨーロッパおよびアジア西部の漂流民族) / 《U》《『G-』》ジプシー語 / ジプシーのような人
 gypsy moth	マイマイガ(幼虫は植物の害虫)

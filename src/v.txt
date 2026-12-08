@@ -5,17 +5,17 @@ V-2	V2号[ロケット爆弾](第二次世界大戦末期に,ドイツ軍が英�
 V-One	=V-1
 V-neck	Vネック(V字形のえりぐり)
 V-two	=V-2
-V.	《略》vice / 《略》village
-V.G.	《略》very good / Vicar-General 司教総代理
-V.P.	《略》Vice-President
-VA,Va.	Veterans Administration 在郷軍人局 / 《略》Vice Admiral / 《略》Virginia
-VADM	《略》Vice Admiral
-VAT	《略》value-added tax
-VC	《略》Victoria Cross
-VD,V.D.	《略》venereal disease
-VI	《略》Virgin Islands
+V.	vice / village
+V.G.	very good / Vicar-General 司教総代理
+V.P.	Vice-President
+VA,Va.	Veterans Administration 在郷軍人局 / Vice Admiral / Virginia
+VADM	Vice Admiral
+VAT	value-added tax
+VC	Victoria Cross
+VD,V.D.	venereal disease
+VI	Virgin Islands
 VIP,V.I.P.	重要人物
-VOA	《略》Voice of America
+VOA	Voice of America
 VSTOL	vertical short takeoff and landing 垂直短距離離着陸
 VTOL	vertical takeoff and landing 垂直離着陸
 Vac	大学の休暇[vacation の略]
@@ -32,7 +32,7 @@ Vatican City	バチカン市国(ローマ教皇が統治する独立国;ロー�
 Veda	ベーダ(ヒンズー教の宗教文献,聖典)
 Vedanta	ベーダンタ(インド哲学の主流である観念論的一元論)
 Vega	織女星(琴座の一等星)
-Ven.	《略》Venerable / 《略》Venice
+Ven.	Venerable / Venice
 Venetian	ベニス(Venice)の,ベニスふうの(式の);ベニス人の / ベニス人
 Venetian blind	ベニスふう板すだれ(窓に取り付け,ひもで開閉するブラインド)
 Venezuela	ベネズエラ(南米北部の共和国;首都は Caracas)
@@ -50,7 +50,7 @@ Vesuvius	ベスビアス火山(Mount Vesuvius;イタリア南西部の活火山)
 Veterans' Day	《米国で》復員軍人の日(第一次世界大戦の休戦記念日で以前はArmistice Day といった;11月11日;現在《米》では10月の第4月曜日に第二次世界大戦の軍人も含めて記念行事を行っている)
 Veterinary surgeon	veterinarian
 Vic	Vicar / Victoria
-Vic.	《略》vicinity
+Vic.	vicinity
 Vice-chancellor	(英国の)大学副総長
 Victoria	ビクトリア女王(Queen Victoria(1837‐1901);1819‐1901) / ビクトリア湖(Lake Victoria;アフリカ大陸中央東部の湖でナイル川の源流) / オーストラリア南東部の州 / Hong Kong の主都
 Victoria Cross	(勇敢な英国の兵士に与えられる)ビクトリア勲章(《略》VC)
@@ -73,16 +73,16 @@ Virginian	バージニア人 / バージニア州の;バージニア産の
 Virgo	(星座の)乙女(おとめ)座;処女宮
 Volga	ボルガ川(ロシア西部を流れカスピ海に注ぐヨーロッパで最長の川)
 Voltaire	ボルテール(François Marie Arouet Voltaire;1694‐1778;フランスの思想家・文学者)
-Vt.	《略》Vermont
+Vt.	Vermont
 Vulcan	ウルカヌス(ローマ神話の火と鍛冶の神;ギリシア神話の Hephaestus)
-Vulg.	《略》Vulgate
+Vulg.	Vulgate
 Vulgar Latin	古代ローマの平俗ラテン語(貴族階級の使用していた標準ラテン語,文語ラテン語とは異なり,現代のロマンス諸語の起源となる)
 Vulgate	ラテン語訳聖書(St. Jerome が翻訳し,A.D. 838年ごろに完成したローマカトリック教会公認の聖書)
 v.	versus(《米》vs.)
-v.i.	《略》verb intransitive / vide infra(ラテン語)下を見よ
-v.s.	《略》vide supra
-v.t.	《略》verb transitive
-v.v.	《略》vice versa
+v.i.	verb intransitive / vide infra(ラテン語)下を見よ
+v.s.	vide supra
+v.t.	verb transitive
+v.v.	vice versa
 vacancy	《C》『あき部屋』,あいた貸間,あき地 / 《C》(地位・役職などの)『空席』,欠員 / 《U》《C》空間,空虚 / 《U》虚脱状態,ぼんやりしていること / 《U》何もすることがない状態,無為,暇
 vacant	(部屋・家・座席・土地などが)『あいている』,無人の / (地位・役職などが)『空席の』,欠員のある / 放心した,ぼんやりした;間の抜けた,ばかな / (時間などが)『あいている』,暇な
 vacantly	ぼんやりと,ぽかんとして
@@ -118,7 +118,7 @@ vain	『虚栄心の強い』,うぬぼれの強い,(容姿・能力などを)�
 vainglorious	うぬぼれの強い,虚栄心の強い
 vainglory	非常なうぬぼれ,強い虚栄心
 vainly	むだに,いたずらに / うぬぼれて,得意気に
-val.	《略》valuation / 《略》value / 《略》valued
+val.	valuation / value / valued
 valance	(装飾用にベッド・天がい・棚などの端から下げる)垂れ布,垂れ幕 / 《米》カーテンの金具を隠すために窓の上方に掛ける短い飾りカーテン,細長い板(金属片)など(《英》pelmet)
 vale	谷,谷間
 valediction	告別の辞,別れの言葉;《U》告別の辞を述べること
@@ -180,7 +180,7 @@ vaporization,vaporisation	蒸発,気化
 vaporize,vaporise	〈液体・固体〉を気化させる,蒸発させる / 気化する,蒸発する
 vaporous	蒸気状の,蒸気の / 蒸気に満ちた,霧深い / 《今はまれ》とりとめのない,気まぐれの
 vaquero	(米国南西部の)カウボーイ,牧畜者
-var.	《略》variable / 《略》variant / 《略》variation / 《略》variety / 《略》various
+var.	variable / variant / variation / variety / various
 variability	変わりやすいこと,可変性,変動性
 variable	『変わりやすい』,一定しない,気まぐれの / 変えられる,可変の,調節できる / 《英》《遠回しに》(演技などが)むらがある / 変化するもの,変化しやすいもの / (数学で)変数
 variably	変わりやすく,不定に
@@ -202,7 +202,7 @@ variously	『いろいろに』,さまざまに / 違う名前で,別名で
 varlet	ならず者,悪漢
 varmint	害を及ぼす動物,害虫 / めんどうを起こす者,いやなやつ;いたずら小僧
 varnish	《U》《C》(木工品・家具などに塗る)『ワニス』,ニス / 《U》《the ~》ニスを塗った表面,光沢面 / 《U》《時にa ~》(…の)見せかけ,うわべの飾り《+of+名》 / 〈木工品・家具など〉にニスを塗る / …をうわべの飾りで隠す,見せかけでごまかす《+over+名,+名+over》
-varsity	《米》(大学などの,特にスポーツの)代表チーム / 《the ~》《しばしば V-》《英》《話》大学(特にケンブリッジ,オックスフォード両大学について言う)
+varsity	《米》(大学などの,特にスポーツの)代表チーム / 《the ~》《しばしば V-》《英話》大学(特にケンブリッジ,オックスフォード両大学について言う)
 vary	(…から…に)『変わる』,変化する《+from+名+to+名》 / (…の点で)『互いに異なる』,いろいろである《+in(on)+名》 / …を『変える』,変更する / …に変化をつける,を変化に富ませる
 vascular	(血液・樹液などを運ぶ)管の,導管の,血管の
 vase	『花びん』;(装飾用の)つぼ
@@ -221,7 +221,7 @@ vaulted	アーチ状の,半円筒形の;半円筒形屋根の
 vaulting	アーチ形天井,半筒天井 / 丸天井造り(構造) / 手で支えたり棒を使って飛び上がる(飛び越す) / 誇張された,大げさな
 vaulting horse	(体操用の)あん馬
 vaunt	(…を)自慢する,誇る《+of(about)+名》 / …を自慢する,誇る / 自慢,誇り,ほめそやすこと
-vb.	《略》verb
+vb.	verb
 veal	子牛の肉
 vector	(数学で)ベクトル,方向量 / (ハエ・カなどの)病原媒介昆虫 / (飛行機,ミサイルなどの)進路,軌道
 veep	=vice president
@@ -248,7 +248,7 @@ veiling	ベール;ベール用の薄い生地 / ベールでおおうこと,隠�
 vein	《C》『静脈』 / 《C》(植物の)葉脈;(昆虫の)翅脈;(石の)石理;(木の)木目 / 《C》岩脈,鉱脈 / 《U》《しばしば a vein》(…の)傾向,性質《+of+名》 / 《U》《the vein》(…に対する)気分,気持ち《+for+名(doing)》
 veined	すじ(筋)のある,筋のついた
 veining	(葉・昆虫の羽などの)脈模様,すじ
-vel.	《略》vellum / 《略》velocity
+vel.	vellum / velocity
 velar	(比較変化なし)軟口蓋の / 軟口蓋と舌との接触により発音された / 軟口蓋 / 軟口蓋音
 velarize,velarise	…を軟口蓋で発音する / 軟口蓋音を出す
 velcro	ベルクロ・マジックテープ・(商標)Velcro
@@ -299,13 +299,13 @@ venture	《C》《U》(生命や金をかける)『危険な企て,冒険』,(�
 venturer	冒険者;投機家
 venturesome	(また venturous)(人が)大胆な,向こう見ずな(daring) / (行為が)冒険的な,危険な(risky)
 venturous	=venturesome
-venue	行為地(犯罪・不法行為などの発生地) ・現場 / 裁判地(裁判の行われる場所) / 会合場所; 開催地,予定地; (仕事などの)場所 《米》立場、意見 「a change of venue」で「会合場所の変更・裁判地の変更」
-ver.	《略》version
+venue	行為地(犯罪・不法行為などの発生地) ・現場 / 裁判地(裁判の行われる場所) / 会合場所; 開催地,予定地; (仕事などの)場所 〈米〉立場、意見 「a change of venue」で「会合場所の変更・裁判地の変更」
+ver.	version
 veracious	(人が)真実を語る,正直な / (話などが)正確な,ほんとうの
 veracity	真実を語ること,正直さ / (事実・陳述の)真実性,正確さ
 veranda,verandah	(屋根のある)ベランダ,縁側
 verb	『動詞』
-verbal	語の,言葉の;(意味とは関係なく)言葉の上だけの,語句だけの / 口頭の,口上の(oral) / 逐語的な,文字通りの / 動詞の,動詞的な / 準動詞(不定詞・分詞・動名詞の総称) / 《英》《話》自白 / 《英》《話》《おどけて》口げんか
+verbal	語の,言葉の;(意味とは関係なく)言葉の上だけの,語句だけの / 口頭の,口上の(oral) / 逐語的な,文字通りの / 動詞の,動詞的な / 準動詞(不定詞・分詞・動名詞の総称) / 《英話》自白 / 《英話》《おどけて》口げんか
 verbal noun	動詞状名詞
 verbalize,verbalise	…を言葉に表す
 verbally	口頭で / 動詞として
@@ -358,7 +358,7 @@ versify	〈散文〉を韻文にする;…を詩で述べる / 《しばしば�
 version	(…の)『翻訳』,訳文(translation)《+of+名》;《しばしば Version》(聖書の)翻訳,欽定訳 / (…についての)[個人的な]『説明』,所見,解釈《+of+名》 / (ある物の)変形,脚色,…版《+of+名》
 verso	《C》左ページ / 本の左側のページ(表をrectoとする裏面)
 versus	(訴訟・競技などで)…対(《略》v.,vs.)(against) / (比較や二者択一において)…に対して
-vert.	《略》vertical
+vert.	vertical
 vertebra	脊椎骨
 vertebral	脊椎骨の;脊椎骨から成る
 vertebrate	脊椎(せきつい)動物 / 背骨のある;脊椎動物の
@@ -404,7 +404,7 @@ vex	〈人〉を『いらいらさせる』,怒らせる;悩ませる
 vexation	《U》いらだたしさ,腹立ち,悩み / 《C》《しばしば複数形で》悩みの種,しゃくの種
 vexatious	いらだたしい,腹立たしい,じれったい,わずらわしい
 vexed question	議論の多い(やっかいな)問題,難問
-vhf,VHF	《略》very high frequency
+vhf,VHF	very high frequency
 via	『…経由で』,を経て / …によって
 viability	生活力,生育力
 viable	生存できる,生活できる,生育できる / 実行できる
@@ -481,13 +481,13 @@ vigor,vigour	(精神的・肉体的な)『力強さ』,精力,活力 / (論旨�
 vigorous	(人が)『精力的な』,元気な;(行動などが)活気がある,力強い
 vigorously	精力的に,元気よく,活発に,力強く
 vile	『下劣な』,堕落した,不道徳な / 身分の卑しい,みじめな / 《話》ひどく不快な;ひどく悪い
-vile.	《略》village
+vile.	village
 vilification	悪く言うこと,けなすこと;《U》そしり,悪口
 vilify	〈人・事〉を悪く言う,けなす
 villa	(特に南欧の)別荘 / 郊外住宅
 village	《C》村,村落 / 《the~》《集合的に;複数扱い》『村の人々』,村民
 villager	村人
-villain	『悪者』,悪漢,悪党 / (劇・小説などの)悪役,かたき役 / 《おどけて》小僧,やつ / 《英》《話》犯人 / =villein
+villain	『悪者』,悪漢,悪党 / (劇・小説などの)悪役,かたき役 / 《おどけて》小僧,やつ / 《英話》犯人 / =villein
 villainous	《おもに文》悪人の;極悪の / 《話》ひどく悪い,話にならない
 villainy	《U》極悪,邪悪 / 《C》《複数形で》悪事,悪行
 villein	(中世の)農奴
@@ -547,7 +547,7 @@ virulence	有毒,毒性 / 憎悪,敵意
 virulent	有毒な,毒性の / 憎悪に満ちた,敵意に満ちた
 virus	ビールス,ろ過性病原体
 vis-à-vis	…と向かい合って / …に関して / …に比べて
-vis.	《略》visibility / 《略》visual
+vis.	visibility / visual
 visa	(旅券の)査証,ビザ,入国出国許可 / 〈旅券〉を査証する
 visage	顔(face),顔つき(countenance)
 viscera	内臓 / 《話》腸
@@ -625,9 +625,9 @@ vixen	雌ギツネ / がみがみ女
 viz.	すなわち
 vizier,vizir	(イスラム教国の)高官,大臣
 vizor	=visor
-vl	《略》Vulgar
-vlf,VLF	《略》very low frequency
-vocab.	《略》vocabulary
+vl	Vulgar
+vlf,VLF	very low frequency
+vocab.	vocabulary
 vocable	音語(意味に関係なく音と文字からみた語),単語,母音 / 発声できる
 vocabulary	《C》(特定の人・グループ・分野で用いられるすべての)『語彙』,用語 / 《C》(アルファベット順に並べて語義や訳を付けた)語彙集,単語表(集) / 《U》(一言語の)全語彙
 vocal	『声の』,音声の / 声に出す,口頭の / 《話》(意見などを)遠慮なくしゃべる,口やかましい / (ポピュラー歌手の)ボーカル
@@ -635,7 +635,7 @@ vocal cords,vocal chords	声帯
 vocalic	母音の,母音を含む / 母音のような
 vocalist	(ポピュラーソングの)歌手
 vocalize,vocalise	〈言葉・音声など〉を声に出す,歌う / 〈子音〉を母音に変える / 声を出す,歌う,発声練習をする
-vocat.	《略》vocative
+vocat.	vocative
 vocation	《C》(特に,自分に適した,またはその訓練を受けた)職業 / 《U》《時にa~》(特定の職業・仕事に対する)適性,素質《+for+名(doing)》 / 《U》《しばしば a~》天職,使命
 vocational	職業の,職業上の / 職業指導の
 vocational school	職業学校,職業訓練所
@@ -653,7 +653,7 @@ voiceover	(テレビ・映画などの)ナレーターの声(語り)
 voiceprint	声紋(声の特徴を表す音響分析図)
 void	(法的に)『無効な』 / 《文》『空虚な』,からっぽの / 《補語にのみ用いて》《be void of+名》(…が)『ない』,欠けた / 《U》《the ~》(地球の回りの)『空間』,空所,虚空 / 《C》《単数形で》(地面・壁などの)すきま,割れ目 / 《C》《単数形で》『空虚感』,物足りなさ / (法的に)…を無効にする / …をからにする;…を排泄(はいせつ)する
 voile	ボイル(木綿・羊毛・絹・レーヨン製の薄織物)
-vol.	《略》volume
+vol.	volume
 volatile	(液体が)揮発性の,揮発しやすい / (人・性格が)変わりやすい,気まぐれの / 不安定な;爆発しやすい / 怒りやすい,短気な
 volatility	揮発性 / 移り気,気まぐれ
 volcanic	火山の,火山性の / 火山爆発による,火山から噴出した / 激しい,猛烈な
