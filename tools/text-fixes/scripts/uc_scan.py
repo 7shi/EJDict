@@ -2,13 +2,24 @@
 
 pos.tsv の値が 名 の区分 (《U》《C》の付いていない名詞の区分) について、不可算 (U)・可算 (C)・両方
 (U,C・C,U)・固有名詞 (固。新設する《固》の候補)・どれでもない (-) のどれかを答えさせる。2 つのモデルの答えを突き合わせ、候補を作る。
-pos.tsv は書き換えない (候補から何を採るかは人が決める)。
+候補から何を採るかは人が決め、decide で記録して apply で pos.tsv に当てる。
 
 サブコマンド (リポジトリの最上位で python3 tools/text-fixes/scripts/uc_scan.py <サブコマンド> ...):
   tag      見出しを対象の区分の数でまとめて送り、答えを work/ucscan/<モデル>.jsonl に足す。
            答えの記録がある見出し (訳語と対象の区分が同じもの) は送らない
   compare  2 つのモデルの答えを突き合わせ、work/ucscan/compare.tsv に書き出す
            (見出し語, 区分番号, A の答え, B の答え, 一致, 区分の訳語)
+  decide   採否を work/ucscan/decisions.tsv に記録する。標準入力 (または --file) から
+           「見出し語<TAB>区分番号<TAB>採用<TAB>理由」を読む。採用は次のどれか:
+             モデルの名前  その答えを採る (一致したものも、どちらかの名前で採る)
+             保留          決めずに残す (pos.tsv は 名 のまま)
+             人:値         人が決めた値 (VALUES のどれか)
+           Claude はモデルの答えから選ぶだけで、値を書かない
+  apply    採否の記録の値を pos.tsv に当てる (--write のとき。省略時は表示だけ)。
+           pos.tsv の値が 名 の区分だけを書き換えるので、何度当てても結果は変わらない。
+           pos_tags.py と pos_redo.py apply の後に当てる。値が - の記録は当てない
+
+区分は訳語で照合するので、src/ の訳語が変わった区分には当たらない。同じ区分は後の記録が優先。
 
 LLM のプロンプトは PROMPT.md の「## ucscan」の節。
 """
@@ -26,6 +37,7 @@ from pos_tags import POS_PATH, read_pos
 from tags_scan import now, parse_response, read_jsonl
 
 SCAN = os.path.join(WORK, "ucscan")
+DECISIONS = os.path.join(SCAN, "decisions.tsv")
 
 # 答えに使える値
 VALUES = ("U", "C", "U,C", "C,U", "固", "-")
@@ -197,6 +209,83 @@ def compare_main(args):
     print(f"一致した値: {dict(values)}")
 
 
+def load_decisions():
+    """{(見出し語, 区分の訳語): {採用, 値, 理由, 時刻}}。後の行が優先。"""
+    result = {}
+    if not os.path.exists(DECISIONS):
+        return result
+    with open(DECISIONS, encoding="utf-8") as f:
+        next(f, None)
+        for line in f:
+            word, sense, choice, value, reason, time = line.rstrip("\n").split("\t")
+            result[(word, sense)] = {"choice": choice, "value": value, "reason": reason, "time": time}
+    return result
+
+
+def decide_main(args):
+    answers = {n: load_answers(n) for n in args.names}
+    items = {word: (meaning, senses, targets) for word, meaning, senses, targets in load_items(LETTERS, None)}
+    text = open(args.file, encoding="utf-8").read() if args.file else sys.stdin.read()
+    out = []
+    for line in text.splitlines():
+        if not line.strip():
+            continue
+        cols = line.split("\t")
+        if len(cols) != 4:
+            sys.exit(f"列の数が 4 でない: {line}")
+        word, num, choice, reason = cols
+        if word not in items or not num.isdigit() or int(num) not in items[word][2]:
+            sys.exit(f"対象にない区分: {word} {num}")
+        meaning, senses, _ = items[word]
+        if choice in args.names:
+            ans = answers[choice].get((word, meaning))
+            if ans is None or int(num) not in ans:
+                sys.exit(f"{choice} の答えがない: {word} {num}")
+            value = ans[int(num)]
+        elif choice == "保留":
+            value = ""
+        elif choice.startswith("人:") and choice[2:] in VALUES:
+            choice, value = "人", choice[2:]
+        else:
+            sys.exit(f"採用が不正: {line}")
+        out.append([word, senses[int(num) - 1], choice, value, reason, now()])
+    os.makedirs(SCAN, exist_ok=True)
+    new = not os.path.exists(DECISIONS)
+    with open(DECISIONS, "a", encoding="utf-8") as f:
+        if new:
+            f.write("\t".join(["見出し語", "区分の訳語", "採用", "値", "理由", "時刻"]) + "\n")
+        for row in out:
+            f.write("\t".join(row) + "\n")
+    print(f"記録した: {len(out)} 件 ({DECISIONS})")
+
+
+def apply_main(args):
+    decisions = load_decisions()
+    pos = dict(read_pos(POS_PATH))
+    stats, out = collections.Counter(), []
+    for letter in LETTERS:
+        for _, word, meaning in read_src(letter):
+            values = list(pos.pop(word))
+            for i, sense in enumerate(split_senses(meaning)):
+                d = decisions.get((word, sense))
+                if d is None or d["choice"] == "保留" or d["value"] == "-":
+                    continue
+                if values[i] != "名":
+                    stats["名でない (当て済みなど)"] += 1
+                    continue
+                stats[f"名 → {d['value']}"] += 1
+                values[i] = d["value"]
+            out.append("\t".join([word] + values))
+    if pos:
+        sys.exit(f"src/ にない見出し (pos.tsv): {', '.join(list(pos)[:10])}")
+    for key, n in sorted(stats.items(), key=lambda kv: -kv[1]):
+        print(f"  {key}\t{n}")
+    if args.write:
+        with open(POS_PATH, "w", encoding="utf-8") as f:
+            f.write("\n".join(out) + "\n")
+        print(f"書き出した: {POS_PATH}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="command", required=True)
@@ -216,6 +305,15 @@ def main():
     p = sub.add_parser("compare", help="2 つのモデルの答えを突き合わせる")
     p.add_argument("--names", nargs=2, default=["qwen", "gemma"])
     p.set_defaults(func=compare_main)
+
+    p = sub.add_parser("decide", help="採否を work/ucscan/decisions.tsv に記録する")
+    p.add_argument("--names", nargs=2, default=["qwen", "gemma"])
+    p.add_argument("--file", help="入力のファイル (省略時は標準入力)")
+    p.set_defaults(func=decide_main)
+
+    p = sub.add_parser("apply", help="採否の記録の値を pos.tsv に当てる")
+    p.add_argument("--write", action="store_true", help="pos.tsv を書き換える (省略時は集計だけ)")
+    p.set_defaults(func=apply_main)
 
     args = ap.parse_args()
     args.func(args)

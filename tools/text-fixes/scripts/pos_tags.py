@@ -47,8 +47,10 @@ POS_TAGS = {
     "前": "前", "接": "接", "間": "間", "助": "助",
 }
 VERBS = {"他", "自", "他,自", "動"}
-NOUN_VALUES = {"名", "-"}
+NOUN_VALUES = {"名", "-", "固"}
 COUNT_TAGS = ("U", "C")
+# 名詞の区分の細かい値 (《名》のタグがあっても 名 に戻さない。固 は uc_scan.py の固有名詞)
+NOUN_DETAILS = {"U", "C", "U,C", "C,U", "固"}
 
 # 区分の数が変わった見出し: 今の区分ごとの、元の区分の番号
 SPLITS = {
@@ -148,7 +150,7 @@ def update(word, senses, values, stats, report):
                     new = "動"
                 else:
                     report.append((word, i, "《動》", value, sense))
-            elif value != tag:
+            elif value != tag and not (tag == "名" and value in NOUN_DETAILS):
                 new = tag
         count = count_value(tags)
         if not count and (m := AFTER_PAREN.match(sense)):
