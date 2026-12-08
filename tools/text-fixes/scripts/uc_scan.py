@@ -1,7 +1,7 @@
 """名詞の区分の《U》《C》を、ローカル LLM で調べる (標準ライブラリのみ)。
 
 pos.tsv の値が 名 の区分 (《U》《C》の付いていない名詞の区分) について、不可算 (U)・可算 (C)・両方
-(U,C・C,U)・付けない (-) のどれかを答えさせる。2 つのモデルの答えを突き合わせ、候補を作る。
+(U,C・C,U)・固有名詞 (固。新設する《固》の候補)・どれでもない (-) のどれかを答えさせる。2 つのモデルの答えを突き合わせ、候補を作る。
 pos.tsv は書き換えない (候補から何を採るかは人が決める)。
 
 サブコマンド (リポジトリの最上位で python3 tools/text-fixes/scripts/uc_scan.py <サブコマンド> ...):
@@ -28,7 +28,7 @@ from tags_scan import now, parse_response, read_jsonl
 SCAN = os.path.join(WORK, "ucscan")
 
 # 答えに使える値
-VALUES = ("U", "C", "U,C", "C,U", "-")
+VALUES = ("U", "C", "U,C", "C,U", "固", "-")
 
 BATCH_TARGETS = 40
 BATCH_WORDS = 20
@@ -165,6 +165,8 @@ def agreement(va, vb):
         return "順が違う"
     if "-" in (va, vb):
         return "片方が -"
+    if "固" in (va, vb):
+        return "片方が 固"
     if set(va.split(",")) & set(vb.split(",")):
         return "一部が同じ"
     return "違う"
