@@ -10,7 +10,12 @@
      意味が変わるので分けない。《米・英話》は《米》《英》《話》か《米》《英話》か分からないので分けない
   3. 《略》: 見出し語が略語らしく (ABBR_WORD: 末尾がピリオド、または大文字 2 字以上だけ)、訳語が英語の
      展開だけ (日本語を含まず、「=」で始まらない) の区分の先頭に入れる。「=」で始まるもの (=AA など、
-     ほかの略形への参照を含む) と、日本語を含む区分、略語らしくない見出し語は扱わない
+     ほかの略形への参照を含む) と、日本語を含む区分は扱わない。略語らしくない見出し語 (arith・cert など) は、
+     tags_scan.py の候補から人が確かめた区分 (ABBR_EXTRA) だけ入れる
+  4. 別の書き方のラベル: tags.tsv の旧表記にない書き方 (〔俗〕〈米〉(英話)《英語》《略式》(古風) など、
+     VARIANTS) を、書いてある位置のまま登録されたタグに直す。tags_scan.py の調査で見つけたもの。
+     《略式》は《話》、古風・古語は《古》にする (人の判断 2026-12-08)
+  5. 《法》: 「(法律用語で)」「(法律用語)」を、書いてある位置のまま《法》に直す
 
 リポジトリの最上位で実行する:
   python3 tools/text-fixes/scripts/tags_fix.py           # 変わる区分の一覧と集計だけ
@@ -34,6 +39,43 @@ DISCRIM = {
     ("Siamese", 2), ("squaw", 1), ("white slavery", 1),
     # 民族・人種を指す語に侮蔑のラベルが付いた区分
     ("wog", 1), ("wop", 1), ("Frog,Froggy", 2), ("redskin", 1), ("half-breed", 1),
+    # 同じ基準で tags_scan.py の候補から (2026-12-08)
+    ("greaser", 2), ("kraut", 2), ("mick", 1), ("mongrel", 2),
+}
+
+# 《略》を入れる、略語らしくない見出し語の区分 (訳語が英語の展開だけ)。tags_scan.py の候補を人が確かめたもの
+ABBR_EXTRA = {
+    'A,a,an': (2,), 'addn.,addnl': (1,), 'arith': (1, 2), 'b and b': (1,), 'bbl': (1,),
+    'bibl': (1, 2), 'biog': (1, 2, 3), 'Can': (1,), 'ca': (1,), 'cert': (2, 3, 4, 5),
+    'cgs,c.g.s.,CGS': (1,), 'chm': (1,), 'cl': (1,), 'cm,cm.': (1,), 'compar': (1,), 'cos': (1,),
+    'cps': (1,), 'cs': (1,), 'cw': (1,), 'D.C.,DC,d.c.,dc': (1,), 'DPhil': (1,), 'db,dB': (1, 2),
+    'defs': (1,), 'dl': (1,), 'dpt': (1, 2), 'expwy': (1,), 'Flem,Flem.': (1,), 'Flor': (1,),
+    'ff': (1,), 'fn': (1,), 'fpm': (1,), 'fps': (1,), 'ft-lb': (1,), 'Gmc,Gmc.': (1,), 'Gu': (1,),
+    'Hb': (1,), 'hdbk': (1,), 'imper': (1,), 'in,in.': (25,), 'ips,i.p.s.': (1,), 'Jnr': (1,),
+    'K.P.H.,KPH,k.p.h.,kph': (1,), 'Kl.,Kl': (1,), 'Kn': (1,), 'kc': (1,), 'kc/s': (1,),
+    'kg.,kg': (1,), 'kw,KW': (1,), 'kwh,kwhr,KWh,K.W.H.': (1,), 'L,l': (6,), 'Lib': (1,),
+    'lit': (2, 3, 4), 'M,m': (1, 2, 3), 'M.Sgt': (1,), 'MS,MS.,ms.,ms': (1, 2), 'MajGen': (1,),
+    'Mod.E.,ModE': (1,), 'meteorol': (1, 2), 'mg': (1,), 'mus': (1, 2), 'Nfld,Nfd.': (1,),
+    'natl': (1,), 'O,o': (6,), 'oz': (1,), 'P,p': (1,), 'ppm': (1,), 'R and R': (1,),
+    'R.I,RI': (1,), 'Ry,Rwy': (1,), 'rct': (1, 2), "recd.,rec'd.": (1,), 'recip': (1, 2),
+    'rh': (1,), 'riv': (1,), 'rom': (1,), 'rte': (1,), 'secy.,secy': (1,), 'ser': (1, 2, 3),
+    'surg': (1, 2, 3), 'tkt': (1,), 'tsp': (1, 2), 'U/W,u/w': (1,), 'ult': (1, 2), 'vhf,VHF': (1,),
+    'vl': (1,), 'vlf,VLF': (1,), 'W,w': (1, 2, 6, 7, 8), 'W.W.I': (1,), 'W.W.II': (1,), 'w/': (1,),
+    'w/o': (1,), 'wpn': (1,), 'X,x': (1,),
+}
+
+# 別の書き方のラベル → 登録されたタグ (書いてある位置のまま直す)
+VARIANTS = {
+    "〔俗〕": "《俗》", "〔話〕": "《話》", "〔古〕": "《古》", "〔米〕": "《米》", "〔英〕": "《英》",
+    "〔米話〕": "《米》《話》", "〔米俗〕": "《米》《俗》",
+    "〈米〉": "《米》", "〈米俗〉": "《米》《俗》", "〈話〉": "《話》", "〈略〉": "《略》",
+    "(英俗)": "《英》《俗》", "(英話)": "《英》《話》",
+    "《英語》": "《英》", "《米語》": "《米》", "《おもに米語》": "《おもに米》",
+    "《現在まれ》": "《まれ》", "(まれ)": "《まれ》",
+    "《略式》": "《話》", "《英略式》": "《英》《話》", "《略式・古》": "《話》《古》", "《略式・米》": "《話》《米》",
+    "(古風)": "《古》", "《古風》": "《古》", "(古語)": "《古》", "(古)": "《古》", "[古]": "《古》",
+    "(古語・詩)": "《古》《詩》", "(古風・文語)": "《古》《文》", "《文・古風》": "《文》《古》",
+    "(法律用語で)": "《法》", "(法律用語)": "《法》",
 }
 
 # 組み合わせのラベル: 登録されたタグ (使用域・地域) を 2 つ以上、「・」を挟んでまたは続けて書いたもの
@@ -56,6 +98,10 @@ def split_combined(m):
 
 
 def fix_sense(word, i, sense, stats):
+    for old, new in VARIANTS.items():
+        if old in sense:
+            stats["法" if new == "《法》" else "別の書き方"] += sense.count(old)
+            sense = sense.replace(old, new)
     if (word, i) in DISCRIM and "《差別表現》" not in sense:
         stats["差別表現"] += 1
         sense = "《差別表現》" + sense
@@ -63,7 +109,7 @@ def fix_sense(word, i, sense, stats):
     if new != sense:
         stats["組み合わせのラベル"] += 1
         sense = new
-    if (is_abbr_word(word) and not JAPANESE.search(sense) and not sense.lstrip().startswith("=")
+    if ((is_abbr_word(word) or i in ABBR_EXTRA.get(word, ())) and not JAPANESE.search(sense) and not sense.lstrip().startswith("=")
             and "《略》" not in sense):
         stats["略"] += 1
         sense = "《略》" + sense.lstrip()
@@ -91,7 +137,7 @@ def main():
                 sys.exit(f"区分に分けて戻すと元に戻らない: {word}")
             new = [fix_sense(word, i, s, stats) for i, s in enumerate(senses, 1)]
             for i in range(1, len(senses) + 1):
-                if (word, i) in DISCRIM:
+                if (word, i) in DISCRIM or i in ABBR_EXTRA.get(word, ()):
                     seen.add((word, i))
             if new != senses:
                 lines[k] = f"{word}\t{SEP.join(new)}"
@@ -100,7 +146,7 @@ def main():
         if changed and args.write:
             with open(path, "w", encoding="utf-8") as f:
                 f.write("\n".join(lines))
-    missing = DISCRIM - seen
+    missing = (DISCRIM | {(w, i) for w, v in ABBR_EXTRA.items() for i in v}) - seen
     if missing:
         sys.exit(f"src/ にない区分: {sorted(missing)}")
     print("変わる区分:", dict(stats) or "なし")
