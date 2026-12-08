@@ -6,8 +6,7 @@
 | :-- | :-- |
 | `fixes.txt` | 修正の記録 (修正前と修正後の行、必要なものには理由) |
 | `fixes-pos.txt` | 品詞付けのための区分の修正の記録 (形式は `fixes.txt` と同じ。後述) |
-| `fixes-tag.txt` | 品詞以外のタグの文面の修正の記録 (形式は `fixes.txt` と同じ。作者の承認の後に当てる。後述) |
-| `tag.tsv` | 訳語の区分ごとの品詞以外のタグ (形式は `pos.tsv` と同じ。後述) |
+| `tag.tsv` | LLM の調査や人の判断で区分に付けると決めた品詞以外のタグ (形式は `pos.tsv` と同じ。後述) |
 | `tag-combined.tsv` | 組み合わせのラベル (《米話》など) と分けた形 (置き換えの記録。後述) |
 | `pos.tsv` | 訳語の区分ごとの品詞 (後述) |
 | `scripts/apply.py` | `fixes.txt` を `src/` に適用する (ほかのファイルに依存しない) |
@@ -16,7 +15,7 @@
 | `scripts/pos_tags.py` | `pos.tsv` を今の `src/` のタグ (`tags.tsv` の記法) に合わせて更新する |
 | `scripts/pos_redo.py` | `pos_tags.py` の規則で決まらない一部の区分 (略語・注記だけの区分など) の品詞を LLM で付け直す |
 | `scripts/tags_survey.py` | `tags.tsv` の品詞以外のタグが `src/` にどう付いているかを数える (調査だけで、値は変えない) |
-| `scripts/tags_fix.py` | 品詞以外のタグの文面の修正 (`fixes-tag.txt`) を書き出し、`tag.tsv` を `src/` に合わせ、`tag.tsv` のタグを `src/` の区分の先頭に入れる |
+| `scripts/tags_fix.py` | 品詞以外のタグを機械的な規則と `tag.tsv` で `src/` に入れて整える (作者の承認の後) |
 | `scripts/tags_scan.py` | `tags.tsv` の品詞以外のタグの付け漏れを、ローカル LLM で `src/` の全体から探す (候補を集めるだけ) |
 | `scripts/common.py` | `check.py` と `pos.py` に共通の定義 (`src/` の読み込み、区分への分割、誤りの種類など) |
 | `scripts/llm.py` | ローカル LLM を呼び出すモジュール |
@@ -179,20 +178,17 @@ python3 tools/text-fixes/scripts/pos_redo.py apply --write              # pos.ts
 `tags.tsv` の品詞以外のタグ (地域・使用域・注意・専門分野・略) は、品詞とは別の段階で扱う。
 
 - `tags_survey.py` は、タグの使われ方 (位置、旧表記の残り、登録されていないラベル、《略》《U》《C》《差別表現》の付き方) を数える。`-o` で項目ごとの一覧を書き出す。
-- `tag.tsv` は、区分ごとの品詞以外のタグ (地域・使用域・注意・専門分野・略) の記録。見出し語に続けて、区分ごとのタグを `,` でつないで (なければ `-`) タブで区切って並べる。どの区分にどのタグを付けるか (《略》《差別表現》など、人の決めた区分と規則で選んだもの) はこのファイルに記録し、スクリプトには持たない。`src/` の区分の先頭にあるタグと、後ろから先頭に移すタグも含む。《U》《C》は `pos.tsv` に入れる。
-- `tags_fix.py fixes` は、タグの文面の修正を `fixes-tag.txt` に書き出す。組み合わせのラベルの分割 (`tag-combined.tsv` の組み合わせのとおり、《米話》→《米》《話》、《米・英話》→《米》《英》《話》。「おもに」などの付くものは載せない)、別の書き方のラベル (〔俗〕〈米〉《英語》《略式》(古風) など) と (法律用語で) を書いてある位置のまま登録されたタグに直すこと、区分の末尾のタグ (「重大なこと《話》」) を消すこと。タグを足す修正は含まない。
-- `tag-combined.tsv` は、組み合わせのラベルと分けた形の記録。元のラベルと、分けたタグを `,` でつないだものをタブで区切る (`米・英話<TAB>米,英,話`)。自動で処理した置き換えとして作者に確かめる。《詩》《方言》は登録されていないが単独でも使われているので、含むもの (《古・詩》《米方言》など) も分ける。
-- `tags_fix.py sync` は、`tag.tsv` を `src/` に合わせる (文面の修正を当てた後の区分の先頭のタグと、末尾から消すタグを足す)。`tags_fix.py apply` は、`tag.tsv` のタグのうち区分の先頭にないものを先頭に足す。`src/` の書き換えには作者の承認が要るので、`fixes-tag.txt` と `apply` は承認の後に当てる。
-- 区分の末尾の《U》《C》は、`pos_tags.py` が `pos.tsv` の値に読む (「;」を含む区分、英字の後のものは除く)。
-- `tags_scan.py` は、機械的な規則で拾えない付け漏れの候補を、2 つのローカル LLM に `src/` の全体から探させる。区分の訳語の文が手がかりを示すものだけを答えさせ、見出し語の知識だけによる判断は求めない。《U》《C》は対象にしない。候補の多くは題材の説明 ((英国の)・(昔の) など) なので、候補から選んだ区分は `tag.tsv` に入れ、文面の修正は `tags_fix.py` に規則を足す。`compare` は、`src/` か `tag.tsv` にすでにあるタグを除く。
+- 機械的に導き出せる修正は `tags_fix.py` の規則で行い、LLM の調査や人の目視で決めたものだけをデータファイルに記録する。`src/` の書き換えには作者の承認が要るので、`tags_fix.py --write` は承認の後に使う。省略時は変わる行の一覧と規則ごとの集計を出すので、自動で処理する修正の記録として作者に確かめる。
+- `tags_fix.py` の規則: 組み合わせのラベルの分割 (`tag-combined.tsv` のとおり)、別の書き方のラベル (〔俗〕〈米〉《英語》《略式》(古風) など) と (法律用語で) を書いてある位置のまま登録されたタグに直すこと、区分の末尾のタグ (「重大なこと《話》」「キャンプ場《C》」) を先頭に移すこと、略語らしい見出し語 (末尾がピリオド、または大文字だけ) で訳語が英語の展開だけの区分に《略》を入れること、`tag.tsv` のタグを区分の先頭に入れること。
+- `tag-combined.tsv` は、組み合わせのラベルと分けた形の記録。元のラベルと、分けたタグを `,` でつないだものをタブで区切る (`米・英話<TAB>米,英,話`)。「おもに」などの付くものは載せない。《詩》《方言》は登録されていないが単独でも使われているので、含むもの (《古・詩》《米方言》など) も分ける。
+- `tag.tsv` は、LLM の調査や人の判断で区分に付けると決めたタグ (《差別表現》と、略語らしくない見出し語の《略》)。見出し語に続けて、区分ごとのタグを `,` でつないで (なければ `-`) タブで区切って並べる。タグを付ける区分のある見出しだけを載せる。
+- 区分の末尾の《U》《C》は、`pos_tags.py` も `pos.tsv` の値に読む (「;」を含む区分、英字の後のものは除く)。
+- `tags_scan.py` は、機械的な規則で拾えない付け漏れの候補を、2 つのローカル LLM に `src/` の全体から探させる。区分の訳語の文が手がかりを示すものだけを答えさせ、見出し語の知識だけによる判断は求めない。《U》《C》は対象にしない。候補の多くは題材の説明 ((英国の)・(昔の) など) なので、候補から選んだ区分は `tag.tsv` に入れ、文面の修正は `tags_fix.py` に規則を足す。`compare` は、`tags_fix.py` の規則と `tag.tsv` を当てた後にすでにあるタグを除く。
 
 ```
 python3 tools/text-fixes/scripts/tags_survey.py -o tools/text-fixes/work/tags
-python3 tools/text-fixes/scripts/tags_fix.py fixes --write   # fixes-tag.txt
-python3 tools/text-fixes/scripts/tags_fix.py sync --write    # tag.tsv
-# 作者の承認の後
-python3 tools/text-fixes/scripts/apply.py --fixes tools/text-fixes/fixes-tag.txt --write
-python3 tools/text-fixes/scripts/tags_fix.py apply --write
+python3 tools/text-fixes/scripts/tags_fix.py           # 変わる行の一覧と集計
+python3 tools/text-fixes/scripts/tags_fix.py --write   # 作者の承認の後
 python3 tools/text-fixes/scripts/tags_scan.py tag --provider strata
 python3 tools/text-fixes/scripts/tags_scan.py tag --provider ollama
 python3 tools/text-fixes/scripts/tags_scan.py compare          # work/tagscan/compare.tsv
