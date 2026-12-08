@@ -11,7 +11,8 @@ pos.py data が書き出した pos.tsv を入力にして、次の順に直す�
   3. 《U》《C》: 区分の先頭に並ぶ《…》の中の《U》《C》で、値が 名 か `-` の区分を U・C にする。
      両方あるものは src/ の順のまま U,C・C,U とし、《C》《C》のような重なりは 1 つにする。
      値が名詞でない区分はタグの誤りとして値を残し、報告する。先頭に《U》《C》がなく、先頭の (…) の
-     直後に《U》《C》がある区分 (「(またAleutian)《C》…」) も同じに扱う (AFTER_PAREN)
+     直後に《U》《C》がある区分 (「(またAleutian)《C》…」) と、区分の末尾に《U》《C》がある区分
+     (「キャンプ場《C》」。trailing_tags の条件に合うもの) も同じに扱う
   4. 略語: 略語は、意味を示す区分には品詞を付け、元の語を参照させるだけの区分 (英語の展開だけ) には
      付けない (人の方針)。値が 略 の区分のうち、展開が名詞と機械的に分かるもの (ABBR_NOUNS) を 名 にする。
      残りの 略 は LLM で品詞を調べる
@@ -77,6 +78,30 @@ LEAD = re.compile(r"\s*《([^《》]*)》")
 AFTER_PAREN = re.compile(r"(\s*《[^《》]*》)*\s*\([^()]*\)")
 
 
+# 品詞以外の登録されたタグ (tags.tsv。《U》《C》を除く)
+LABEL_TAGS = ("米", "英", "俗", "話", "文", "古", "まれ", "差別表現", "法", "略")
+
+TRAIL = re.compile(r"\s*《([^《》]*)》\s*$")
+
+
+def trailing_tags(sense, allowed):
+    """区分の末尾に並ぶタグのうち allowed に入るものを除いて (残りの文, タグのリスト) を返す。
+
+    区分全体に付くとみなせるものだけを扱い、ほかは (sense, []) を返す。残りの文が「;」を含むもの
+    (「移植術《C》; 移植《U》」)、英字で終わるもの (「=etiology 《米》」のように前の英語に付く)、
+    タグだけのものは扱わない。
+    """
+    tags, rest = [], sense
+    while (m := TRAIL.search(rest)) and m[1] in allowed:
+        tags.insert(0, m[1])
+        rest = rest[:m.start()]
+    body = rest.strip()
+    if (not tags or not body or NOTE_ONLY.fullmatch(rest) or re.search(r"[;；]", rest)
+            or re.search(r"[A-Za-z]$", body)):
+        return sense, []
+    return rest, tags
+
+
 def lead_tags(sense):
     """区分の先頭に並ぶ《…》の中身のリスト。"""
     tags, i = [], 0
@@ -128,11 +153,13 @@ def update(word, senses, values, stats, report):
         count = count_value(tags)
         if not count and (m := AFTER_PAREN.match(sense)):
             count = count_value(lead_tags(sense[m.end():]))
+        if not count:
+            count = count_value(trailing_tags(sense, COUNT_TAGS + LABEL_TAGS)[1])
         if count:
             if new in NOUN_VALUES:
                 new = count
             elif new not in ("U", "C", "U,C", "C,U"):
-                report.append((word, i, f"《{'》《'.join(t for t in tags if t in COUNT_TAGS)}》", new, sense))
+                report.append((word, i, f"《{'》《'.join(count.split(','))}》", new, sense))
         if new == "略" and ABBR_NOUNS.search(sense):
             new = "名"
         if new == "縮" and word.endswith("n't"):
