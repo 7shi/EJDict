@@ -1430,7 +1430,7 @@ phonetic	音声の;音声学の / 音声記号で表した / (言語について
 phonetically	音声学的に;発音どおりに
 phonetician	音声学者,発音学者
 phonetics	《単数扱い》音声学,発音学
-phoney,phony	〔話〕 にせの / にせの,いんちきの / にせ物,まがい物・ペテン師
+phoney,phony	〔話〕 にせの / にせの,いんちきの / 〔話〕 にせ物; 〔話〕 いかさま師・にせ物,まがい物・ペテン師
 phonic	音の,音声の
 phonics	音声学的教授方法
 phonogram	発音文字

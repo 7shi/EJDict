@@ -1721,7 +1721,7 @@ misgive	〈心が〉〈人〉に不安を感じさせる
 misgiving	(…についての)『恐れ』,疑い,懸念《+『about』+『名』》
 misgovern	…の支配(統治,管理)を誤る
 misgovernment	悪政,失政
-misguide	〈人〉を誤った方向に導く, 〈人〉の指導を誤る
+misguide	〈人〉を誤った方向に導く,〈人〉の指導を誤る
 misguided	誤って指導された,道を誤った
 mishandle	…を誤って取り扱う / …を乱暴に扱う
 mishap	(比較的小さな)不運なでき事;《U》不運,災難
