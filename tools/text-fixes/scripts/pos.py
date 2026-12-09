@@ -962,6 +962,8 @@ def update(word, senses, values, stats, report):
     result = []
     for i, (sense, value) in enumerate(zip(senses, values)):
         tags = lead_tags(sense)
+        if tags[:1] == ["略"]:
+            tags = tags[1:]  # 《略》は品詞のタグより前に置く
         new = value
         run = []  # 先頭に並ぶ品詞のタグ (《形》《副》は 形,副)
         for t in tags:

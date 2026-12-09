@@ -67,9 +67,10 @@ U,C は《U》《C》)。- と ? には入れない。何度当てても結果�
   4. 後ろのタグ: タグは区分の先頭に付けるので、区分の末尾に付いた登録されたタグ (「重大なこと《話》」) を
      先頭に移す。区分全体に付くとみなせないもの (common.trailing_tags の条件) は扱わない。
      《U》《C》は --pos で扱う
-  5. 略: 見出し語が略語らしく (ABBR_WORD: 末尾がピリオド、または大文字 2 字以上だけ)、訳語が英語の展開だけ
-     (品詞のタグの後が日本語を含まず、「=」で始まらない) の区分の先頭に《略》を入れる。略語らしくない見出し語 (arith・cert
-     など) の区分は tag.tsv に載せる
+  5. 略: 見出し語が略語らしく (ABBR_WORD: 末尾がピリオド、または大文字 2 字以上だけ)、元の語を示す区分 (is_expansion:
+     先頭のタグの後が「=」で始まらず、日本語を含まないか、先頭の (…) を除いて英字で始まる) に《略》を入れる。
+     略語らしくない見出し語 (arith・cert など) の区分と、規則に当たらない略語の意味の区分は tag.tsv に載せる。
+     《略》は品詞のタグより前の、区分の先頭に置く (すでに品詞の後にあるものも移す。人の判断 2026-12-09)
   6. tag.tsv: 載っているタグのうち、区分の先頭にないものを先頭に入れる
 """
 
@@ -264,7 +265,9 @@ def pos_sense(sense, value, stats):
     body = sense[end:]
     uniq = list(dict.fromkeys(tags))  # 同じタグの重なり (「《C》《C》」) は 1 つにまとめる
     have = [t for t in uniq if t in POS_TAG_SET]
-    others = [t for t in uniq if t not in POS_TAG_SET]
+    # 《略》は品詞のタグより前に置く (人の判断 2026-12-09)。ほかのタグは品詞のタグの後
+    front = ["略"] if "略" in uniq else []
+    others = [t for t in uniq if t not in POS_TAG_SET and t != "略"]
     if not want:
         return sense, (f"値が {value} で、先頭に{tag_text(have)}がある" if have else None)
     if not have:
@@ -278,7 +281,7 @@ def pos_sense(sense, value, stats):
         hits.append("置き換える")
     else:
         return sense, f"先頭の{tag_text(have)}と値 {value} が合わない"
-    if have and uniq != have + others:
+    if have and uniq != front + have + others:
         hits.append("並べ替える")
     if uniq != tags:
         hits.append("まとめる")
@@ -302,8 +305,8 @@ def pos_sense(sense, value, stats):
                 hits.append(rule)
                 break
     stats.update(hits)
-    new = tag_text(new_have + others) + body
-    return (sense if new_have + others == tags and body == sense[end:] else new), None
+    new = tag_text(front + new_have + others) + body
+    return (sense if front + new_have + others == tags and body == sense[end:] else new), None
 
 
 def apply_pos(args):
@@ -351,7 +354,7 @@ def apply_pos(args):
 
 
 # --tags: 品詞以外のタグ
-TAG_RULES = ("組み合わせのラベル", "別の書き方", "法", "後ろのタグ", "略", "tag.tsv")
+TAG_RULES = ("組み合わせのラベル", "別の書き方", "法", "後ろのタグ", "略", "tag.tsv", "略の位置")
 
 # 別の書き方のラベル → 登録されたタグ (書いてある位置のまま直す)
 VARIANTS = {
@@ -394,6 +397,17 @@ def pos_end(sense):
     return i
 
 
+def is_expansion(text):
+    """区分の先頭のタグの後の文が、略語の元の語を示すか。参照 (「=」で始まる) でなく、日本語を含まないか、
+    先頭の (…) を除いて英字で始まるもの (「American Civil Liberties Union 米国自由人権協会」)。"""
+    if text.lstrip().startswith("="):
+        return False
+    body = text
+    while (m := PAREN.match(body)):
+        body = body[m.end():]
+    return not JAPANESE.search(text) or bool(re.match(r"\s*[A-Za-z]", body))
+
+
 def is_abbr_word(word):
     return all(ABBR_WORD.match(w.strip()) for w in word.split(","))
 
@@ -410,20 +424,29 @@ def fix_sense(word, sense, recorded, combined, stats):
     if trail:
         stats["後ろのタグ"] += 1
         sense, add = rest, trail
-    lead = lead_tags(sense)
+    lead, end = lead_span(sense)
     i = pos_end(sense)
     text = sense[i:]  # 品詞のタグ (--pos で入れたもの) の後
-    if (is_abbr_word(word) and "略" not in lead and "略" not in add and not JAPANESE.search(text)
-            and not text.lstrip().startswith("=")):
+    if is_abbr_word(word) and "略" not in lead and "略" not in add and is_expansion(sense[end:]):
         stats["略"] += 1
         add = ["略"] + add
     missing = [t for t in recorded if t not in lead and t not in add]
     if missing:
         stats["tag.tsv"] += 1
         add = missing + add
+    abbr = "略" in add or "略" in lead
+    add = [t for t in add if t != "略"]
     if add:
         # 品詞のタグの後に入れる
         sense = sense[:i] + tag_text(add) + (text.lstrip() if i == 0 else text)
+    if abbr:
+        # 《略》は品詞のタグより前の、区分の先頭に置く (人の判断 2026-12-09)
+        tags, end = lead_span(sense)
+        if tags[:1] != ["略"]:
+            if "略" in tags:
+                stats["略の位置"] += 1
+                sense = sense[:end].replace("《略》", "", 1) + sense[end:]
+            sense = "《略》" + sense.lstrip()
     return sense
 
 
