@@ -10,7 +10,9 @@ fixes.txt の形式:
     - <修正前の行>
     + <修正後の行>
   行は src/ と同じ「見出し語<TAB>訳語」。1 つの見出し語は 1 回だけ現れる。
-「+」の行が src/ にすでにあるものは適用済みとして扱う (再実行しても失敗にしない)。
+  無関係な語が 1 つの見出しになっているものは、「+」の行を複数にして見出しを分ける (prise,prize を
+  prise と prize に分けるなど)。2 つ目からの見出し語が src/ にすでにあるものは適用せずに報告する。
+「+」の行がすべて src/ にすでにあるものは適用済みとして扱う (再実行しても失敗にしない)。
 「-」の行とも「+」の行とも一致しないものは適用せずに報告する。
 適用した後、各行を見出し語の頭文字のファイルに置き、ファイルの中を見出し語の UTF-8 のバイト順に並べる
 (tools/check_quality.py の検査に合わせる。見出し語の綴りを直した行の位置が変わる)。
@@ -97,7 +99,8 @@ class FormatError(Exception):
 
 def parse_fixes(path=FIXES):
     """修正の記録を読み、[{"kind": 種類, "reason": 理由 (なければ ""), "before": 修正前の行,
-    "after": 修正後の行}] を返す。ファイルがなければ空。形式が崩れていれば FormatError。"""
+    "after": 修正後の行, "more": 2 つ目からの修正後の行のリスト}] を返す。ファイルがなければ空。
+    形式が崩れていれば FormatError。"""
     if not os.path.exists(path):
         return []
     entries, seen = [], set()
@@ -110,13 +113,11 @@ def parse_fixes(path=FIXES):
             rec.append((where, line))
             continue
         if rec:
-            if len(rec) not in (2, 3):
+            reason = rec.pop(0)[1] if not rec[0][1].startswith(("- ", "+ ")) else ""
+            if len(rec) < 2:
                 raise FormatError(f"{rec[0][0]}: 修正が「[理由]」「- 修正前」「+ 修正後」の行でない")
-            reason = rec.pop(0)[1] if len(rec) == 3 else ""
-            if reason.startswith(("- ", "+ ")):
-                raise FormatError(f"{rec[0][0]}: 「-」「+」の行が多い")
-            (w1, before), (w2, after) = rec
-            for w, text, mark in ((w1, before, "- "), (w2, after, "+ ")):
+            (w1, before), *afters = rec
+            for w, text, mark in [(w1, before, "- ")] + [(w, t, "+ ") for w, t in afters]:
                 if not text.startswith(mark) or "\t" not in text:
                     raise FormatError(f"{w}: 「{mark.strip()} 見出し語<TAB>訳語」の行でない")
             if kind is None:
@@ -125,7 +126,8 @@ def parse_fixes(path=FIXES):
             if word in seen:
                 raise FormatError(f"{w1}: {word} が重複している")
             seen.add(word)
-            entries.append({"kind": kind, "reason": reason, "before": before[2:], "after": after[2:]})
+            entries.append({"kind": kind, "reason": reason, "before": before[2:], "after": afters[0][1][2:],
+                            "more": [t[2:] for _, t in afters[1:]]})
             rec = []
         if line.startswith("## "):
             kind = line[3:]
@@ -158,6 +160,7 @@ def write_fixes(entries, path=FIXES):
             kind = e["kind"]
             out += ["", f"## {kind}"]
         out += [""] + ([e["reason"]] if e["reason"] else []) + ["- " + e["before"], "+ " + e["after"]]
+        out += ["+ " + line for line in e.get("more", [])]
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
 
@@ -183,21 +186,30 @@ def apply(args):
     for name in names:
         with open(os.path.join(args.src, name), encoding="utf-8") as f:
             old[name] = [line for line in f.read().split("\n") if line]
+    present = {line for lines in old.values() for line in lines}
+    heads = {head(line) for line in present}
+    # 適用済み (修正後の行がすべて src/ にある。見出し語の綴りを直したもの、見出しを分けたものを含む)
+    already = 0
+    for word, e in list(todo.items()):
+        if all(line in present for line in [e["after"]] + e["more"]):
+            del todo[word]
+            already += 1
+    # 分けた見出しの見出し語がすでにあるものは適用しない
+    clash = {word: e for word, e in todo.items() if any(head(line) in heads for line in e["more"])}
+    for word in clash:
+        del todo[word]
     # 適用し、見出し語の頭文字のファイルに振り分ける
     new = {name: [] for name in names}
-    # 適用済みの判定用 (修正後の行 -> todo のキー。見出し語の綴りを直した行も引けるように行全体で引く)
-    done = {e["after"]: word for word, e in todo.items()}
-    applied = already = 0
+    applied = 0
     for name in names:
         for line in old[name]:
             e = todo.get(head(line))
             if e is not None and line == e["before"]:
                 del todo[head(line)]
-                line = e["after"]
+                for after in [e["after"]] + e["more"]:
+                    new.setdefault(src_file(head(after)), []).append(after)
                 applied += 1
-            elif line in done and done[line] in todo:
-                del todo[done[line]]
-                already += 1
+                continue
             new.setdefault(src_file(head(line)), []).append(line)
     # 並べ替える (同じ見出し語の順は変えない)
     resorted = []
@@ -214,9 +226,11 @@ def apply(args):
     print(f"{'適用' if args.write else '適用できる'} {applied} 行、適用済み {already} 行"
           f" ({'書き換えた' if args.write else '書き換える'}ファイル {len(files)}、うち並べ替え {', '.join(resorted) or 'なし'})",
           file=sys.stderr)
+    for word in clash:
+        print(f"  適用できない (分けた見出しの見出し語が src/ にすでにある): {word}", file=sys.stderr)
     for word in todo:
         print(f"  適用できない (src/ の行が修正前とも修正後とも違う、または見出し語がない): {word}", file=sys.stderr)
-    sys.exit(0 if not todo else 1)
+    sys.exit(0 if not todo and not clash else 1)
 
 
 # --pos: 品詞のタグ
