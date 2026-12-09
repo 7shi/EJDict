@@ -1468,7 +1468,7 @@ intermit	…を一時中断する / 一時中断する
 intermittent	断続する,間欠的な
 intermix	(…と)…を混ぜる,混合する《+『名』+『with』+『名』》 / (…と)混ざる《+『with』+『名』》
 intermixture	混合;《C》混合物
-intern,interne	《C》インターン(企業などで短期間で勤務する社員) / 《C》実習生 / 研修生 / 《動》(戦時などに)(人を)拘束する,抑留する / =intern
+intern,interne	《C》インターン(企業などで短期間で勤務する社員) / 《C》実習生 / 研修生 / 《動》(戦時などに)(人を)拘束する,抑留する
 internal	『内側の』,内部にある / 『国内の』(domestic) / 内からとる,内用の
 internal combustion engine	内燃機関
 internal medicine	内科[医学]
@@ -1797,7 +1797,7 @@ it	《すでに述べられた物・事または幼児,動物などを指して�
 it'd	it would, it hadの短縮形
 it'll	it willの短縮形
 it's	it is, it hasの短縮形
-ital.	italic; italics / italicized
+ital.	italic / italics / italicized
 italic	(活字が)イタリック体の / 《複数形で》イタリック体活字,斜字体
 italicize,italicise	…をイタリック体活字で印刷する
 itch	《C》《an~》かゆい感じ,かゆみ;《the~》(皮膚病の)疥癬(かいせん) / 《an~》うずうずする欲望,むずむずする気持ち / 〈人・体の一部が〉かゆい,むずむずする / 《しばしば進行形で》むずむずする,欲しくてたまらない

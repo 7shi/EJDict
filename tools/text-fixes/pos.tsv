@@ -100,7 +100,7 @@ Aesop	固
 Aesopian	形
 Afghan	形	C	U
 Afghanistan	固
-Afr.	-
+Afr.	-	-
 Africa	固
 African	形	形	C
 African violet	C
@@ -152,7 +152,7 @@ Am	名
 Am.	-	-
 Amazon	名	C	固
 Amazonian	形	形	形
-Amer.	名,形
+Amer.	形	名
 Amerasian	C
 America	固	固
 American	形	形	形	形	C	C	-
@@ -831,7 +831,7 @@ adulator	C
 adulatory	形
 adult	形	形	C
 adult education	U
-adulterant	名	他
+adulterant	名
 adulterate	他
 adulteration	U	C
 adulterer	C
@@ -2458,7 +2458,7 @@ atomic energy	U
 atomic mass unit	C
 atomic number	C
 atomic pile	-
-atomic power	名,形
+atomic power	名	名
 atomic weight	名
 atomism	U
 atomize,atomise	他	他
@@ -2969,7 +2969,7 @@ Byzantine	形
 Byzantine Empire	固
 Byzantium	固
 b and b	-
-b.	-	-	-	-	-	-	-	-
+b.	-	-	-	-	-	-	-	-	-
 b.i.d.	副
 b.o.	-	-
 b.p.	-	-
@@ -7381,7 +7381,7 @@ clam	C	自
 clambake	C
 clamber	自	名
 clammy	形
-clamor,clamour	U,C	C	自	-
+clamor,clamour	U,C	C	自
 clamorous	形	形
 clamp	C	他	C
 clampdown	名
@@ -7465,7 +7465,7 @@ cleanly	形	副	副	副
 cleanness	U	U
 cleanse	他	他
 cleanser	名
-cleanup	名	名	名	形
+cleanup	名	名	名	名
 clear	形	形	形	形	形	形	形	形	形	形	形	副	副	副	他	他	他	他	他	他	他	他	自	自	C
 clear out	U
 clear-cut	形	形
@@ -10808,7 +10808,7 @@ deodorant	名
 deodorize,deodorise	他
 deoxidize,deoxidise	他
 deoxyribonucleic acid	U
-dep.	-	-	-	-
+dep.	-	-	-	-	-
 depart	自	自
 departed	形	名
 department	C	C
@@ -11194,7 +11194,7 @@ dido	名
 didst	助
 die	自	自	自	自	C	C	C
 die-casting	U	C
-diehard,die hard	C	形
+diehard,die hard	C	形	自
 dielectric	名	形
 dieresis	-
 diesel	-	形
@@ -12135,7 +12135,7 @@ drab	形	形	名
 drabs	-
 drachm	-	-
 drachma	C
-draft,draught	C	C	C	C	U	C	U	U	U	C	C	形	形	形	他	他	-
+draft,draught	C	C	C	C	U	C	U	U	U	C	C	形	形	形	他	他
 draftee	C
 draftsman,draughtsman	C	C
 drafty,draughty	形	-
@@ -17791,7 +17791,7 @@ gut	C,U	名	-	名	名	他	他	形
 gutless	形
 gutsy	形
 gutta-percha	U
-gutter	C	U,C	C	他,自	自
+gutter	C	U,C	C	他	自	自
 gutter press	名
 guttersnipe	C
 guttural	形	形	名
@@ -19182,7 +19182,7 @@ hooked	形	形	形
 hooker	C	C	C	C	C
 hookup	名	名
 hookworm	C	名
-hooky	U	形	自
+hooky	形	U
 hooligan	-
 hoop	C	C	C	他
 hoopla	名	C
@@ -21122,7 +21122,7 @@ intermit	他	自
 intermittent	形
 intermix	他	自
 intermixture	U,C
-intern,interne	C	C	C	他	-
+intern,interne	C	C	C	他
 internal	形	形	形
 internal combustion engine	C
 internal medicine	U
@@ -21451,7 +21451,7 @@ it	代	代	代	代	代	代	代	代	C	U	U
 it'd	縮
 it'll	縮
 it's	縮
-ital.	-	-
+ital.	-	-	-
 italic	形	名
 italicize,italicise	他
 itch	C	名	自	自
@@ -22534,7 +22534,7 @@ lagging	U	名
 lagniappe	名
 lagoon	C	C
 lah-di-dah	-	U,C	形
-laid	他
+laid	他	-
 laid-back	形
 lain	自
 lair	C
@@ -23702,7 +23702,7 @@ lovemaking	名
 lover	C	C
 loveseat	C
 lovesick	形
-lovey	名
+lovey	名	-
 loving	形
 loving cup	C	C
 loving-kindness	U
@@ -24487,7 +24487,7 @@ mandrill	C
 mane	名
 manege,manège	U
 manes	名	名
-maneuver,manoeuvre	名	C	C	他	他	自	自	-
+maneuver,manoeuvre	名	C	C	他	他	自	自
 maneuverable,manoeuvrable	形
 manful	形
 manganese	U
@@ -25685,7 +25685,7 @@ misunderstanding	名
 misunderstood	他
 misuse	他	他	U
 mite	C	U	C	副
-miter,mitre	C	名	-
+miter,mitre	C	名
 mitigate	他
 mitigating circumstances	名
 mitigation	U
@@ -26361,7 +26361,7 @@ mythologist	C
 mythology	U	U
 ménage à trois,menage a trois	C
 ménage,menage	C	U
-N,N.,n	U	-	C	C	C
+N,N.,n	U	-	-	C	C	C
 N-bomb	C
 N.A.	-	形	形
 N.B.,n.b.	-
@@ -26535,7 +26535,7 @@ Np	U
 Number Ten	固
 Numbers	固
 Nv.	-
-n.	-	-	-	-	-	-	-
+n.	-	-	-	-	-	-	-	-
 n.d.	副
 n.e.s.,N.E.S.	副
 n.p.	副	副	形
@@ -27094,7 +27094,7 @@ nominator	C
 nominee	C	C
 non sequitur	C
 non troppo	副
-non-U	名,形
+non-U	形	名	名
 non-iron	形
 nonage	U	U
 nonagenarian	形	C
@@ -27766,7 +27766,7 @@ okapi	C
 okay	-
 okeydoke,okeydokey	-
 okra	名	U
-old	形	形	形	形	形	形	形	形	形	間	形	U
+old	形	形	形	形	形	形	形	形	形	名	形	U
 old age	U
 old boy	C	代	C
 old country	名
@@ -28313,7 +28313,7 @@ overbid	他	他	他	自	自	U
 overblown	形	形
 overboard	副
 overbore	他	他
-overborne	他
+overborne	他	形
 overburden	他	他
 overcall	-
 overcame	他
@@ -30715,7 +30715,7 @@ pomade	U,C	他
 pomander	C
 pomegranate	名	C
 pommel horse	-
-pommel,pummel	C	C	他	-
+pommel,pummel	C	C	他
 pomp	U	U
 pompadour	C
 pompano	名
@@ -31614,7 +31614,7 @@ prognostication	U,C
 prognosticator	C
 program music,programme music	U
 program note,programme note	C
-program,programme	C	C	名	名	C	他	他	-
+program,programme	C	C	名	名	C	他	他
 programmer,programer	C
 progress	U	U	自	自
 progression	U	U	C
@@ -32127,7 +32127,7 @@ purse-snatcher	C
 purser	C
 purslane	名
 pursuance	U
-pursuant	形	副
+pursuant	形	形	副
 pursue	他	他	他	他	自
 pursuer	C
 pursuit	U	U	C
@@ -34665,7 +34665,7 @@ Saxon	C	C	U	形	形
 Sb	名
 Sc	名
 Sc.	-	-	-
-Scand.	-
+Scand.	-	-
 Scandinavia	固	固
 Scandinavian	形	C	名
 Schick test	C
@@ -36683,7 +36683,7 @@ sidetrack	他	他	C	C
 sidewalk	C
 sidewall	C	C
 sideward	形	副
-sidewards	-
+sidewards	形	副
 sideways	副	副	形
 sidewinder	C
 sidewise	-
@@ -36864,7 +36864,7 @@ sinusitis	U
 sion	-
 sip	他	自	C,U
 siphon bottle	C
-siphon,syphon	C	-	C	他	自	-
+siphon,syphon	C	-	C	他	自
 sir	名	U	C
 sire	名	C	他
 siren	C	名	C
@@ -38164,7 +38164,7 @@ sputter	自	自	自	他	他	名	名
 sputum	U
 spy	C	C	自	自	他
 spyglass	C
-sq.	-
+sq.	名	形
 sqq.	名
 squab	C
 squabble	C	自
@@ -39131,7 +39131,7 @@ succession	C	U	U	U
 successive	形
 successor	C
 succinct	形	形
-succor,succour	名	他	-
+succor,succour	名	他
 succotash	U
 succubus	C
 succulence	U
@@ -39768,7 +39768,7 @@ TKO	-
 TM	-
 TN	-
 TNT,T.N.T.	-
-TT	-
+TT	-	-	-
 TV	-
 TV dinner	C
 TVA	固
@@ -39920,7 +39920,7 @@ tablespoonful	C
 tablet	C	C	C	C
 tableware	U
 tabloid	C
-taboo,tabu	C,U	C,U	C	形	他	-
+taboo,tabu	C,U	C,U	C	形	他
 tabor	C
 tabular	形	形
 tabulate	他
@@ -41251,7 +41251,7 @@ toy	C	C	形	自
 toyshop	C
 tp.	-
 tpk.	-
-tr.	-	-	-	-	-	-
+tr.	-	-	-	-	-	-	-
 trace	C,U	C	C	他	他	他	他	他	他	自	名
 trace element	名
 traceable	形	形
@@ -41985,7 +41985,7 @@ tympana	C
 tympani	-
 tympanic membrane	C
 tympanum	-	-
-typ.	-
+typ.	-	-
 type	C	C	U	U	C	C	他	他	他	自
 type founder	C
 typecast	他
@@ -42004,7 +42004,7 @@ typically	副	副	副
 typify	他	他	他
 typing pool	C
 typist	C	C
-typo.,typog.	-
+typo.,typog.	-	-	-
 typographer	C
 typographic	形
 typographical	-
@@ -43188,7 +43188,7 @@ variety	U	U	C	C	U
 variety meat	U
 variety store	C
 variform	形
-variorum	名,形
+variorum	名	形
 various	形	形
 variously	副	副
 varlet	C
@@ -44477,7 +44477,7 @@ whippoorwill	C
 whippy	形
 whipsaw	C	C
 whipt	他,自
-whir,whirr	U,C	自	-
+whir,whirr	U,C	自
 whirl	自	自	自	自	他	他	C,U	U	C
 whirligig	C	U
 whirlpool	C

@@ -18,7 +18,7 @@ TKO	technical knockout
 TM	trademark
 TN	Tennessee
 TNT,T.N.T.	trinitrotoluene
-TT	《略》 teetotal; teetotaller; tuberculin-tested
+TT	《略》 teetotal / teetotaller / tuberculin-tested
 TV	television
 TV dinner	テレビ食(冷凍食品で,レンジで温めさえすれば食べられる)
 TVA	Tennessee Valley Authority テネシー川流域開発公社
@@ -170,7 +170,7 @@ tablespoonful	(…の)大さじ1杯[分](小さじ3杯分)《+of+名》
 tablet	(銘文などを彫り込む,金属・石の)銘板 / (昔文字を記した粘土などの)書字板 / 《まれ》(はぎ取り式の)メモ帳,便せん帳(pad) / 錠剤,(チョコレート・石けんなどの)板状小片
 tableware	《集合的に》卓上食器類(皿・ナイフ・フォーク・スプーンなど)
 tabloid	タブロイド判新聞(普通の新聞紙の半分の大きさ)
-taboo,tabu	《C》《U》(南太平洋の原住民などの)禁忌,タブー(ある物や行為などを神聖または不浄なものとして,話したり触れたりすることを禁ずる風習) / 《C》《U》(社会習慣的な)禁止,禁制 / 《C》禁忌物 / 禁忌(タブー)の;禁制の / …をタブーとする,禁ずる / =taboo
+taboo,tabu	《C》《U》(南太平洋の原住民などの)禁忌,タブー(ある物や行為などを神聖または不浄なものとして,話したり触れたりすることを禁ずる風習) / 《C》《U》(社会習慣的な)禁止,禁制 / 《C》禁忌物 / 禁忌(タブー)の;禁制の / …をタブーとする,禁ずる
 tabor	テイバー(昔,竪笛の伴奏に用いたタンバリンに似た小太鼓)
 tabular	表になった,表で表した / 表面が平たい,平板状の
 tabulate	〈事実・数字など〉を表にする
@@ -1501,7 +1501,7 @@ toy	『おもちゃ』,玩具 / 小さくてちゃちな物 / 《名詞の前に
 toyshop	おもちゃ屋
 tp.	township
 tpk.	turnpike
-tr.	transitive / translated, translation, translator / transpose, transposition / treasure / troop / trill
+tr.	transitive / translated, translation, translator / transpose / transposition / treasure / troop / trill
 trace	《C》《U》(過去に存在した人・物・事件などの)『跡』,形跡,痕跡;(人・動物・車などの通った)跡,足跡《+of+名》 / 《C》(…の)かすかなきざし,気味,微量《+of+名》 / 《C》(記録計器の描く)線 / …の『跡をつける』,を追跡する,〈足跡など〉をたどる / (…まで)…の由来(起源,原因など)をさかのぼる《+名+back(+back+名)+to+名》 / (複写紙などを使って)…を『[線をたどって]書き写す』 / 〈線・図形〉を『描く』《+out+名,+名+out》 / 〈文字〉をていねいに書く / …を捜しあてる,見つけ出す / (…に)『さかのぼる』《+back to+名》 / (馬車や荷車などに馬や牛などをつなぐための)引き革,引き綱
 trace element	(生化学で)微量元素,痕跡[性]元素
 traceable	(…まで)跡をたどることができる,さかのぼれる;(…に)起因する《+to+名》 / 見分けられる,描くことができる
@@ -2235,7 +2235,7 @@ tympana	tympanumの複数形
 tympani	=timpani
 tympanic membrane	鼓膜
 tympanum	=tympanic membrane / =middle ear
-typ.	typographer; typographical
+typ.	typographer / typographical
 type	《C》(…の)『型』,タイプ,類型,種類(kind)《+of+名》 / 《C》(その種類の特質を最もよく表している)『典型』,手本,模範《+of+名》 / 《U》《集合的に》活字;《C》(1個の)活字 / 《U》(印刷された)字体,活字 / 《C》(貨幣・メダルなどの)模様,図柄 / 《C》血液型(blood group) / …をタイプに打つ / (…として)…を分類する《+名+as+名(doing)》 / …の型を決める / タイプライターを打つ
 type founder	活字鋳造工(業者) = typefounder
 typecast	(体格・態度・個性などによって)〈俳優〉をはまり役に割り当てる
@@ -2254,7 +2254,7 @@ typically	典型的に,代表的に / 典型的な場合に / 特徴的に
 typify	…の典型である,を代表する / …の特徴を示す / …を象徴する
 typing pool	(会社の)タイピスト集団
 typist	『タイピスト』 / タイプの上手な人
-typo.,typog.	typographer;typographical;typography
+typo.,typog.	typographer / typographical / typography
 typographer	活版印刷工,活版植字工
 typographic	活版印刷術の,印刷上の
 typographical	=typographic

@@ -1,4 +1,4 @@
-N,N.,n	nitrogenの化学記号 / North; Northern / 英語アルファベットの第14字(子音字) / N字型のもの / 《n》不定整数
+N,N.,n	nitrogenの化学記号 / North / Northern / 英語アルファベットの第14字(子音字) / N字型のもの / 《n》不定整数
 N-bomb	核爆弾
 N.A.	North America / not applicable(不適格) / not available(該当なし)
 N.B.,n.b.	ラテン語
@@ -172,7 +172,7 @@ Np	neptuniumの化学記号
 Number Ten	No.10 Downing Streetダウニング街10番地(英国首相官邸所在地で政府中枢部)
 Numbers	民数記(旧約聖書の第四書)
 Nv.	Nevada
-n.	noun / north; northern / noon / number / note / name / neuter
+n.	noun / north / northern / noon / number / note / name / neuter
 n.d.	no date日付なし
 n.e.s.,N.E.S.	not elsewhere specified 特に別記なき場合は
 n.p.	no pagination ページを付けずに / no place of publication 発行地名を付けずに / (また『N.P』)no protest(手形で)拒絶証書不要
@@ -731,7 +731,7 @@ nominator	指名(任命)する人
 nominee	(…の候補として)指名された人《+『for』+『名』》 / (…に)任命された人《+『to』+『名』》
 non sequitur	前提と合致しない結論(《略》『non seq』.)
 non troppo	(演奏者への指示で)ほどよく,過度にわたらぬように
-non-U	(特に言葉や行動が)上流階級的でない,上流階級にふさわしくない,上流社会的でないこと,非上流社会人,上流社会的でない
+non-U	(特に言葉や行動が)上流階級的でない,上流階級にふさわしくない,上流社会的でない / 上流社会的でないこと / 非上流社会人
 non-iron	(衣類などが)アイロンがけ不要の
 nonage	未成年[期](英米では18歳未満) / 発達の初期
 nonagenarian	90歳代の / 《C》90歳代の人

@@ -92,7 +92,7 @@ Saxon	《C》サクソン人;《the Saxons》サクソン族(アングロ族(the
 Sb	stibium(=antimony)の化学記号
 Sc	scandiumの化学記号
 Sc.	Scotch / Scotland / Scots
-Scand.	Scandinavia; Scandinavian
+Scand.	Scandinavia / Scandinavian
 Scandinavia	(またNorthland)スカンジナビア半島(ノルウエー・スウェーデンがある半島) / スカンジナビア,北欧(ノルウェー・スウェーデン・デンマーク,時にアイスランド・フィンランドも含める)
 Scandinavian	スカンジナビア[人,語]の;北欧[人,語]の / スカンジナビア人;北欧人 / スカンジナビア語,北欧語(Danish,Swedish,Icelandic,Norwegianを含むゲルマン語の一群)
 Schick test	シック試験(ジフテリア免疫試験法;発明者Bella Schickにちなむ)
@@ -2110,7 +2110,7 @@ sidetrack	〈人,人の話など〉をわき道にそらす / 〈列車〉を側
 sidewalk	『歩道』
 sidewall	側壁 / サイドウォール(タイヤのトレッド(tread)とリム(rim)との間の部分)
 sideward	横の,横向きの / (また『sidewards』)横に(へ),横向きに
-sidewards	=sideward・横の,横向きの・横に(へ),横向きに
+sidewards	=sideward・横の,横向きの / 横に(へ),横向きに
 sideways	横へ,横から,斜めに / 横向きに / 横の,斜めの,横向きの
 sidewinder	ヨコバイガラガラヘビ(米国南西部・メキシコに見られる毒蛇で体を丸めて横に動く)
 sidewise	=sideways
@@ -2291,7 +2291,7 @@ sinusitis	洞炎,(特に)静脈洞炎
 sion	=zion
 sip	…を『ちびちび飲む』,すする / (…を)『ちびりちびり飲む』《+『at』+『名』》 / (…を)ちびりちびり飲むこと;(飲み物の)『一口』,一すすり《+『of』+『名』》
 siphon bottle	サイフォンびん(炭酸水用のびん;ガスの力で水が流出する)
-siphon,syphon	サイフォン,吸水管 / =siphon bottle / (水中動物の)吸管 / …をサイフォンで吸い上げる《+『off』(『out』)+『名,』+『名』+『off』(『out』)》 / サイフォンを通る / =siphon
+siphon,syphon	サイフォン,吸水管 / =siphon bottle / (水中動物の)吸管 / …をサイフォンで吸い上げる《+『off』(『out』)+『名,』+『名』+『off』(『out』)》 / サイフォンを通る
 sir	《時にS-》《冠詞なしで》《男性の目上の人・見知らぬ人・店の客・上官・先生・議長などに対する敬った丁寧な呼び掛け語として》『あなた』,だんな,先生,(警官などが男性を呼び止めて)おい,君 / 《S-》《U》サー / 《しばしばS-》《C》《手紙の書き出しのあいさつに用いて》『拝啓』
 sire	《S-》《冠詞なしで》《古》(国王などに対する呼び掛けで)陛下 / 《C》(動物,特に馬の)雄親 / 〈種馬が〉…を生む
 siren	『サイレン』,『警笛』 / サイレン(ギリシア神話で美声で船人を誘い,殺したという半女半鳥の海の精) / 美声の歌い手;(男を惑わす)美女,妖婦(ようふ)
@@ -3591,7 +3591,7 @@ sputter	ブツブツ(パチパチ)音を立てる / (興奮して)口からつ�
 sputum	つば,たん
 spy	『スパイ』,諜報員 / 『探偵』(たんてい),密偵 / (敵意をもって)(…を)『ひそかに見張る』(探る)《『+on』(『upon』)+『名』》 / (…について)調査する,せんさくする《+『into』+『名』》 / …を見つけ出す,探り出す《『out』+『名』,+『名』+『out』》
 spyglass	小望遠鏡
-sq.	square《名》5,《形》3
+sq.	square《名》5 / 《形》3
 sqq.	sequentia以下(the following ones)
 squab	(食用の)ひなバト
 squabble	つまらない口論 / (…のことで)つまらないけんか(口論)をする《+『over』(『about』)+『名』》
@@ -4558,7 +4558,7 @@ succession	《C》(…の)『連続』(series)《+of+名》 / 《U》『続く�
 successive	『連続する』
 successor	(…の)『後任者』,継承者,相続人;(…に)取って代わる者《+to+名》
 succinct	(文章などが)簡潔な,簡明な(concise) / 簡潔さを特徴とする
-succor,succour	救助,救援 / …を助ける,救援する(help) / =succor
+succor,succour	救助,救援 / …を助ける,救援する(help)
 succotash	サッコタシ(とうもろこしと豆を混ぜ,時にピーマン,とうがらしを加えた料理)
 succubus	(睡眠中の男性と情交するという)魔女
 succulence	汁の多いこと,多液

@@ -100,7 +100,7 @@ Aesop	イソップ(イソップ物語を書いたといわれる古代ギリシ�
 Aesopian	イソップの;イソップ物語風な
 Afghan	アフガニスタンの / アフガニスタン人 / アフガニスタン語
 Afghanistan	アフガニスタン(アジア南西部にある共和国;首都はKabul)
-Afr.	Africa;African
+Afr.	Africa / African
 Africa	『アフリカ』(《略》Afr.)
 African	『アフリカの』 / アフリカ黒人の / アフリカ[黒]人
 African violet	アフリカすみれ
@@ -152,7 +152,7 @@ Am	americiumの化学記号
 Am.	America / American
 Amazon	アマゾン(ギリシア神話で,昔黒海の近くにいたという女武者の一族) / 《しばしばa-》女傑(じょけつ),勇ましい女 / 《the ~》アマゾン川(南米にある大河)
 Amazonian	アマゾンのような / アマゾン川の / (女性が)男まさりの,勇猛な
-Amer.	American(アメリカの,アメリカ人) の略
+Amer.	American(アメリカの) の略 / American(アメリカ人) の略
 Amerasian	アメリカ人とアジア人の混血(の人)
 America	『アメリカ合衆国』,米国,アメリカ(《略》『Am.,Amer.』) / 《the Americas》南北アメリカ[イタリアの商人・航海者・探検家Amerigo Vespucciの名前に由来]
 American	『アメリカ合衆国の』,米国の;アメリカ人の / 北アメリカの;北米人の / 南アメリカの;南米人の / 南北アメリカの;南北アメリカ人の / 米国人,アメリカ人 / 北(南)アメリカ人 / =American English
@@ -831,7 +831,7 @@ adulator	へつらう人,おべっか使い
 adulatory	こびへつらう,おもねる
 adult	『おとなの』,成人した,成熟した / 成人向きの / 『おとな』,成人
 adult education	成人教育(さらなる教育)
-adulterant	(品質を落とす)混ぜ物 / 混ぜ物をする
+adulterant	(品質を落とす)混ぜ物
 adulterate	(粗悪なものを)…に混ぜて品質をおとす《+『名』+『with』+『名』》
 adulteration	《U》混ぜ物をすること / 《C》粗悪(不良)品
 adulterer	姦通(かんつう)者,姦夫(かんぷ),間男
@@ -2458,7 +2458,7 @@ atomic energy	原子エネルギー
 atomic mass unit	原子質量単位(質量数12の炭素原子の質量を12.0000として他の原子の質量を表す)
 atomic number	原子番号(《略》『at.no.』)
 atomic pile	=nuclear reactor
-atomic power	原子力《形容詞的に》『atomic power plant』(『station』)《名》《C》原子力発電所
+atomic power	原子力《形容詞的に》 / 『atomic power plant』(『station』)《名》《C》原子力発電所
 atomic weight	原子量(《略》『at.wt.』)
 atomism	原子論(すべての物質の窮極的な構成要素はそれ以上不可分な微粒子であるという哲学上の説)
 atomize,atomise	〈固体〉をみじんに砕く;〈液体〉を霧に吹く / 〈場所〉を原爆攻撃する

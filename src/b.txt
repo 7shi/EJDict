@@ -231,7 +231,7 @@ Byzantine	ビザンチン(Byzantium)の,東ローマ帝国の;(建築様式が)�
 Byzantine Empire	ビザンチン帝国(東ローマ帝国の別名;395‐1453)
 Byzantium	ビザンチン(東ローマ帝国の首都;現在のIstanbulの古称)
 b and b	bed and breakfast
-b.	bachelor / (野球の)base / bass; basso / blend of; blended / book / born / breadth / brother
+b.	bachelor / (野球の)base / bass; basso / blend of / blended / book / born / breadth / brother
 b.i.d.	bis in die(処方箋で)1日2回
 b.o.	branch office / buyer's option
 b.p.	bills payable / boiling point
