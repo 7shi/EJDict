@@ -32,15 +32,16 @@ U,C は《U》《C》)。- と ? には入れない。何度当てても結果�
 当てても pos.tsv は変わらない)。区分の数と、訳語の文は変えない。区分ごとに次のように扱う:
 
   1. 入れる: 区分の先頭に品詞のタグ (POS_TAG_SET) がなければ、先頭に入れる
-  2. 合っている: 先頭の品詞のタグが値と合えばそのまま。名詞の細分の値で《名》が重なるもの (《名》《U》) と、
-     C,c の成績の《C》 (《C》《C》《米》) もそのまま
+  2. 合っている: 先頭の品詞のタグが値と合えばそのまま。名詞の細分の値で《名》が重なるもの (《名》《U》) も
+     そのまま
   3. 置き換える: 先頭の《名》で値が U・C・固 など (commendation「《名》推薦」→《U》《C》)、先頭の《動》で
      値が他・自のものは、値のタグに置き換える
   4. 並べ替える: 品詞のタグは区分の一番先頭に置く。先頭の並びで品詞のタグより前にあるタグ (「《文》《U》」) は、
      品詞のタグの後に移す
   5. 後ろ・(…) の後の《U》《C》: 区分の末尾の《U》《C》 (「キャンプ場《C》」。common.trailing_tags の条件) と、
      先頭の (…) の直後の《U》《C》 (「(またAleutian)《C》…」) は、先頭に入れるタグと重なるので除く
-  6. タグと値が合わない区分 (先頭・末尾・(…) の後の《U》《C》《動》と値が合わないもの) は変えずに報告する
+  6. まとめる: 先頭の並びで同じタグが重なるもの (curl「《C》《C》カールすること」) は 1 つにまとめる
+  7. タグと値が合わない区分 (先頭・末尾・(…) の後の《U》《C》《動》と値が合わないもの) は変えずに報告する
 
 品詞以外のタグ (--tags):
 機械的に導き出せる修正はこのスクリプトの規則で行い、LLM の調査や人の目視で決めたものだけを
@@ -223,7 +224,7 @@ def apply(args):
 # 名詞を細分した値 (《名》の代わりに《U》《C》《固》を付ける)
 NOUN_DETAILS = {"U", "C", "U,C", "C,U", "固"}
 VERB_VALUES = {"他", "自"}
-POS_RULES = ("入れる", "置き換える", "並べ替える", "後ろの《U》《C》", "(…) の後の《U》《C》")
+POS_RULES = ("入れる", "置き換える", "並べ替える", "まとめる", "後ろの《U》《C》", "(…) の後の《U》《C》")
 # 区分の先頭の (…)
 PAREN = re.compile(r"\s*\([^()]*\)")
 
@@ -247,23 +248,26 @@ def pos_sense(sense, value, stats):
     hits = []  # 当てた規則 (入れられなかった区分は数えない)
     tags, end = lead_span(sense)
     body = sense[end:]
-    have = [t for t in tags if t in POS_TAG_SET]
-    others = [t for t in tags if t not in POS_TAG_SET]
+    uniq = list(dict.fromkeys(tags))  # 同じタグの重なり (「《C》《C》」) は 1 つにまとめる
+    have = [t for t in uniq if t in POS_TAG_SET]
+    others = [t for t in uniq if t not in POS_TAG_SET]
     if not want:
         return sense, (f"値が {value} で、先頭に{tag_text(have)}がある" if have else None)
     if not have:
         new_have = want
         hits.append("入れる")
     elif set(have) == set(want) or (value in NOUN_DETAILS and set(have) == set(want) | {"名"}):
-        new_have = have  # 合っている (《名》《U》の重なりと、C,c の成績の《C》はそのまま)
+        new_have = have  # 合っている (《名》《U》の重なりはそのまま)
     elif set(have) <= set(want) | ({"名"} if value in NOUN_DETAILS else set()) | (
             {"動"} if value in VERB_VALUES else set()):
         new_have = want  # 《名》を《U》《C》《固》に、《動》を《他》《自》に
         hits.append("置き換える")
     else:
         return sense, f"先頭の{tag_text(have)}と値 {value} が合わない"
-    if have and tags != have + others:
+    if have and uniq != have + others:
         hits.append("並べ替える")
+    if uniq != tags:
+        hits.append("まとめる")
     if not any(t in COUNT_TAGS for t in have):
         # 区分の末尾の《U》《C》 (「キャンプ場《C》」) と、先頭の (…) の直後の《U》《C》 (「(またAleutian)《C》…」) は
         # 先頭のタグと重なるので除く。ほかのタグは残す

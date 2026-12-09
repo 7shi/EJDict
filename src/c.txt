@@ -1,5 +1,5 @@
 C of E	Church of England英国国教会
-C,c	carbonの化学記号 / 《C》英語アルファベットの第3字 / 《U》(音階の)ハ音,ハ調 / 《U》(ローマ数字の)100 / 《C》《C》《米》(学校の成績の)C
+C,c	carbonの化学記号 / 《C》英語アルファベットの第3字 / 《U》(音階の)ハ音,ハ調 / 《U》(ローマ数字の)100 / 《C》《米》(学校の成績の)C
 C.	Cape (「岬」または「(地名)ケープ」) / Catholic (カトリック) / Celsius (摂氏) / Centigrade (摂氏) / Conservative (保守党,保守的な)
 C. and W.	country and western ウエスタン音楽
 C. of C.	Chamber of Commerce 商業会議所
@@ -307,7 +307,7 @@ Cuban	キューバ[人]の / キューバ人
 Cupid	キューピッド(ローマ神話の恋愛の神;彼の矢に当たった者は恋に悩むという;ギリシア神話のErosに相当する)
 Curie	キュリー夫人(『Marie』 ~;1867‐1934;夫のPierreと協力してラジウムを発見したフランスの化学者) / 《C》《C-》キュリー(放射能の単位)
 Cyclops	サイクロプス(ギリシア神話で,Sicily島に住んでいたという一つ目の巨人)
-Cypriot,Cypriote	キプロス島人 / 《C》キプロス島の / 《U》キプロス島語
+Cypriot,Cypriote	《C》キプロス島人 / キプロス島の / 《U》キプロス島語
 Cyprus	キプロス(地中海東部の島で共和国;首都はNicosia)
 Cyrillic	キリール文字の(昔スラヴ民族が用いた文字)
 Czech	チェコ人;《U》チェコ語 / チェコ人の,チェコ語の
@@ -1082,7 +1082,7 @@ caveat	(取引き上の)警告,予告 / (裁判で)手続停止要請書
 caveat emptor	(商取引きで)買手の危険負担
 caveman,cave man	(有史以前の)穴居人 / 《話》荒っぽい人,粗野な人
 cavern	地下大洞窟(どうくつ)
-cavernous	空洞の / 空洞のような《C》
+cavernous	空洞の / 空洞のような
 caviar,caviare	キャビア(チョウザメのはらごの塩づけで珍味とされる)
 cavil	(…に)やたらにけちをつける,(…の)あらを捜す《+『at』(『about』)+『名』》 / あら捜し,揚げ足取り
 caviler	《C》あら探しをする人 / つまらないことに文句をつける人

@@ -1,4 +1,4 @@
-B,b	《C》英語アルファベットの第2字 / 《U》(音階の)ロ音,ロ調 / 《C》《B》《米》(学校の成績の)B
+B,b	《C》英語アルファベットの第2字 / 《U》(音階の)ロ音,ロ調 / 《C》《米》(学校の成績の)B
 B-girl	(酒場・バーなどの)ホステス,女給
 B.	bachelor / bacillus / (野球の)base / bass; basso / Bible / book / born / British / (チェスの)bishop
 B.A.	Bachelor of Arts文学士

@@ -1,4 +1,4 @@
-F,f	《C》英語アルファベットの第6字 / 《U》《通例F》(音階の)ヘ音;ヘ調 / 《C》《F》《米》(学校の成績の)F(日本の不可にあたる) / farad / forte
+F,f	《C》英語アルファベットの第6字 / 《U》《通例F》(音階の)ヘ音;ヘ調 / 《C》《米》(学校の成績の)F(日本の不可にあたる) / farad / forte
 F.	Fahrenheit / (数学)function / fluorineの化学記号 / French / Friday / February
 F.A.S.	free alongside ship船側渡し
 F.D.	Fire Department
