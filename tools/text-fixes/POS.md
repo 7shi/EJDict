@@ -10,7 +10,7 @@
 | :-- | :-- | :-- | --: |
 | 区切りの修正 | `fixes-pos.txt` | `apply.py --fixes tools/text-fixes/fixes-pos.txt` | 435 (見出しを分けた 2 行が増える) |
 | 品詞のタグ | `pos.tsv` | `apply.py --pos` | 41,390 |
-| 品詞以外のタグ | `tag.tsv`・`tag-combined.tsv` | `apply.py --tags` | 2,087 |
+| 品詞以外のタグ | `tag.tsv`・`tag-combined.tsv` | `apply.py --tags` | 2,116 |
 
 ```
 python3 tools/text-fixes/scripts/apply.py --fixes tools/text-fixes/fixes-pos.txt --write
@@ -217,6 +217,7 @@ biggie	《C》重要人物 / 重大なこと《略式》 / =big shot
 - **`tag.tsv` のタグ：** LLM の調査や人の判断で区分に付けると決めたタグを、区分の先頭に入れる。
   - 《差別表現》21 区分: 訳語の文で差別的と書いている区分 (nigger・kike・squaw など 12) と、民族・人種を指す語に侮蔑のラベルが付いた区分 (wog・wop の《禁句》、Frog・kraut の《軽蔑》、mick・greaser の《軽べつして》など 9)。
   - 《略》176 区分: arith・cert・tsp のような小文字の略語の見出しで、英語の展開だけの区分 (121)。略語らしい見出し語で、上の規則に当たらず、略語の意味を示す区分 (「AI《略》《U》人工知能」「viz.《略》《副》すなわち」など 55)。人の判断で、「=」だけの区分、普通の語の意味の区分 (ABC・DEW の「露」・RE・SOS)、語として定着した OK には入れない。
+- **タグの後の空白：** 区分の先頭のタグの間と直後の空白を除く (「〔話〕 にせの」から来た「《話》 にせの」を「《話》にせの」にする。105 区分)。
 
 `tag.tsv` は、見出し語に続けて、区分ごとのタグを `,` でつないで (なければ `-`) タブで区切って並べる (`pos.tsv` と同じ形)。タグを付ける区分のある見出しだけを載せる。`tag-combined.tsv` は、元のラベルと、分けたタグを `,` でつないだものをタブで区切る (`米・英話<TAB>米,英,話`)。
 
