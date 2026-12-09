@@ -26495,7 +26495,7 @@ Nisei	C
 Nissen hut	C
 Nixon	固
 No	U
-No.,no.	C	-
+No.,no.	C	-	-
 Noah	固
 Noah's ark	固
 Nobel Prize	C
@@ -32311,7 +32311,7 @@ quasi	形,副	形
 quasi-stellar object	C
 quatrain	C
 quatrefoil	C
-quaver	自	他	自	C,U
+quaver	自	他	自	名	名	名
 quavery	形
 quay	C
 quean	C
@@ -36272,7 +36272,7 @@ shank	C	C	名	C
 shantey	-
 shantung	U
 shanty	C	-
-shape	C,U	他	自
+shape	C,U	U	U	U	U	他	他	他	他	他	他	自	自	自
 shaped	形	形
 shapeless	形	形
 shapeliness	U
@@ -42606,7 +42606,7 @@ unlike	前	形	形
 unlikelihood	U
 unlikeliness	U
 unlikely	形	形
-unlimber	他	他	自	自	形	他	自
+unlimber	他	他	自	自	形	他
 unlimited	形	形	形
 unload	他	他	他	他	他	自
 unlock	他	他	他	自	自
@@ -44374,7 +44374,7 @@ whacked	形
 whacker	C	C
 whacking	U	形
 whacky	-
-whale	C	他	他
+whale	C	自	名	他	他
 whaleboat	C
 whalebone	U
 whaler	C
