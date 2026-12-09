@@ -177,13 +177,23 @@ TRAIL = re.compile(r"\s*《([^《》]*)》\s*$")
 ABBR_WORD = re.compile(r"^[A-Za-z.&/]*\.$|^[A-Z][A-Z&/]+$")
 
 
-def lead_tags(sense):
-    """区分の先頭に並ぶ《…》の中身のリスト。"""
+# 区分の先頭で品詞のタグとして扱うもの (tags.tsv の品詞と可算性。固・冠・縮 は新設の提案)
+POS_TAG_SET = {"名", "代", "動", "自", "他", "形", "副", "前", "接", "間", "助", "接頭", "接尾",
+               "U", "C", "固", "冠", "縮"}
+
+
+def lead_span(sense):
+    """区分の先頭に並ぶ《…》の中身のリストと、並びの終わりの位置。"""
     tags, i = [], 0
     while (m := LEAD.match(sense, i)):
         tags.append(m[1])
         i = m.end()
-    return tags
+    return tags, i
+
+
+def lead_tags(sense):
+    """区分の先頭に並ぶ《…》の中身のリスト。"""
+    return lead_span(sense)[0]
 
 
 def trailing_tags(sense, allowed):

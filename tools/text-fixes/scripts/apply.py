@@ -1,6 +1,7 @@
 """修正の記録 fixes.txt を src/ に適用する (標準ライブラリのみ)。
 
---tags のときは、修正の記録の代わりに品詞以外のタグを src/ に入れて整える (後述)。
+--pos のときは修正の記録の代わりに pos.tsv の品詞のタグを、--tags のときは品詞以外のタグを src/ に入れる
+(後述)。src/ の書き換えには作者の承認が要るので、どちらも --write は承認の後に使う。--pos を先に当てる。
 
 fixes.txt の形式:
   「## <誤りの種類>」の行は種類の見出し。それ以外の「#」で始まる行は注記。
@@ -19,12 +20,31 @@ fixes.txt は check.py decide が書き出す (このファイルの write_fixes
   python3 tools/text-fixes/scripts/apply.py           # 適用できるかの確認だけ
   python3 tools/text-fixes/scripts/apply.py --write   # src/ を書き換える
   python3 tools/text-fixes/scripts/apply.py --fixes tools/text-fixes/fixes-pos.txt --write
+  python3 tools/text-fixes/scripts/apply.py --pos            # 規則ごとの集計 (--diff で変わる行の一覧も)
+  python3 tools/text-fixes/scripts/apply.py --pos --write    # src/ を書き換える (作者の承認の後)
   python3 tools/text-fixes/scripts/apply.py --tags           # 変わる行の一覧と規則ごとの集計
   python3 tools/text-fixes/scripts/apply.py --tags --write   # src/ を書き換える (作者の承認の後)
 
+品詞のタグ (--pos):
+pos.tsv の値を区分の先頭のタグにする。名・代・形・副・他・自・前・接・間・助・動・接尾・U・C は同じ名前の
+タグ、固・冠・縮 は新設の提案の《固》《冠》《縮》。他,自 は《動》、ほかの兼ねる値は並べる (形,副 は《形》《副》、
+U,C は《U》《C》)。- と ? には入れない。何度当てても結果は変わらない (当てた後の src/ で pos.py sync を
+当てても pos.tsv は変わらない)。区分の数と、訳語の文は変えない。区分ごとに次のように扱う:
+
+  1. 入れる: 区分の先頭に品詞のタグ (POS_TAG_SET) がなければ、先頭に入れる
+  2. 合っている: 先頭の品詞のタグが値と合えばそのまま。名詞の細分の値で《名》が重なるもの (《名》《U》) と、
+     C,c の成績の《C》 (《C》《C》《米》) もそのまま
+  3. 置き換える: 先頭の《名》で値が U・C・固 など (commendation「《名》推薦」→《U》《C》)、先頭の《動》で
+     値が他・自のものは、値のタグに置き換える
+  4. 並べ替える: 品詞のタグは区分の一番先頭に置く。先頭の並びで品詞のタグより前にあるタグ (「《文》《U》」) は、
+     品詞のタグの後に移す
+  5. 後ろ・(…) の後の《U》《C》: 区分の末尾の《U》《C》 (「キャンプ場《C》」。common.trailing_tags の条件) と、
+     先頭の (…) の直後の《U》《C》 (「(またAleutian)《C》…」) は、先頭に入れるタグと重なるので除く
+  6. タグと値が合わない区分 (先頭・末尾・(…) の後の《U》《C》《動》と値が合わないもの) は変えずに報告する
+
 品詞以外のタグ (--tags):
 機械的に導き出せる修正はこのスクリプトの規則で行い、LLM の調査や人の目視で決めたものだけを
-データファイルに記録する。src/ の書き換えには作者の承認が要るので、--write は承認の後に使う。
+データファイルに記録する。タグは、区分の先頭の品詞のタグ (--pos で入れたもの) の後に入れる。
 何度当てても結果は変わらない (すでに当たっている区分は変えない)。区分の数と、訳語の文は変えない。
 
   tag-combined.tsv  組み合わせのラベルと分けた形。元のラベルと、分けたタグを「,」でつないだものを
@@ -42,10 +62,10 @@ fixes.txt は check.py decide が書き出す (このファイルの write_fixes
      書いてある位置のまま登録されたタグに直す。《略式》は《話》、古風・古語は《古》 (人の判断 2026-12-08)
   3. 法: 「(法律用語で)」「(法律用語)」を、書いてある位置のまま《法》に直す
   4. 後ろのタグ: タグは区分の先頭に付けるので、区分の末尾に付いた登録されたタグ (「重大なこと《話》」) を
-     先頭に移す。区分全体に付くとみなせないもの (common.trailing_tags の条件) と、《U》《C》が名詞でない
-     区分に付いているもの (タグの誤り) は扱わない
+     先頭に移す。区分全体に付くとみなせないもの (common.trailing_tags の条件) は扱わない。
+     《U》《C》は --pos で扱う
   5. 略: 見出し語が略語らしく (ABBR_WORD: 末尾がピリオド、または大文字 2 字以上だけ)、訳語が英語の展開だけ
-     (日本語を含まず、「=」で始まらない) の区分の先頭に《略》を入れる。略語らしくない見出し語 (arith・cert
+     (品詞のタグの後が日本語を含まず、「=」で始まらない) の区分の先頭に《略》を入れる。略語らしくない見出し語 (arith・cert
      など) の区分は tag.tsv に載せる
   6. tag.tsv: 載っているタグのうち、区分の先頭にないものを先頭に入れる
 """
@@ -56,8 +76,8 @@ import os
 import re
 import sys
 
-from common import (ABBR_WORD, COUNT_TAGS, HERE, LABEL_TAGS, LETTERS, POS_PATH, SEP, SRC, lead_tags,
-                    read_pos, split_senses, trailing_tags)
+from common import (ABBR_WORD, COUNT_TAGS, HERE, LABEL_TAGS, LEAD, LETTERS, POS_PATH, POS_TAG_SET, SEP, SRC,
+                    lead_span, lead_tags, read_pos, split_senses, trailing_tags)
 
 FIXES = os.path.join(HERE, "fixes.txt")
 TAG_PATH = os.path.join(HERE, "tag.tsv")
@@ -198,6 +218,120 @@ def apply(args):
     sys.exit(0 if not todo else 1)
 
 
+# --pos: 品詞のタグ
+
+# 名詞を細分した値 (《名》の代わりに《U》《C》《固》を付ける)
+NOUN_DETAILS = {"U", "C", "U,C", "C,U", "固"}
+VERB_VALUES = {"他", "自"}
+POS_RULES = ("入れる", "置き換える", "並べ替える", "後ろの《U》《C》", "(…) の後の《U》《C》")
+# 区分の先頭の (…)
+PAREN = re.compile(r"\s*\([^()]*\)")
+
+
+def value_tags(value):
+    """pos.tsv の値を、区分の先頭に入れるタグのリストにする。"""
+    if value in ("-", "?"):
+        return []
+    if value == "他,自":
+        return ["動"]
+    return value.split(",")
+
+
+def tag_text(tags):
+    return "".join(f"《{t}》" for t in tags)
+
+
+def pos_sense(sense, value, stats):
+    """品詞のタグを入れた区分と、入れられなかった理由 (なければ None) を返す。stats に規則ごとの数を足す。"""
+    want = value_tags(value)
+    hits = []  # 当てた規則 (入れられなかった区分は数えない)
+    tags, end = lead_span(sense)
+    body = sense[end:]
+    have = [t for t in tags if t in POS_TAG_SET]
+    others = [t for t in tags if t not in POS_TAG_SET]
+    if not want:
+        return sense, (f"値が {value} で、先頭に{tag_text(have)}がある" if have else None)
+    if not have:
+        new_have = want
+        hits.append("入れる")
+    elif set(have) == set(want) or (value in NOUN_DETAILS and set(have) == set(want) | {"名"}):
+        new_have = have  # 合っている (《名》《U》の重なりと、C,c の成績の《C》はそのまま)
+    elif set(have) <= set(want) | ({"名"} if value in NOUN_DETAILS else set()) | (
+            {"動"} if value in VERB_VALUES else set()):
+        new_have = want  # 《名》を《U》《C》《固》に、《動》を《他》《自》に
+        hits.append("置き換える")
+    else:
+        return sense, f"先頭の{tag_text(have)}と値 {value} が合わない"
+    if have and tags != have + others:
+        hits.append("並べ替える")
+    if not any(t in COUNT_TAGS for t in have):
+        # 区分の末尾の《U》《C》 (「キャンプ場《C》」) と、先頭の (…) の直後の《U》《C》 (「(またAleutian)《C》…」) は
+        # 先頭のタグと重なるので除く。ほかのタグは残す
+        noun = any(t in COUNT_TAGS for t in want)
+        rest, trail = trailing_tags(body, COUNT_TAGS + LABEL_TAGS)
+        m = PAREN.match(body)
+        after, n = lead_span(body[m.end():]) if m else ([], 0)
+        for rule, found in (("後ろの《U》《C》", trail), ("(…) の後の《U》《C》", after)):
+            count = [t for t in found if t in COUNT_TAGS]
+            if not count:
+                continue
+            if not set(count) <= set(want):
+                return sense, f"{'末尾' if found is trail else '(…) の後'}の{tag_text(count)}と値 {value} が合わない"
+            if noun:
+                keep = tag_text(t for t in found if t not in COUNT_TAGS)
+                body = (rest + keep if found is trail
+                        else body[:m.end()] + keep + body[m.end() + n:])
+                hits.append(rule)
+                break
+    stats.update(hits)
+    new = tag_text(new_have + others) + body
+    return (sense if new_have + others == tags and body == sense[end:] else new), None
+
+
+def apply_pos(args):
+    pos = dict(read_pos(POS_PATH))
+    stats, problems, changed, n_lines = collections.Counter(), [], {}, 0
+    for letter in LETTERS:
+        path = os.path.join(SRC, f"{letter}.txt")
+        with open(path, encoding="utf-8") as f:
+            lines = f.read().split("\n")
+        for k, line in enumerate(lines):
+            if "\t" not in line:
+                continue
+            word, meaning = line.split("\t", 1)
+            senses = split_senses(meaning)
+            if SEP.join(senses) != meaning:
+                sys.exit(f"区分に分けて戻すと元に戻らない: {word}")
+            values = pos.pop(word, None)
+            if values is None or len(values) != len(senses):
+                sys.exit(f"pos.tsv と区分の数が合わない (または見出しがない): {word}")
+            new = []
+            for i, (sense, value) in enumerate(zip(senses, values), 1):
+                result, problem = pos_sense(sense, value, stats)
+                if problem:
+                    problems.append(f"{word}\t{i}\t{problem}\t{sense}")
+                new.append(result)
+            if new != senses:
+                after = f"{word}\t{SEP.join(new)}"
+                if args.diff:
+                    print(f"- {line}\n+ {after}\n")
+                lines[k] = after
+                changed[path] = lines
+                n_lines += 1
+    if pos:
+        sys.exit(f"src/ にない見出し (pos.tsv): {', '.join(list(pos)[:10])}")
+    print("変わる区分 (規則ごと):", {r: stats[r] for r in POS_RULES if stats[r]} or "なし")
+    print(f"変わる行: {n_lines}")
+    print(f"タグを入れなかった区分 (タグと値が合わない): {len(problems)}")
+    for p in problems:
+        print(f"  {p}")
+    if args.write:
+        for path, lines in changed.items():
+            with open(path, "w", encoding="utf-8") as f:
+                f.write("\n".join(lines))
+        print(f"src/ を書き換えた ({len(changed)} ファイル)")
+
+
 # --tags: 品詞以外のタグ
 TAG_RULES = ("組み合わせのラベル", "別の書き方", "法", "後ろのタグ", "略", "tag.tsv")
 
@@ -214,8 +348,6 @@ VARIANTS = {
     "(古語・詩)": "《古》《詩》", "(古風・文語)": "《古》《文》", "《文・古風》": "《文》《古》",
 }
 LAW = {"(法律用語で)": "《法》", "(法律用語)": "《法》"}
-# 名詞の区分の値 (末尾の《U》《C》を移してよい区分。固 は scan.py uc の固有名詞)
-NOUN_VALUES = {"名", "U", "C", "U,C", "C,U", "固"}
 # 日本語の文字
 JAPANESE = re.compile(r"[ぁ-んァ-ヴ一-龥]")
 
@@ -236,11 +368,19 @@ def read_tag(path=TAG_PATH):
     return {word: [[] if v == "-" else v.split(",") for v in values] for word, values in read_pos(path)}
 
 
+def pos_end(sense):
+    """区分の先頭に並ぶ品詞のタグ (--pos で入れたもの) の終わりの位置。"""
+    i = 0
+    while (m := LEAD.match(sense, i)) and m[1] in POS_TAG_SET:
+        i = m.end()
+    return i
+
+
 def is_abbr_word(word):
     return all(ABBR_WORD.match(w.strip()) for w in word.split(","))
 
 
-def fix_sense(word, sense, value, recorded, combined, stats):
+def fix_sense(word, sense, recorded, combined, stats):
     """規則を当てた区分を返す。stats に規則ごとの数を足す。"""
     for rule, table in (("組み合わせのラベル", combined), ("別の書き方", VARIANTS), ("法", LAW)):
         for old, new in table.items():
@@ -248,13 +388,15 @@ def fix_sense(word, sense, value, recorded, combined, stats):
                 stats[rule] += 1
                 sense = sense.replace(old, new)
     add = []
-    rest, trail = trailing_tags(sense, COUNT_TAGS + LABEL_TAGS)
-    if trail and (value in NOUN_VALUES or not any(t in COUNT_TAGS for t in trail)):
+    rest, trail = trailing_tags(sense, LABEL_TAGS)
+    if trail:
         stats["後ろのタグ"] += 1
         sense, add = rest, trail
     lead = lead_tags(sense)
-    if (is_abbr_word(word) and "略" not in lead and "略" not in add and not JAPANESE.search(sense)
-            and not sense.lstrip().startswith("=")):
+    i = pos_end(sense)
+    text = sense[i:]  # 品詞のタグ (--pos で入れたもの) の後
+    if (is_abbr_word(word) and "略" not in lead and "略" not in add and not JAPANESE.search(text)
+            and not text.lstrip().startswith("=")):
         stats["略"] += 1
         add = ["略"] + add
     missing = [t for t in recorded if t not in lead and t not in add]
@@ -262,7 +404,8 @@ def fix_sense(word, sense, value, recorded, combined, stats):
         stats["tag.tsv"] += 1
         add = missing + add
     if add:
-        sense = "".join(f"《{t}》" for t in add) + sense.lstrip()
+        # 品詞のタグの後に入れる
+        sense = sense[:i] + tag_text(add) + (text.lstrip() if i == 0 else text)
     return sense
 
 
@@ -287,7 +430,7 @@ def apply_tags(args):
             if not len(values) == len(recorded) == len(senses):
                 sys.exit(f"pos.tsv・tag.tsv と区分の数が合わない: {word}")
             line_stats = collections.Counter()
-            new = [fix_sense(word, s, v, r, combined, line_stats) for s, v, r in zip(senses, values, recorded)]
+            new = [fix_sense(word, s, r, combined, line_stats) for s, r in zip(senses, recorded)]
             if new != senses:
                 after = f"{word}\t{SEP.join(new)}"
                 print(f"- {line}\n+ {after}\n")
@@ -311,11 +454,15 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--fixes", default=FIXES, help="修正の記録 (既定: tools/text-fixes/fixes.txt)")
     ap.add_argument("--src", default=SRC, help="適用先の src/ (既定: リポジトリの src/)")
-    ap.add_argument("--tags", action="store_true",
-                    help="修正の記録の代わりに、品詞以外のタグを入れて整える (tag.tsv・tag-combined.tsv)")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--pos", action="store_true",
+                      help="修正の記録の代わりに、pos.tsv の品詞のタグを区分の先頭に入れる")
+    mode.add_argument("--tags", action="store_true",
+                      help="修正の記録の代わりに、品詞以外のタグを入れて整える (tag.tsv・tag-combined.tsv)")
+    ap.add_argument("--diff", action="store_true", help="--pos で、変わる行の一覧も出す")
     ap.add_argument("--write", action="store_true", help="src/ を書き換える (指定しなければ確認だけ)")
     args = ap.parse_args()
-    apply_tags(args) if args.tags else apply(args)
+    apply_pos(args) if args.pos else apply_tags(args) if args.tags else apply(args)
 
 
 if __name__ == "__main__":

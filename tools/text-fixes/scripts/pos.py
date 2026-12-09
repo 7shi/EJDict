@@ -47,6 +47,7 @@
        1. 区分の数: tag の記録を取った後に区分の数が変わった見出し (SPLITS) は、今の区分ごとに
           元の区分の値を写す。それ以外で区分の数が合わない見出しは止める
        2. 品詞のタグ: 区分の先頭に並ぶ《…》の最初が品詞のタグ (POS_TAGS) なら、その値を採る。
+          先頭に品詞のタグが 2 つ以上並び、兼ねる値と同じもの (《形》《副》と 形,副) はそのまま。
           《動》は、値が他・自・他,自ならそのまま (src/ に入れるときに《動》を除く)、`-` なら 動。
           それ以外の値 (名など) はタグの誤りとして値を残し、報告する
        3. 《U》《C》: 区分の先頭に並ぶ《…》の中の《U》《C》で、値が 名 か `-` の区分を U・C にする。
@@ -963,7 +964,14 @@ def update(word, senses, values, stats, report):
     for i, (sense, value) in enumerate(zip(senses, values)):
         tags = lead_tags(sense)
         new = value
-        if tags and tags[0] in POS_TAGS:
+        run = []  # 先頭に並ぶ品詞のタグ (《形》《副》は 形,副)
+        for t in tags:
+            if t not in POS_TAGS:
+                break
+            run.append(POS_TAGS[t])
+        if len(run) > 1 and sort_symbol(",".join(run)) == value:
+            pass
+        elif tags and tags[0] in POS_TAGS:
             tag = POS_TAGS[tags[0]]
             if tag == "動":
                 if value in VERBS:

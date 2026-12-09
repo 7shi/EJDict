@@ -674,7 +674,7 @@ def tags_compare(args):
     a, b = args.names
     ans_a, ans_b = tags_answers(a), tags_answers(b)
     rows, stats = [], collections.Counter()
-    recorded, combined, pos = read_tag(), read_combined(), dict(read_pos())
+    recorded, combined = read_tag(), read_combined()
     for word, meaning, senses in tags_items(LETTERS, None):
         ra, rb = ans_a.get((word, meaning)), ans_b.get((word, meaning))
         if ra is None or rb is None:
@@ -687,8 +687,8 @@ def tags_compare(args):
         for (num, tag), ev in sorted(found.items()):
             sense = senses[num - 1]
             # apply.py --tags の規則と tag.tsv を当てた後の区分で見る
-            done = fix_sense(word, sense, pos[word][num - 1], recorded.get(word, [[]] * num)[num - 1],
-                             combined, collections.Counter())
+            done = fix_sense(word, sense, recorded.get(word, [[]] * num)[num - 1], combined,
+                             collections.Counter())
             if has_tag(done, tag):
                 stats["タグがすでにある"] += 1
                 continue
