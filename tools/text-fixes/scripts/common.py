@@ -1,8 +1,11 @@
 """text-fixes のスクリプトに共通の定義 (標準ライブラリのみ)。
 
-src/ の読み込み、訳語の意味区分への分割、誤りの種類、PROMPT.md の読み込みなど。
+src/ の読み込み、訳語の意味区分への分割、誤りの種類、PROMPT.md の読み込み、pos.tsv の読み込み、
+区分の先頭・末尾のタグの読み取りなど。
 """
 
+import datetime
+import json
 import os
 import re
 import sys
@@ -12,6 +15,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 WORK = os.path.join(HERE, "work")
 PROMPTS = os.path.join(HERE, "PROMPT.md")
+POS_PATH = os.path.join(HERE, "pos.tsv")
 SRC = os.path.join(ROOT, "src")
 LETTERS = "abcdefghijklmnopqrstuvwxyz"
 
@@ -138,3 +142,63 @@ def read_words(path):
         return None
     with open(path, encoding="utf-8") as f:
         return {line.rstrip("\n") for line in f if line.strip()}
+
+
+def now():
+    return datetime.datetime.now().isoformat(timespec="seconds")
+
+
+def read_jsonl(path):
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        return [json.loads(line) for line in f if line.strip()]
+
+
+def read_pos(path=POS_PATH):
+    """pos.tsv (と同じ形式のファイル) を [(見出し語, 区分ごとの値のリスト)] で返す。"""
+    with open(path, encoding="utf-8") as f:
+        return [(fields[0], fields[1:]) for fields in (line.rstrip("\n").split("\t") for line in f)]
+
+
+# 区分のタグ (tags.tsv の記法)
+
+# 《U》《C》と、品詞以外の登録されたタグ (tags.tsv)
+COUNT_TAGS = ("U", "C")
+LABEL_TAGS = ("米", "英", "俗", "話", "文", "古", "まれ", "差別表現", "法", "略")
+
+# 区分の訳語が《…》の注記だけか
+NOTE_ONLY = re.compile(r"(\s*《[^《》]*》)+\s*")
+
+LEAD = re.compile(r"\s*《([^《》]*)》")
+TRAIL = re.compile(r"\s*《([^《》]*)》\s*$")
+
+# 略語らしい見出し語 (末尾がピリオド、または大文字 2 字以上だけ)
+ABBR_WORD = re.compile(r"^[A-Za-z.&/]*\.$|^[A-Z][A-Z&/]+$")
+
+
+def lead_tags(sense):
+    """区分の先頭に並ぶ《…》の中身のリスト。"""
+    tags, i = [], 0
+    while (m := LEAD.match(sense, i)):
+        tags.append(m[1])
+        i = m.end()
+    return tags
+
+
+def trailing_tags(sense, allowed):
+    """区分の末尾に並ぶタグのうち allowed に入るものを除いて (残りの文, タグのリスト) を返す。
+
+    区分全体に付くとみなせるものだけを扱い、ほかは (sense, []) を返す。残りの文が「;」を含むもの
+    (「移植術《C》; 移植《U》」)、英字で終わるもの (「=etiology 《米》」のように前の英語に付く)、
+    タグだけのものは扱わない。
+    """
+    tags, rest = [], sense
+    while (m := TRAIL.search(rest)) and m[1] in allowed:
+        tags.insert(0, m[1])
+        rest = rest[:m.start()]
+    body = rest.strip()
+    if (not tags or not body or NOTE_ONLY.fullmatch(rest) or re.search(r"[;；]", rest)
+            or re.search(r"[A-Za-z]$", body)):
+        return sense, []
+    return rest, tags

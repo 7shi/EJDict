@@ -1,6 +1,6 @@
 # プロンプト
 
-`check.py`・`pos.py`・`pos_redo.py`・`tags_scan.py` が LLM に送るプロンプト。`## ` の見出しごとに 1 つで、見出しはサブコマンドの名前 (`pos_redo.py` の tag は `redo`、`tags_scan.py` の tag は `tagscan`)。見出しの下の文 (前後の空行を除く) に、見出し語ごとの内容を続けて送る。
+`check.py`・`pos.py`・`scan.py` が LLM に送るプロンプト。`## ` の見出しごとに 1 つで、見出しはサブコマンドの名前 (`scan.py` の tag は、redo が `redo`、uc が `ucscan`、tags が `tagscan`)。見出しの下の文 (前後の空行を除く) に、見出し語ごとの内容を続けて送る。
 
 ## detect
 
